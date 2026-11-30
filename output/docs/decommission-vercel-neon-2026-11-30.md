@@ -182,10 +182,10 @@ curl -sS https://examanet.com/api/health             # le site doit répondre 20
 ```
 --tree    → ✓ aucun secret détecté      (arbre versionné)
 --staged  → ✓ aucun secret détecté      (hook pre-commit)
---history → ✗ 139 secrets distincts      (les 7 mots de passe Neon y sont)
+--history → ✗ 135 secrets distincts      (dont les 7 mots de passe Neon)
 ```
 
-> Les 139 correspondent à l'exposition **historique**. Les deux actions qui
+> Les 135 correspondent à l'exposition **historique**. Les deux actions qui
 > restent : **purger l'historique** (`scripts/purge-history.sh`, réécrit et
 > prêt) et/ou **rotation** des credentials concernés. La purge est
 > **irréversible** (force-push sur ~700 commits) → décision à prendre.
