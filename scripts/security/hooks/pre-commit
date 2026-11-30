@@ -1,3 +1,5 @@
 #!/bin/bash
 # Auto-installed by scripts/security/install.sh
-exec "$(dirname "$0")/../check-no-tokens.sh"
+# 2026-11-30 : le scan est désormais fait par scan-secrets.sh (mêmes motifs que
+# la CI, correction du motif Neon trop restrictif, chemins .dev.vars bloqués).
+exec "$(dirname "$0")/../scan-secrets.sh" --staged
