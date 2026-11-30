@@ -171,19 +171,17 @@ case "$MODE" in
   --history)
     # On ne liste QUE les empreintes : la valeur ne doit jamais sortir d'ici.
     TMPHITS=$(mktemp)
-    # Même extraction que --tree (contexte + dummies), mais sur tout l'historique.
+    # ⚠️ Mode « léger » : ici on extrait uniquement les VALEURS matchées
+    # (`grep -o`) — le traitement ligne à ligne (awk) sur 700 commits de diffs
+    # se faisait tuer par l'OOM killer du sandbox.
+    # Conséquence : le motif PEM est exclu de l'historique (l'en-tête
+    # `-----BEGIN PRIVATE KEY-----` seul est un faux positif récurrent : il
+    # apparaît dans le source de src/lib/analytics/ga-api.ts). Le mode --tree,
+    # lui, conserve le motif PEM (avec filtre de contexte).
+    PAT_HIST="$(printf '%s\n' "${PATTERNS[@]}" | grep -v -- '-----BEGIN' | IFS='\n' paste -sd '|' -)"
     git log --all -p --no-color --no-textconv 2>/dev/null \
-      | grep -anE -- "$PAT_ALL" 2>/dev/null \
-      | awk -v re="$PAT_ALL" -v dummy="$KNOWN_DUMMIES" -v ctx="$CODE_CONTEXT" '
-        { body=$0; sub(/^[0-9]+:/,"",body);
-          if (body ~ ctx) next;
-          rest=body;
-          while (match(rest, re)) {
-            m=substr(rest, RSTART, RLENGTH);
-            val=m; i=index(val,"="); if (i>0) val=substr(val,i+1);
-            if (tolower(val) !~ dummy) print m;
-            rest=substr(rest, RSTART+RLENGTH);
-          } }' | sort -u > "$TMPHITS" || true
+      | grep -aoE -- "$PAT_HIST" 2>/dev/null \
+      | grep -aivE -- "$KNOWN_DUMMIES" | sort -u > "$TMPHITS" || true
     # Le PEM literal (-----BEGIN PRIVATE KEY-----) est un motif : on le retire
     # du décompte (il est seul sur sa ligne dans les diffs).
     N=$(wc -l < "$TMPHITS" | tr -d ' ')
