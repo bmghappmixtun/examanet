@@ -37,6 +37,12 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # Local env files
+# 2026-11-30 : .dev.vars était VERSIONNÉ et poussé sur le repo PUBLIC GitHub.
+# C'est le fichier de secrets Cloudflare du dev local (wrangler) : il ne doit
+# JAMAIS être versionné. Ajouté au .gitignore + `git rm --cached` le 30/11.
+.dev.vars
+.dev.vars.*
+*.dev.vars
 .env
 .env.local
 .env.development.local
@@ -44,6 +50,8 @@ yarn-error.log*
 .env.production.local
 .env*.local
 .env*
+# …mais le modèle sans secret reste versionné
+!.env.example
 
 # Vercel
 .vercel

@@ -1,0 +1,42 @@
+name: Secret leak scan
+
+# 2026-11-30 — Le scanner de tokens n'existait QUE comme hook pre-commit local
+# (donc contournable avec --no-verify, et absent des workflows) pendant que des
+# secrets vivaient dans l'historique d'un repo PUBLIC. Ce workflow ferme la
+# boucle :
+#   - job "tree"    : BLOQUANT — aucun secret dans les fichiers versionnés
+#   - job "history" : rapport (continue-on-error) — l'historique est déjà
+#                     pollué ; il ne le bloquera pas, mais il le rend visible
+#                     jusqu'à la purge.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tree:
+    name: Aucun secret dans les fichiers versionnés
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scan des fichiers versionnés
+        run: bash scripts/security/scan-secrets.sh --tree
+
+  history:
+    name: Rapport de l'exposition historique
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scan de tout l'historique
+        run: bash scripts/security/scan-secrets.sh --history
