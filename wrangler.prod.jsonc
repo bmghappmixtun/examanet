@@ -1,5 +1,5 @@
 // Cloudflare Workers config for examanet-prod (production)
-// Used for DNS swap from Vercel to Cloudflare
+// Production Worker config (Cloudflare)
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "main": "worker-with-cache.js",
@@ -9,9 +9,7 @@
     "nodejs_compat",
     "global_fetch_strictly_public"
   ],
-  // 2026-09-07: DNS swap complete. examanet.com + www → CF Worker (D1).
-  // Vercel still serves as a fallback (any cached routes might still hit
-  // Vercel CDN until the Vercel deploy is shut down in Phase 9).
+  // examanet.com + www → CF Worker (D1). The legacy deployment is decommissioned.
   "vars": {
     "WORKER_BASE_URL": "https://examanet-prod.examanet-poc.workers.dev",
     "NEXT_PUBLIC_SITE_URL": "https://examanet.com",

@@ -131,15 +131,15 @@ If something breaks, read this first, then check git history.
 |-------|------|-------|
 | **Frontend** | Next.js 14.2.5 (App Router) | React 18, TypeScript, Tailwind CSS |
 | **Backend** | Next.js API routes + Server Actions | 50+ endpoints in \`/api\` |
-| **Database** | PostgreSQL via Neon (Launch plan) | PITR 7 days, region eu-central-1 |
+| **Database** | Cloudflare D1 (SQLite) | Bindings `DB`, proxy `prisma-compat` |
 | **ORM** | Prisma 5.22 | 26 models |
-| **File storage** | Vercel Blob (primary) | ${blobGB.toFixed(2)} GB, ${files.toLocaleString()} files |
+| **File storage** | Cloudflare R2 | ${blobGB.toFixed(2)} GB, ${files.toLocaleString()} files |
 | **Backup storage** | Cloudflare R2 (off-site) | Scripts ready, awaiting user config |
 | **Auth** | NextAuth.js | Email + OTP |
 | **Search** | PostgreSQL FTS + pg_trgm + unaccent | v2 engine, 1-1.5s latency |
 | **i18n** | Custom (cookie-based) | FR/AR toggle, AR URL routing planned |
-| **Hosting** | Vercel | Next.js optimized |
-| **Analytics** | Vercel Analytics | Privacy-friendly |
+| **Hosting** | Cloudflare Workers (OpenNext) | Worker `examanet-prod` |
+| **Analytics** | Cloudflare Web Analytics | Privacy-friendly |
 | **Email** | Resend | Transactional only |
 
 **Dependencies:** ${prodDeps} prod + ${devDeps} dev
@@ -196,8 +196,6 @@ edutunisie/
 ├── scripts/backup/                   # ← Disaster recovery
 │   ├── db-dump.mjs                   # DB → JSON
 │   ├── db-restore.mjs                # JSON → DB
-│   ├── blob-sync-r2.mjs              # Vercel Blob → R2
-│   ├── blob-restore-r2.mjs           # R2 → Vercel Blob
 │   ├── env-check.mjs                 # Pre-deploy health check
 │   └── ... (${backupScripts.length} scripts total)
 ├── docs/operations/
@@ -251,9 +249,8 @@ ${publicRoutes.map((r) => `- \`${r}\``).join('\n')}
 
 | Service | Cost | Notes |
 |---------|------|-------|
-| Vercel Blob | ~$2.06/mo | ${blobGB.toFixed(2)}GB storage + bandwidth |
-| Neon Launch | $19/mo | 50GB transfer, PITR 7d |
-| Vercel Hosting | Pro tier | (current plan) |
+| Cloudflare R2 | ~$0.15/mo | ${blobGB.toFixed(2)}GB storage + egress |
+| Cloudflare Workers | ~$5/mo | Compute + requests |
 | Cloudflare R2 | ~$0.13/mo | Backup (after setup) |
 | Resend | Free tier | < 3K emails/mo |
 | **TOTAL** | ~$21-25/mo | |
@@ -267,7 +264,7 @@ ${publicRoutes.map((r) => `- \`${r}\``).join('\n')}
 | **Code (git)** | GitHub full history | < 1 min (1-click) |
 | **Code (golden state)** | Tag \`stable-2026-07-09-pre-AR-routing\` | < 5 min |
 | **DB schema** | Prisma migrations | < 5 min |
-| **DB data (recent)** | Neon PITR (7d) | < 15 min |
+| **DB data (recent)** | D1 Time Travel / export JSON | < 15 min |
 | **DB data (long-term)** | JSON dump (90d GitHub Actions) | < 30 min |
 | **Blob files** | R2 (off-site) | 2-3h (full restore) |
 
@@ -287,7 +284,7 @@ ${tags.length ? tags.map((t) => `- \`${t}\``).join('\n') : '_(no tags yet)_'}
 \`\`\`bash
 git checkout stable-2026-07-09-pre-AR-routing
 npm ci
-# (Vercel will auto-redeploy on push, or click "Promote to Production" in dashboard)
+# (push to main → .github/workflows/deploy.yml rebuilds and redeploys the Worker)
 \`\`\`
 
 ### Option B: Full restore (code + DB + files)
@@ -299,14 +296,13 @@ npx prisma migrate deploy
 node scripts/backup/db-restore.mjs \\
   --dir=backups/db/2026-07-09 \\
   --mode=upsert
-# (R2 restore only needed if Vercel Blob is gone)
 node scripts/backup/blob-restore-r2.mjs --restore-all
 \`\`\`
 
-### Option C: Vercel-only rollback (fastest, < 1 min)
-1. Vercel dashboard → Deployments
-2. Find last green deploy
-3. Menu → "Promote to Production"
+### Option C: Rollback du code seul (rapide)
+1. `git revert` du commit fautif sur `main`
+2. Le workflow redéploie le Worker
+3. Vérifier `https://examanet-prod.examanet-poc.workers.dev/api/health`
 
 ---
 

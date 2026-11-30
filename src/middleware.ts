@@ -46,9 +46,9 @@ export default async function middleware(request: NextRequest) {
 export const config = {
   matcher: [
     // Match all pathnames EXCEPT:
-    // - /api/*, /_next/*, /_vercel/* (internals)
+    // - /api/*, /_next/* (internals)
     // - Files with extensions (favicon.ico, robots.txt, etc.)
     // - Admin/auth pages that are NOT localized
-    '/((?!api|_next|_vercel|admin|enseignant|connexion|inscription|en-attente|messages|verifier|invitation|mon-compte|mot-de-passe-oublie|privacy|politique-confidentialite|profil|.*\\..*).*)',
+    '/((?!api|_next|admin|enseignant|connexion|inscription|en-attente|messages|verifier|invitation|mon-compte|mot-de-passe-oublie|privacy|politique-confidentialite|profil|.*\\..*).*)',
   ],
 };

@@ -6,7 +6,7 @@ const ADMIN_PASSWORD = 'demo1234';
 
 test('admin approval preview link uses public fileUrl, not blob key', async ({ page, request }) => {
   // Create a test pending resource via API (we have an existing test from before)
-  // The test resource created via direct DB has fileUrl=https://kmy1h6us8l7bg7bg.public.blob.vercel-storage.com/...
+  // The test resource created via direct DB has fileUrl=/api/file/... (R2)
 
   // Login as admin
   await page.goto('/connexion');

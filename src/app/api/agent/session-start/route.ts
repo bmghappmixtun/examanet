@@ -61,7 +61,7 @@ function shortMsg(msg: string, max = 200): string {
  *  - Missing await (concrete code pattern)
  *
  * Returns false for:
- *  - External service errors (Vercel, Resend quota, etc.) — DEFERRED
+ *  - External service errors (Resend quota, etc.) — DEFERRED
  *  - Vague stack traces without a clear line — DEFERRED
  *  - User-input validation — DEFERRED
  *  - Anything mentioning 'NOT NULL constraint' on existing data — DEFERRED
@@ -86,7 +86,6 @@ function isAutoFixCandidate(group: { sample: any }): boolean {
     msg.includes('openai') ||
     msg.includes('resend') ||
     msg.includes('cloudflare') ||
-    msg.includes('vercel') ||
     msg.includes('webhook') ||
     msg.includes('email send')
   ) return false;

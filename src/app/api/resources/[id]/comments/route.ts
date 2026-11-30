@@ -1,6 +1,6 @@
 // @ts-nocheck
-// 2026-09-14: Migrated from Prisma (Neon dead) to D1 (SQLite).
-// Prisma endpoint was writing to a disconnected Neon DB — all new comments
+// 2026-09-14: Migrated from Prisma (old DB decommissioned) to D1 (SQLite).
+// Prisma endpoint was writing to a disconnected DB — all new comments
 // were lost. Now they go to the live D1 database.
 
 export const dynamic = 'force-dynamic';

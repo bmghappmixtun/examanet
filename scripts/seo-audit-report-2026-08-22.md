@@ -86,7 +86,7 @@
 
 **Impact**: Google may deindex these pages.
 
-**Fix**: Investigate Vercel function cold start / Prisma connection pool.
+**Fix**: Investigate Worker cold start / Prisma connection pool.
 
 ---
 

@@ -1,6 +1,6 @@
 // @ts-nocheck
-// 2026-09-14: Migrated from Prisma (Neon dead) to D1 (SQLite).
-// Prisma endpoint was writing to a disconnected Neon DB — all new ratings
+// 2026-09-14: Migrated from Prisma (old DB decommissioned) to D1 (SQLite).
+// Prisma endpoint was writing to a disconnected DB — all new ratings
 // were lost and Resource.avgRating/ratingCount never updated.
 
 export const dynamic = 'force-dynamic';

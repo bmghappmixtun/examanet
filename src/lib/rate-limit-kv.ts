@@ -1,7 +1,7 @@
 // @ts-nocheck
 /**
  * Rate limiter using Cloudflare KV (APP_CACHE) when available,
- * falling back to in-memory on Vercel/serverless.
+ * falling back to in-memory when KV is unavailable.
  *
  * Strategy: Token bucket per IP per endpoint, with configurable
  * max requests and window. When limit exceeded, returns 429
@@ -9,13 +9,13 @@
  *
  * 2026-09-07: Created in response to bot traffic spike on /api/search/*.
  * - /fr/recherche got 7,448 visitors in 7 days, 99.93% desktop bots
- * - Each search hit Prisma + Neon connection pool → 6,737 errors in 5 days
+ * - Each search hit the Prisma + PostgreSQL pool → 6,737 errors in 5 days
  * - Rate limit 30 req/min per IP for search endpoints
  *
  * CF Workers: uses APP_CACHE KV with TTL = window
- * Vercel: in-memory Map (per-instance, not shared)
+ * Fallback: in-memory Map (per-instance, not shared)
  *
- * For global rate limiting on Vercel, would need Vercel KV (paid).
+ * For global rate limiting, a shared KV namespace is required.
  */
 
 import { getClientIp } from './security';
@@ -106,7 +106,7 @@ export async function rateLimitKv(
     };
   }
 
-  // In-memory fallback (Vercel serverless)
+  // In-memory fallback
   if (memoryStore.size > 10000) {
     for (const [k, v] of memoryStore) {
       if (v.resetAt < now) memoryStore.delete(k);

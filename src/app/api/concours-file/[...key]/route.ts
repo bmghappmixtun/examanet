@@ -22,7 +22,7 @@ function getFilenameFromKey(key: string): string {
  * GET /api/concours-file/[...key]
  *
  * Serves Concours 9ème + BAC PDFs from R2 only.
- * Files were bulk-migrated from Vercel Blob to R2 — see docs/VERCEL-MIGRATION-TODO.md.
+ * Files were bulk-migrated from Blob to R2.
  * If a file is not in R2, returns 404 (caller must run the migration script).
  *
  * The key is the same key used in the manifest (e.g.

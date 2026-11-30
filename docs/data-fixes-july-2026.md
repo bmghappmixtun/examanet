@@ -734,7 +734,7 @@ Class labels: `1AS`, `2AS`, `3AS`, `4AS` for secondaire; `7ème`, `8ème`, `9èm
 **Strategy**:
 - OCR bugs: prepend `20` to year start/end
 - Real old years: clear year field (set to `''`), title/slug also cleaned
-- Old URL still works via Vercel catch-all
+- Old URL still works via the redirect table
 
 **Resources fixed**:
 - NID 7567: `0011-0012` → `2011-2012` (Technologie cambrage 1AS)
@@ -785,7 +785,7 @@ Class labels: `1AS`, `2AS`, `3AS`, `4AS` for secondaire; `7ème`, `8ème`, `9èm
 **Verification**:
 - 0 remaining titles with stamped/compressed/scanned/ocr
 - 0 remaining truncated years
-- All 37 affected URLs still work via Vercel catch-all (slug unchanged)
+- All 37 affected URLs still work via the redirect table (slug unchanged)
 
 ## Session 10 (July 25) - 3 corrections
 
@@ -833,7 +833,7 @@ Class labels: `1AS`, `2AS`, `3AS`, `4AS` for secondaire; `7ème`, `8ème`, `9èm
 - 0 slugs with 'stamped'/'compressed'
 - 0 duplicate slugs
 
-**Vercel catch-all preserves old URLs** (200 OK) while new URLs become canonical.
+**The redirect table preserves old URLs** (200 OK) while new URLs become canonical.
 
 **Bing/IndexNow**:
 - 90/100 top URLs submitted for re-crawl

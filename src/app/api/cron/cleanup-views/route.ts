@@ -11,7 +11,7 @@ export const runtime = 'nodejs';
  *
  * Auth: requires CRON_SECRET (read from CF env or process.env).
  *
- * 2026-09-05: Migrated from Vercel Cron to CF Cron triggers (wrangler.prod.jsonc).
+ * 2026-09-05: Cron triggers migrated to Cloudflare (wrangler.prod.jsonc).
  * 2026-09-05: Replaced Prisma $queryRaw/$executeRaw with raw D1 SQL (Prisma
  * raw queries were broken via d1-admin proxy).
  */

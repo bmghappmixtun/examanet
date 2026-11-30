@@ -1,22 +1,22 @@
 #!/usr/bin/env node
 /**
- * Bulk upload Concours 9ème PDFs via the Vercel API route.
+ * Bulk upload Concours 9ème PDFs via the admin API route.
  *
  * This script:
  *  1. Reads the URLs from the official matrix + alternatifs list
  *  2. Sends batches of 20 URLs at a time to /api/admin/concours-9eme/bulk-upload
- *  3. Server downloads each URL, uploads to Vercel Blob using OIDC (auto)
+ *  3. Server downloads each URL, uploads to R2
  *  4. Builds a JSON manifest of all URLs
  *
  * Why this approach:
- *   - No token to manage (Vercel OIDC auto)
- *   - Server is in the same datacenter as Blob (fast)
+ *   - No storage token to manage in the client
+ *   - The server does the heavy lifting (fast)
  *   - Parallel batches = fast (~3 min for 250 files)
  *   - Doesn't expose credentials in our sandbox
  *
  * Prereqs:
- *   - The route /api/admin/concours-9eme/bulk-upload must be deployed on Vercel
- *   - SEED_TOKEN env var must be set in client (matches Vercel config)
+ *   - The route /api/admin/concours-9eme/bulk-upload must be deployed
+ *   - SEED_TOKEN env var must be set in client (matches the Worker secret)
  *
  * Usage:
  *   SEED_TOKEN=xxx node scripts/concours-9eme/upload-via-api.mjs

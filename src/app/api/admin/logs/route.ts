@@ -8,7 +8,7 @@ export const dynamic = 'force-dynamic';
 /**
  * GET /api/admin/logs
  *
- * Live view of Vercel runtime logs stored from the log drain.
+ * Live view of the Worker runtime logs (CloudflareLog, filled by cf-observability-sync).
  * Uses raw D1 SQL (D1 CloudflareLog table has no Prisma schema yet).
  *
  * Query params:
@@ -93,7 +93,7 @@ export async function GET(req: NextRequest) {
       );
       // 2026-09-05: Use the `level` column from D1 (set by cf-observability-sync)
       // when available. Fall back to computing from responseStatusCode for
-      // legacy Vercel Log Drain rows that don't have a level column.
+      // legacy rows that don't have a level column.
       logs = logs.map((l: any) => ({
         ...l,
         level: l.level || (

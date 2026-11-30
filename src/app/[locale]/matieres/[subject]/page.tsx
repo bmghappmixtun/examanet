@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
     const cfg = getSubjectConfig(subjectSlug);
 
-    // Vercel-style description
+    // SEO description
     // 2026-10-26: `{count}` = total LIVE (la config portait un nombre figé).
     const description = withLiveCount(
       cfg?.seo?.descriptionFr,

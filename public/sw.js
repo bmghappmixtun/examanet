@@ -234,7 +234,7 @@ async function networkFirstWithTimeout(request, cacheName, timeoutMs) {
   }
 }
 
-// Timeout for page navigation fetches (10s). Vercel cold starts + Neon
+// Timeout for page navigation fetches (10s). Cold starts + legacy DB
 // queries can be slow; we don't want to show /offline for that.
 // If fetch takes >10s, fall back to cache or a slow-loading page.
 const NAV_TIMEOUT_MS = 10000;

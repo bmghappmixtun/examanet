@@ -13,7 +13,7 @@
  *
  * Returns: { thumbnailKey, thumbnailUrl }
  *
- * 2026-09-07: Migrated from Vercel Blob to R2 (Phase 9).
+ * 2026-09-07: Migrated from Blob to R2 (Phase 9).
  */
 import { NextRequest, NextResponse } from 'next/server';
 import { db } from '@/lib/d1-admin';
@@ -49,7 +49,7 @@ export async function POST(req: NextRequest) {
     const safeName = fileKey.replace(/[^a-zA-Z0-9.-]/g, '_');
     const pathname = `thumbnails/${safeName}-${Date.now()}.jpg`;
 
-    // 2026-09-07: R2 migration — use uploadFile (was put() to Vercel Blob)
+    // 2026-09-07: R2 migration — use uploadFile (was put() to the Blob store)
     const result = await uploadFile(pathname, jpegBuffer, 'image/jpeg');
 
     // Update DB (already d1-admin)

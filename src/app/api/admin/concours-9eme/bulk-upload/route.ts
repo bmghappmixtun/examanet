@@ -1,7 +1,7 @@
 /**
  * Bulk upload Concours 9ème PDFs to R2.
  *
- * 2026-09-07: Migrated from Vercel Blob to R2 (Phase 9).
+ * 2026-09-07: Migrated from Blob to R2 (Phase 9).
  *
  * This route is INTENTIONALLY protected by SEED_TOKEN (admin secret).
  * It runs on CF Workers, so R2 is auto-bound via PDFS_BUCKET — no token needed.
@@ -85,7 +85,7 @@ export async function POST(req: NextRequest) {
           failed.push({ ...task, error: 'Empty file' });
           return;
         }
-        // 2026-09-07: R2 migration — use uploadFile (was put() to Vercel Blob)
+        // 2026-09-07: R2 migration — use uploadFile (was put() to the Blob store)
         const result = await uploadFile(task.key, buf, 'application/pdf');
         uploaded.push({ key: result.key, url: result.url, size: buf.length });
       } catch (e: any) {

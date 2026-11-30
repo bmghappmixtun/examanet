@@ -3,7 +3,7 @@
  * Auth helpers — D1 direct.
  *
  * 2026-08-30: Rewrote to use raw D1 SQL. The user data lives in D1 (2454 users),
- * but prisma-compat was hitting Neon (Hyperdrive) which has no data.
+ * but prisma-compat was hitting the decommissioned PostgreSQL DB which has no data.
  * See /api/auth/login and /api/auth/me for the matching endpoint logic.
  */
 import { cookies } from 'next/headers';
@@ -53,7 +53,7 @@ export async function createSession(userId: string, userAgent?: string, ipAddres
 
 /**
  * Look up the active session by cookie token. Returns { token, user, expiresAt } or null.
- * User data comes from D1 (prisma-compat would miss it because it points at Neon).
+ * User data comes from D1 (prisma-compat would miss it because it points at the old DB).
  */
 export async function getSession() {
   const cookieStore = await cookies();

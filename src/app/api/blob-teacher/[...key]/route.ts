@@ -1,10 +1,14 @@
 // @ts-nocheck
 /**
- * Teacher library blob proxy - INTERNAL USE ONLY.
+ * Teacher library file proxy - INTERNAL USE ONLY.
  *
- * Proxies teacher-library files from Vercel Blob through examanet.com.
- * This is used by the AI extraction bulk pipeline to bypass IP-based
- * rate limits from Vercel Blob's edge network.
+ * Serves teacher-library files from R2 (PDFS_BUCKET) through examanet.com.
+ * This is used by the AI extraction bulk pipeline, which fetches the PDF
+ * server-side and needs a same-origin URL it can hand to the model API.
+ *
+ * 2026-11-30: re-pointed from Vercel Blob to R2. The Blob store was the
+ * last remaining dependency on the retired Vercel project; every file it
+ * served is now in R2 under the same key.
  *
  * NOT intended for public user access. Protected by a shared secret in
  * the X-Internal-Token header (matching INTERNAL_BULK_TOKEN env var).
@@ -13,9 +17,7 @@
  */
 
 import { NextRequest, NextResponse } from 'next/server';
-import { db } from '@/lib/d1-admin';
 
-const BLOB_BASE_URL = 'https://kmy1h6us8l7bg7bg.public.blob.vercel-storage.com';
 const INTERNAL_TOKEN = process.env.INTERNAL_BULK_TOKEN || 'devmanet-bulk-2026';
 
 export const dynamic = 'force-dynamic';
@@ -40,27 +42,23 @@ export async function GET(
     return new NextResponse('Invalid key', { status: 400 });
   }
 
-  // Build upstream URL
-  const upstreamUrl = `${BLOB_BASE_URL}/${key}`;
+  const { getCloudflareContext } = await import('@opennextjs/cloudflare');
+  const ctx = await getCloudflareContext({ async: true });
+  const bucket = (ctx as any).env?.PDFS_BUCKET as R2Bucket | undefined;
+
+  if (!bucket) {
+    return new NextResponse('Storage not configured', { status: 500 });
+  }
 
   try {
-    const upstream = await fetch(upstreamUrl, {
-      headers: { 'User-Agent': 'Examanet-Internal/1.0' },
-    });
-
-    if (!upstream.ok) {
-      return new NextResponse(`Upstream fetch failed: ${upstream.status}`, {
-        status: 502,
-      });
+    const obj = await bucket.get(key);
+    if (!obj) {
+      return new NextResponse('Not found in R2', { status: 404 });
     }
 
-    const contentType = upstream.headers.get('content-type') || 'application/pdf';
-    const stream = upstream.body;
-    if (!stream) {
-      return new NextResponse('No body', { status: 502 });
-    }
+    const contentType = obj.httpMetadata?.contentType || 'application/pdf';
 
-    return new NextResponse(stream, {
+    return new NextResponse(obj.body, {
       status: 200,
       headers: {
         'Content-Type': contentType,

@@ -3,7 +3,7 @@ export const dynamic = 'force-dynamic';
 
 /**
  * POST /api/admin/blob-cleanup
- * Delete files from R2 storage (Vercel Blob → R2 migration 2026-09-07).
+ * Delete files from R2 storage (Blob → R2 migration 2026-09-07).
  * Body: { urls: string[] } or { keys: string[] }
  *
  * Auth: ADMIN role OR SEED_TOKEN (consistent with other admin endpoints)
@@ -46,7 +46,7 @@ export async function POST(req: NextRequest) {
 
     for (const item of [...urls, ...keys]) {
       try {
-        // 2026-09-07: R2 migration — use deleteFile (was del() from Vercel Blob)
+        // 2026-09-07: R2 migration — use deleteFile (was del() from the Blob store)
         // Accepts both R2 keys and our proxy URLs (/api/file/KEY)
         await deleteFile(item);
         deleted++;

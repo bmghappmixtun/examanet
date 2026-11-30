@@ -82,7 +82,7 @@ export default async function TeacherLibraryPage() {
       originalFormat: fmt || 'other',
       resource,
       // createdAt is a number (ms) from D1, convert to ISO string for client.
-      // If createdAt is 0 / null / undefined (legacy Vercel Blob records that
+      // If createdAt is 0 / null / undefined (legacy records that
       // were imported without timestamps), use fileKey timestamp as fallback
       // or fall back to the current date so we don't show "01 janv. 1970".
       createdAt:

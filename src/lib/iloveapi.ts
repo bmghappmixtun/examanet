@@ -48,7 +48,7 @@ export async function convertOfficeToPdfViaIloveapi(
 ): Promise<{ pdfBuffer: Buffer; pdfSize: number; warnings: string[] }> {
   if (!publicKey || !secretKey) {
     throw new IloveapiError(
-      'I_LOVE_API_PUBLIC_KEY et I_LOVE_API_SECRET_KEY requis. Configurez-les dans Vercel.',
+      'I_LOVE_API_PUBLIC_KEY et I_LOVE_API_SECRET_KEY requis. Configurez-les dans les secrets du Worker Cloudflare.',
     );
   }
 

@@ -71,7 +71,7 @@ export async function logSearchRequest(opts: LogSearchRequestOpts): Promise<void
       }
     }
 
-    // Console fallback (Vercel log drain will pick it up)
+    // Console fallback (picked up by cf-observability-sync)
     console.log(
       `[search-log] ${opts.endpoint} ip=${ip} status=${opts.status} duration=${opts.durationMs}ms ua="${ua.slice(0, 80)}" q="${(opts.query || '').slice(0, 50)}"`
     );

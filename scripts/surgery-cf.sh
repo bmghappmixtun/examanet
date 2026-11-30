@@ -84,4 +84,4 @@ printf '\x00\x61\x73\x6d\x01\x00\x00\x00' > node_modules/next/dist/compiled/@ver
 printf '\x00\x61\x73\x6d\x01\x00\x00\x00' > node_modules/next/dist/compiled/@vercel/og/resvg.wasm
 
 echo "✅ CF bundle surgery applied"
-echo "Run: ./scripts/deploy-cf.sh revert to restore before Vercel deploys"
+echo "Run: ./scripts/deploy-cf.sh revert to restore the original bundle"

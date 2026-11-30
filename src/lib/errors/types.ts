@@ -38,9 +38,9 @@ export interface ErrorReport {
   method?: string;
   // User agent
   userAgent?: string;
-  // Vercel request ID for correlation with CloudflareLog
+  // Request ID for correlation with CloudflareLog
   requestId?: string;
-  // Vercel region (e.g. 'fra1')
+  // Region (e.g. 'weu')
   region?: string;
   // Additional context
   context?: ErrorContext;

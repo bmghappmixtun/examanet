@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Download all official Concours 9ème PDFs from 9web.edunet.tn
- * Output structure (flat, easy to upload to Vercel Blob):
+ * Output structure (flat, easy to upload to R2):
  *   /tmp/concours-9eme-pdfs/{year}-{track}-{subject}.pdf
  *   /tmp/concours-9eme-pdfs/{year}-{track}-{subject}_c.pdf
  *

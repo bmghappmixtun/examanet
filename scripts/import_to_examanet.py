@@ -6,7 +6,7 @@ Pipeline per file:
 1. Download PDF from tunisiecollege.net
 2. Strip watermark + add Examanet branding (pikepdf)
 3. Send to https://examanet.com/api/admin/tunisiecollege-import
-   (admin endpoint handles Vercel Blob upload + DB insert)
+   (admin endpoint handles R2 upload + DB insert)
 """
 import json
 import os

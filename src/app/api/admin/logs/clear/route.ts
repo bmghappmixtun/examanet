@@ -19,7 +19,7 @@ export const runtime = 'nodejs';
  * - Free up space in the CloudflareLog/ErrorLog tables
  *
  * 2026-09-06: Rewritten to use raw D1 (d1All/d1Run/d1First) instead of the
- * d1-admin stub which was causing 'no such table: vercelLog' errors.
+ * d1-admin stub which was causing 'no such table' errors.
  */
 async function requireAdmin() {
   const user = await getCurrentUser();
@@ -46,8 +46,7 @@ export async function DELETE(req: NextRequest) {
       ? Date.now() - olderThanDays * 24 * 60 * 60 * 1000
       : null;
 
-    if (source === 'all' || source === 'cloudflare' || source === 'vercel') {
-      // Note: 'vercel' is kept as a backward-compat alias
+    if (source === 'all' || source === 'cloudflare') {
       const table = 'CloudflareLog';
       if (cutoff) {
         const r: any = await d1Run(`DELETE FROM ${table} WHERE createdAt < ?`, cutoff);
@@ -100,7 +99,7 @@ export async function GET(req: NextRequest) {
   let cloudflareCount = 0;
   let errorLogCount = 0;
 
-  if (source === 'all' || source === 'cloudflare' || source === 'vercel') {
+  if (source === 'all' || source === 'cloudflare') {
     const row: any = cutoff
       ? await d1First('SELECT COUNT(*) as c FROM CloudflareLog WHERE createdAt < ?', cutoff)
       : await d1First('SELECT COUNT(*) as c FROM CloudflareLog');

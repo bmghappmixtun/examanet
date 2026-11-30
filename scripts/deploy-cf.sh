@@ -5,7 +5,7 @@
 #   - src/lib/prisma.ts is the CF proxy (no swap needed)
 #   - next.config.js has output:"standalone" + unoptimized:true (no mod needed)
 #
-# So this script is just: surgery + build + deploy. No Vercel involvement.
+# So this script is just: surgery + build + deploy, straight to Cloudflare Workers.
 #
 # Usage:
 #   ./scripts/deploy-cf.sh            # build + deploy to CF

@@ -4,7 +4,7 @@
  * This file is intentionally NOT a client component — both the resource
  * detail page (server component) and the AiContentSection (client
  * component) import from here. Keeping palettes in a shared server-safe
- * module avoids the Vercel build issue where importing a function from
+ * module avoids the build issue where importing a function from
  * a 'use client' file into a server component caused the page chunk to
  * be silently dropped from the build.
  */

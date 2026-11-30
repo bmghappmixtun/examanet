@@ -3,8 +3,7 @@
  * /api/cron/cf-observability-sync
  *
  * 2026-09-05: Sync Cloudflare Workers Observability events to D1 CloudflareLog
- * (replacing the now-defunct Vercel Log Drain which went silent when we
- * migrated off Vercel).
+ * (replacing the log-drain route, retired with the Vercel migration).
  *
  * The /admin/erreurs page reads from CloudflareLog. Before this cron, that
  * table was empty (0 rows) and the page showed nothing under

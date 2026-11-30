@@ -73,13 +73,15 @@ export function withErrorHandler<P = unknown>(
       const customContext = options.getContext?.(req, ctx) || {};
       console.error(`[${reference}] ${options.action}:`, err);
 
-      // Capture Vercel request ID for correlation with CloudflareLog
-      // Vercel adds these headers to every request:
-      //   x-vercel-id: unique request ID (e.g. "fra1::abc123")
-      //   x-vercel-forwarded-for: client IP
-      const vercelRequestId = req.headers.get('x-vercel-id') || undefined;
-      const vercelRegion = req.headers.get('x-vercel-ip-region') || undefined;
-      const forwardedFor = req.headers.get('x-forwarded-for') || req.headers.get('x-real-ip') || undefined;
+      // Capture the request ID for correlation with CloudflareLog.
+      // Cloudflare adds cf-ray (unique request ID) and cf-connecting-ip
+      // (client IP) to every request reaching the Worker.
+      const requestId = req.headers.get('cf-ray') || undefined;
+      const forwardedFor =
+        req.headers.get('cf-connecting-ip') ||
+        req.headers.get('x-forwarded-for') ||
+        req.headers.get('x-real-ip') ||
+        undefined;
 
       await logError({
         reference,
@@ -90,8 +92,7 @@ export function withErrorHandler<P = unknown>(
         url: req.url,
         method: req.method,
         userAgent: req.headers.get('user-agent') || undefined,
-        requestId: vercelRequestId,
-        region: vercelRegion,
+        requestId,
         context: {
           action: options.action,
           userId,

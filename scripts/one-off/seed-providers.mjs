@@ -3,7 +3,7 @@
  *
  * Run: node -r dotenv/config -e "require('dotenv').config({path:'.env.local',override:true}); import('./scripts/one-off/seed-providers.mjs')"
  *
- * Reads the iLoveAPI keys from .vercel/.env.development.local (local dev file)
+ * Reads the iLoveAPI keys from .env.local (local dev file)
  * and inserts them as the iLoveAPI provider.
  */
 

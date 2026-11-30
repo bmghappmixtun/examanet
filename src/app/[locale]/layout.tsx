@@ -40,7 +40,7 @@ const LOCALE_META = {
 
 // PERF 2026-08-16: cache getMessages() per locale. Without this, every page
 // in [locale]/ triggers a new messages fetch → dynamic rendering → bypasses
-// the Vercel CDN cache (cache-control: private, no-cache, no-store).
+// the edge cache (cache-control: private, no-cache, no-store).
 // With the cache, getMessages is static per locale and the layout can be
 // pre-rendered, enabling ISR for every page under [locale]/.
 const getCachedMessages = nextCache(

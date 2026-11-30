@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Bulk migration: External sources (Vercel Blob, bacweb.tn) → R2
+ * Bulk migration: External sources (blob storage, bacweb.tn) → R2
  *
  * Reads the Concours 9ème and BAC manifests, then for each entry:
  *   1. Checks R2 via /api/admin/migrate-file?key=... (HEAD)
