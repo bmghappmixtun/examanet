@@ -13,7 +13,16 @@ export const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://examanet.co
  * Standard cache headers for sitemap responses.
  *
  * - `public`: CDN-friendly (Cloudflare Workers can cache)
- * - `max-age=N`: TTL before revalidation
+ * - `max-age=N`: TTL before revalidation (navigateur)
+ * - `s-maxage=N`: TTL cote EDGE Cloudflare. INDISPENSABLE : OpenNext ne sert
+ *   du cache edge que si la reponse porte `s-maxage`
+ *   (`enableCacheInterception: true` dans open-next.config.ts). Sans lui,
+ *   chaque hit de robot atteignait le Worker, qui tentait de revalider
+ *   l'entree ISR R2 - en vain, le binding DO `NEXT_CACHE_DO_QUEUE` manque
+ *   dans le worker deploye (« Failed to revalidate stale page
+ *   /sitemap-*.xml », 219 echecs / 24 h). Le `s-maxage` fait absorber les
+ *   hits par l'edge : le Worker n'est sollicite qu'une fois par TTL.
+ *   Correctif RACINE (binding DO + migration DOQueueHandler) : `wrangler*.jsonc`.
  * - `stale-while-revalidate=M`: serve stale copy for up to M seconds while
  *   a fresh copy is generated in the background. This prevents users (and
  *   Googlebot) from ever seeing a slow or 503 response during regeneration.
@@ -23,7 +32,7 @@ export const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://examanet.co
 export function sitemapCacheHeaders(maxAge: number): Record<string, string> {
   return {
     'Content-Type': 'application/xml; charset=utf-8',
-    'Cache-Control': `public, max-age=${maxAge}, stale-while-revalidate=86400`,
+    'Cache-Control': `public, max-age=${maxAge}, s-maxage=${maxAge}, stale-while-revalidate=86400`,
   };
 }
 
