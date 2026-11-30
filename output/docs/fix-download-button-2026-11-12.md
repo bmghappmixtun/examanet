@@ -95,7 +95,7 @@ Chevauchement entre les deux ensembles : **3 ressources** seulement. Les 574 ne 
 
 ### 6.2 Les 574 n'étaient pas perdues : le store Vercel Blob est toujours vivant
 
-Le store Vercel Blob d'origine (`kmy1h6us8l7bg7bg.public.blob.vercel-storage.com`) **n'a jamais été supprimé** et sert toujours les objets sous le **chemin exact** attendu par la route (`teacher-library/<id>/imported/<nom>.pdf`) :
+Le store Blob d'origine **n'a jamais été supprimé** et servait toujours les objets sous le **chemin exact** attendu par la route (`teacher-library/<id>/imported/<nom>.pdf`) :
 
 - recherche par nom de fichier / suffixe / casse dans les 18 465 objets R2 → **0 correspondance** (les objets avaient bien disparu de R2) ;
 - recherche dans les 5 autres buckets du compte (`examanet-architecture`, `examanet-cache`, `examanet-poc-cache`, `examanet-text-prod`, `primaireprivee-pdfs`) → **0 correspondance** ;

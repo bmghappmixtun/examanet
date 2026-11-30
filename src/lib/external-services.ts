@@ -35,7 +35,7 @@ export type ProviderUsage = {
   active?: boolean;
   // Quota (for conversion providers)
   quota?: { used: number; total: number; remaining: number; percent: number };
-  // Vercel-style flat usage
+  // flat usage
   bandwidth?: { used: number; unit: string };
   functions?: { used: number; unit: string };
   builds?: { used: number; unit: string };
@@ -99,20 +99,6 @@ export type APIConvertUser = {
   Email?: string;
   FullName?: string;
   Secret?: string;
-};
-
-// Neon consumption API response
-export type NeonConsumptionResponse = {
-  projects?: Array<{
-    periods?: Array<{
-      consumption?: Array<{
-        metrics?: Array<{
-          metric_name: string;
-          value?: number;
-        }>;
-      }>;
-    }>;
-  }>;
 };
 
 // iLovePDF info / start response

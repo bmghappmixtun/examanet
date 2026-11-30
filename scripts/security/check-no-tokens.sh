@@ -46,7 +46,6 @@ SECRET_PATTERNS=(
   "ghr_[A-Za-z0-9]{36}"
   "ghu_[A-Za-z0-9]{36}"
   "glpat-[A-Za-z0-9_-]{20,}"
-  "vercel_blob_rw_[A-Za-z0-9_-]{20,}"
 )
 
 for pattern in "${SECRET_PATTERNS[@]}"; do

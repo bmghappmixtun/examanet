@@ -1,8 +1,8 @@
 # Page Fournisseurs — Migration Cloudflare (2026-09-08)
 
 ## ✅ Implementation
-Remplacé Vercel et Neon par Cloudflare + D1 + R2 comme infrastructure principale.
-Vercel et Neon sont conservés en section "Ancienne infrastructure" (read-only).
+Infrastructure principale : Cloudflare + D1 + R2 (l'ancienne infra a été retirée).
+Les cartes de l'ancienne infrastructure ont été retirées de l'admin.
 
 ### Files
 - `src/lib/external-services.cloudflare.ts` (NEW, 362 lines)
@@ -17,7 +17,7 @@ Vercel et Neon sont conservés en section "Ancienne infrastructure" (read-only).
   - Added `cloudflare`, `d1`, `r2` state
   - New `CloudflareCard`, `D1Card`, `R2Card` components
   - Renamed "Infrastructure" section to "Infrastructure Cloudflare" (source de vérité)
-  - Added "Ancienne infrastructure" section with Vercel + Neon (opacity-60, dimmed)
+  - Removed the "Ancienne infrastructure" section (opacity-60, dimmed)
 
 ### Authentification
 - New `CF_API_TOKEN` secret added to CF Worker via `wrangler secret put`

@@ -9,7 +9,7 @@ export const dynamic = 'force-dynamic';
  * Pipeline (5 steps, per file):
  *   1. Download from Jotform
  *   2. Convert DOCX to PDF via iLoveAPI (if office format)
- *   3. Upload to Vercel Blob (original + PDF for office)
+ *   3. Upload to R2 (original + PDF for office)
  *   4. Create Resource in DB (status PUBLISHED)
  *   5. (Async) Generate AI metadata (generalSubject, KP, tags, summary)
  *
@@ -295,7 +295,7 @@ async function processFile(
       }
     }
 
-    // STEP 3: Upload to Vercel Blob
+    // STEP 3: Upload to R2
     const baseName = fileName.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9._\-]/g, '_');
     const submissionId = sub.submission_id || 'unknown';
     const safeBase = baseName.slice(0, 60);

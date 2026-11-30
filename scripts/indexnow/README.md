@@ -8,7 +8,7 @@ Instant indexing for Bing, Yandex, Naver, Seznam, and other participating engine
 Stored at `/workspace/.secrets/indexnow-key` (chmod 600, gitignored).
 
 ### 2. Verification file
-Committed to repo at `/public/<KEY>.txt` (served by Vercel at `https://examanet.com/<KEY>.txt`).
+Committed to repo at `/public/<KEY>.txt` (served by Cloudflare at `https://examanet.com/<KEY>.txt`).
 The file contains the key as plain text.
 
 ### 3. Notification script

@@ -21,7 +21,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'file required' }, { status: 400 });
     }
 
-    // 2026-09-07: R2 migration — use uploadFile (was put() to Vercel Blob)
+    // 2026-09-07: R2 migration — use uploadFile (was put() to the Blob store)
     // Read the file as ArrayBuffer to bypass formData size limits
     const buffer = Buffer.from(await file.arrayBuffer());
     const contentType = file.type || 'application/pdf';

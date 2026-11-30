@@ -90,15 +90,14 @@ export function isValidOrigin(request: Request): boolean {
 }
 
 /**
- * Extract client IP from various headers (Vercel, Cloudflare, etc.)
+ * Extract client IP from the headers Cloudflare sets on every request.
  */
 export function getClientIp(request: Request): string {
   const headers = request.headers;
   return (
+    headers.get('cf-connecting-ip') ||
     headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
     headers.get('x-real-ip') ||
-    headers.get('cf-connecting-ip') ||
-    headers.get('x-vercel-forwarded-for') ||
     'unknown'
   );
 }

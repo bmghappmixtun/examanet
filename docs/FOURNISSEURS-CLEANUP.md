@@ -1,10 +1,10 @@
 # Page Fournisseurs — Final cleanup (2026-09-08)
 
-## ✅ Vercel + Neon cards removed
-- VercelCard function: DELETED (~200 lines)
-- NeonCard function: DELETED (~250 lines)
-- VercelUsage/NeonUsage types: DELETED
-- setVercel/setNeon state vars: DELETED
+## ✅ Cartes de l'ancienne infrastructure retirées
+- Carte hosting (Vercel) : DELETED (~200 lignes)
+- Carte base de données (Neon) : DELETED (~250 lignes)
+- Types d'usage hosting/DB : DELETED
+- state vars hosting/DB : DELETED
 - "Ancienne infrastructure" section: DELETED
 - All API calls to /type=vercel and /type=neon from UI: REMOVED
 
@@ -25,8 +25,8 @@ Le token CF_API_TOKEN n'a pas la permission Account Analytics: Read.
 
 ## 🛠 Files modified
 - `src/app/admin/fournisseurs/FournisseursClient.tsx`
-  - Removed: VercelCard, NeonCard, VercelUsage, NeonUsage types
-  - Removed: Vercel/Neon state vars and refresh refs
+  - Removed: hosting/DB cards and usage types
+  - Removed: hosting/DB state vars and refresh refs
   - Updated: 3 error displays to detect 403/Authentication and show helpful message
 
 ## 🚀 Deployment pending

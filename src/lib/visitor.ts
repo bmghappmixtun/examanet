@@ -12,7 +12,7 @@ import { headers } from 'next/headers';
 export function getVisitorIp(): string {
   try {
     const h = headers();
-    // Vercel + Cloudflare + most proxies
+    // Cloudflare + most proxies
     const cf = h.get('cf-connecting-ip');
     if (cf) return cf.trim();
 

@@ -510,7 +510,7 @@ function emptyResponse(opts: {
 //
 // Trade-offs:
 //   - 60s stale window: acceptable for search (data doesn't change that fast)
-//   - Per-region cache (Vercel Data Cache): users in same region share cache
+//   - Per-region cache (edge cache): users in same region share cache
 //   - No cache for empty queries (would just return emptyResponse anyway)
 import { unstable_cache } from 'next/cache';
 

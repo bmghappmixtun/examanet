@@ -1,23 +1,24 @@
 # 🆘 Examanet — Disaster Recovery Plan
 
-> Last updated: **July 9, 2026**
+> Last updated: **November 30, 2026**
 > Owner: Mehdi Boutiti (`boutiti.mehdi@gmail.com`)
 > Severity levels: 🟢 low · 🟡 medium · 🔴 critical
 
-This document is the runbook to follow when something breaks. Read the **TL;DR** first, then jump to the matching scenario.
+Stack: **Cloudflare Workers** (OpenNext) + **D1** (base) + **R2** (PDF) + **KV** (cache).
+This runbook replaced the previous (pre-Cloudflare) one on 2026-11-30.
 
 ---
 
-## TL;DR — The 4 layers of backup
+## TL;DR — The backup layers
 
 | Layer | What | Where | Coverage | Restore time |
 |-------|------|-------|----------|--------------|
-| **1. Code** | Source + builds | GitHub + Vercel | All deploys | < 1 min (1-click) |
-| **2. Database** | Neon PITR | Neon (auto) | Last **7 days**, any point | < 5 min |
+| **1. Code** | Source + builds | GitHub + Cloudflare Workers | All deploys | < 2 min (revert + CI) |
+| **2. Database** | D1 Time Travel | Cloudflare (automatic) | Last **7-30 days**, any point | < 5 min |
 | **3. JSON dumps** | Daily DB export | GitHub Actions + `backups/db/` branch | 90 days rolling | 5-15 min |
-| **4. Blob files** | Vercel Blob | Vercel (no off-site yet) | None | Manual upload |
+| **4. PDF files** | R2 bucket `examanet-pdf-prod` | Cloudflare (same account) | Object versioning (if enabled) | minutes |
 
-**Code + DB together = 99% of what matters.** The 15,333 PDFs are the only irrecoverable piece today.
+**Code + DB together = 99% of what matters.** The PDFs live in R2 alongside the app.
 
 ---
 
@@ -27,175 +28,137 @@ This document is the runbook to follow when something breaks. Read the **TL;DR**
 
 **Cause:** Bad code that passed build but breaks at runtime.
 
-**Fix:** Rollback in Vercel (1 click)
+**Fix:** Rollback du code (le CI redéploie)
 
 ```bash
-# Option A: via Vercel dashboard
-#   → https://vercel.com/bmghappmixtun/edutunisie/deployments
-#   → Find last green deploy (✓)
-#   → Menu → "Promote to Production"
-
-# Option B: via Vercel CLI (if installed)
-vercel rollback
-
-# Option C: revert in Git
+# Option A: revert in Git (le workflow redéploie le Worker)
 git revert HEAD
 git push origin main
+
+# Option B: rollback d'une version précise (API Cloudflare)
+#   → https://dash.cloudflare.com → Workers & Pages → examanet-prod → Versions
+#   → Rollback to this version
 ```
 
-**Time:** < 1 minute
+**Vérification :**
+```bash
+curl -sS https://examanet-prod.examanet-poc.workers.dev/api/health
+```
+
+**Time:** < 2 minutes
 
 ---
 
 ## 🟡 Scenario 2 — A migration broke the DB schema
 
-**Symptom:** Prisma errors, app crashes on every page, errors like "column does not exist".
+**Symptom:** "no such column", "no such table", app crashes on every page.
 
-**Cause:** A bad `prisma migrate deploy` or `db push`.
+**Cause:** A bad SQL migration applied to D1.
 
-**Fix:** Restore from Neon PITR (any point in last 7 days)
-
-```bash
-# 1. Go to Neon dashboard
-#    → https://console.neon.tech/app/projects/ep-round-art-asyh88wq/branches
-#
-# 2. Find the affected branch
-#
-# 3. Click "Time Travel" / "Restore" → pick a timestamp BEFORE the bad migration
-#
-# 4. Neon creates a new branch with the restored data
-#
-# 5. Update DATABASE_URL in Vercel to point to the new branch
-#
-# 6. Verify the app, then either:
-#    - Keep the restored branch and delete the broken one, OR
-#    - Reset main to the restored branch
-```
-
-**Time:** 5-15 minutes
-
----
-
-## 🟡 Scenario 3 — Vercel Blob is gone (region outage / accidental delete)
-
-**Symptom:** All PDFs / images return 404. Resource detail pages show missing files.
-
-**Cause:** Vercel storage incident or misconfigured cleanup script.
-
-**Status:** **Covered by R2 backup if configured.** See [blob-r2-backup.md](./blob-r2-backup.md).
-
-**Recovery from R2 (if configured):**
-1. Verify R2 backup is intact: `node scripts/backup/blob-restore-r2.mjs --report`
-2. Re-create Vercel Blob store: Vercel dashboard → Storage → Create new Blob
-3. Update `BLOB_READ_WRITE_TOKEN` in Vercel env vars with the new store's token
-4. Restore all files: `node scripts/backup/blob-restore-r2.mjs --restore-all` (~2-3h for 30K files)
-5. Verify: `curl -I https://kmy1h6us8l7bg7bg.public.blob.vercel-storage.com/teacher-library/foo/bar.pdf` → 200
-
-**Time:** 2-3 hours. Downtime depends on how fast you re-create the Vercel Blob store.
-
-**Manual recovery (if R2 not yet set up):**
-1. Check if any local copies exist: `find /workspace -name "*.pdf" | head`
-2. Re-upload from source: JotForm submissions, teacher emails, original import scripts
-3. Update `TeacherFile.fileUrl` in DB to new URLs
-
-**Time:** Hours to days (depending on volume)
-
-**Time:** Hours to days (depending on volume)
-
----
-
-## 🟡 Scenario 4 — Neon project is gone (account lost / region dead)
-
-**Symptom:** All DB queries fail with connection errors.
-
-**Cause:** Neon account issue, expired token, region deleted.
-
-**Fix:** Restore from JSON backup
+**Fix:** Time Travel D1
 
 ```bash
-# 1. Find the latest backup on the `backups/db` branch or GitHub Actions artifacts
-#    → https://github.com/bmghappmixtun/edutunisie/actions/workflows/nightly-backup.yml
-#    → Download the most recent artifact
-#
-# 2. Extract to local directory
-mkdir -p backups/db/latest
-cd backups/db/latest
-# (unzip the artifact)
-ls -la
+# 1. Créer un bookmark juste AVANT la migration fautive (API CF)
+#    POST /accounts/{acc}/d1/database/{db}/bookmarks
+#    { "name": "avant-migration-xxx", "timestamp": "<epoch ms>" }
 
-# 3. Verify backup integrity
-cat schema.json | head -30
-# Should show all tables with row counts
+# 2. Restaurer sur ce bookmark (via le dashboard D1 → Time Travel)
+#    → Workers & Pages → D1 → examanet-pdf-prod → Time Travel → Restore
 
-# 4. Create a new Neon project
-#    → https://console.neon.tech → New Project
-#    → Copy the new DATABASE_URL
-
-# 5. Update DATABASE_URL locally
-#    → Edit .env.local with the new connection string
-#    → Edit Vercel env vars with the new connection string
-
-# 6. Run schema migration to create empty tables
-npx prisma migrate deploy
-
-# 7. Restore data
-node scripts/backup/db-restore.mjs --dir=backups/db/latest --mode=upsert
-
-# 8. Re-link blob storage
-#    → Update BLOB_READ_WRITE_TOKEN if blobs are on a new store
-#    → All TeacherFile.fileUrl values may need updating
-
-# 9. Verify
-node scripts/backup/env-check.mjs
-npm run dev  # test locally
-```
-
-**Time:** 1-2 hours
-
----
-
-## 🟢 Scenario 5 — Need to rollback a single bad record
-
-**Symptom:** A specific user/resource/comment has wrong data, want to revert just that.
-
-**Cause:** Botched import or admin error.
-
-**Fix:** Use JSON backup to find the old value, update manually
-
-```bash
-# 1. Find the backup containing the record
-#    (probably yesterday's dump in backups/db/YYYY-MM-DD/)
-
-# 2. Search for the record
-cat backups/db/2026-07-08/resource.json | jq '.[] | select(.id == "abc123")'
-
-# 3. Apply manually via Prisma Studio
-npx prisma studio
-# → Find the record → paste the old values → Save
+# 3. Rejouer la migration corrigée
+npx wrangler d1 execute examanet-pdf-prod --file=./migrations/0016_xxx.sql --config wrangler.prod.jsonc
 ```
 
 **Time:** 5-10 minutes
 
 ---
 
-## 🟡 Scenario 6 — Suspicious activity / data leak
+## 🟡 Scenario 3 — Les PDF ne sont plus servis (bucket R2 vide / objet supprimé)
 
-**Symptom:** Logs show weird patterns, admin account has unexpected changes, files are 404'ing, etc.
+**Symptom:** `/api/file/<clé>` renvoie 404, les pages de ressource n'affichent plus le PDF.
 
-**Cause:** Compromised credentials, botched CI/CD, leaked env vars.
+**Cause:** Suppression accidentelle d'objets, ou mauvais binding `PDFS_BUCKET`.
 
-**Fix:** Security incident response
-1. **Rotate all secrets immediately:**
-   - Vercel tokens: https://vercel.com/account/tokens
-   - GitHub PAT: https://github.com/settings/tokens
-   - Neon password: Settings → Reset
-   - Resend API key: https://resend.com/api-keys
-   - OpenAI API key: https://platform.openai.com/api-keys
-2. **Update env vars in Vercel** with new values
-3. **Audit git history** for leaked secrets: `git log -p | grep -i "token\|secret\|password"`
-4. **Check DB for new admin accounts**: `npx prisma studio` → User table
-5. **Snapshot the current state** before any cleanup: `node scripts/backup/db-dump.mjs`
-6. **Contact Mehdi** (`boutiti.mehdi@gmail.com`) if unsure
+**Diagnostic :**
+```bash
+# 1. Le binding est-il bon ?
+npx wrangler secret list --config wrangler.prod.jsonc   # noms seulement
+#    + vérifier r2_buckets dans wrangler.prod.jsonc
+
+# 2. L'objet existe-t-il ?
+curl -sS -o /dev/null -w "%{http_code}\n" \
+  "https://examanet.com/api/file/teacher-library/<id>/imported/<nom>.pdf"
+
+# 3. Inventaire de ce qui manque (le blob est lisible sans token)
+python3 scripts/probe-r2-missing.py     # compare DB ↔ R2
+```
+
+**Restore :**
+- **Versioning activé** sur le bucket → restores ponctuels.
+- **Sinon** : re-téléverser depuis la source (Jotform, imports teacher, scripts d'import).
+- La clé R2 = le chemin stocké dans `Resource.fileUrl` (`/api/file/<clé>`) — **ne pas renommer les clés**.
+
+**Time:** minutes à heures selon le volume.
+
+---
+
+## 🟡 Scenario 4 — La base D1 est corrompue / vide
+
+**Symptom:** Toutes les requêtes échouent, pages vides.
+
+**Fix:** Restore depuis l'export JSON
+
+```bash
+# 1. Récupérer le dernier backup (branche backups/db ou artifact GitHub Actions)
+git clone --branch backups/db https://github.com/bmghappmixtun/examanet.git backups/db
+
+# 2. Vérifier l'intégrité (row counts par table)
+cat backups/db/latest/schema.json | head -30
+
+# 3. Recréer le schema
+npx wrangler d1 execute examanet-pdf-prod --file=./drizzle-migrations/0000_tiresome_the_leader.sql --config wrangler.prod.jsonc
+
+# 4. Restaurer les données
+node scripts/backup/db-restore.mjs --dir=backups/db/latest --mode=upsert
+
+# 5. Vérifier
+curl -sS https://examanet-prod.examanet-poc.workers.dev/api/health
+```
+
+**Time:** 1-2 heures
+
+---
+
+## 🟢 Scenario 5 — Revert d'un enregistrement isolé
+
+**Symptom:** Un user/resource/comment a une valeur fausse.
+
+**Fix:** Retrouver la valeur dans l'export JSON et corriger à la main.
+
+```bash
+cat backups/db/2026-11-29/resource.json | jq '.[] | select(.id == "abc123")'
+# → corriger via l'admin ou l'API D1
+```
+
+**Time:** 5-10 minutes
+
+---
+
+## 🟡 Scenario 6 — Activité suspecte / fuite de données
+
+**Symptom:** Logs anormaux, compte admin inattendu, fichiers 404, secrets exposés.
+
+**Fix :** réponse à incident
+1. **Rotation immédiate des secrets :**
+   - Cloudflare : `npx wrangler secret put <NAME> --config wrangler.prod.jsonc`
+   - GitHub PAT : https://github.com/settings/tokens
+   - Resend : https://resend.com/api-keys
+   - OpenAI : https://platform.openai.com/api-keys
+   - CF API token : https://dash.cloudflare.com/profile/api-tokens
+2. **Auditer l'historique git** : `bash scripts/security/scan-secrets.sh --history`
+3. **Vérifier les comptes admin** : table `User` de D1
+4. **Snapshot de l'état** avant tout nettoyage : `node scripts/backup/db-dump.mjs`
+5. **Contacter Mehdi** (`boutiti.mehdi@gmail.com`) en cas de doute.
 
 **Time:** 30-60 minutes
 
@@ -203,23 +166,23 @@ npx prisma studio
 
 ## Maintenance
 
-### Daily (automated)
-- ✅ GitHub Action `nightly-backup.yml` runs at 03:00 UTC
-- ✅ Pushes JSON dump to `backups/db/` branch
-- ✅ Uploads artifact (90-day retention)
+### Quotidien (automatisé)
+- ✅ GitHub Action `nightly-backup.yml` → export JSON vers la branche `backups/db/`
+- ✅ Artifact conservé 90 jours
+- ✅ `cf-observability-sync` remplit la table `CloudflareLog`
 
-### Weekly (manual, 5 min)
-- Check GitHub Actions tab for backup failures
-- Verify `backups/db/MANIFEST.json` is being updated
+### Hebdomadaire (manuel, 5 min)
+- Vérifier que le backup JSON est bien mis à jour
+- Vérifier l'absence d'échec de déploiement dans GitHub Actions
 
-### Monthly (manual, 15 min)
-- Test restore: download latest artifact, run `--dry-run` restore
-- Review `backups/blob/YYYY-MM-DD/summary.json` for unexpected growth
-- Verify Vercel deploys are succeeding
+### Mensuel (manuel, 15 min)
+- Tester une restauration : `--dry-run` sur le dernier export
+- Vérifier que le bucket R2 et la table D1 sont cohérents
+- Vérifier que le déploiement prod est vert
 
-### Quarterly (manual, 1 hour)
-- Full DR drill: pick a backup, restore to a temp Neon branch, verify app works
-- Update this doc with any new scenarios encountered
+### Trimestriel (manuel, 1 h)
+- Drill complet : restaurer dans un bucket D1 de test et vérifier l'app
+- Mettre à jour ce document avec les nouveaux scénarios
 
 ---
 
@@ -236,16 +199,14 @@ npx prisma studio
 
 | Script | Purpose | Where it runs |
 |--------|---------|---------------|
-| `scripts/backup/db-dump.mjs` | Dump all 26 tables to JSON | Manual + GitHub Action |
-| `scripts/backup/blob-inventory-from-db.mjs` | List all blob URLs from DB | Manual |
-| `scripts/backup/blob-inventory.mjs` | List blob URLs via Vercel API | Manual (needs `BLOB_READ_WRITE_TOKEN`) |
-| `scripts/backup/env-vars-doc.mjs` | Document all env vars (redacted) | Manual |
-| `scripts/backup/env-check.mjs` | Verify all required env vars set | Pre-deploy check |
-| `scripts/backup/db-restore.mjs` | Restore DB from JSON dump | Emergency only |
+| `scripts/backup/db-dump.mjs` | Export des tables D1 en JSON | Manuel + GitHub Action |
+| `scripts/backup/db-restore.mjs` | Restauration D1 depuis l'export JSON | Urgence |
+| `scripts/backup/env-vars-doc.mjs` | Documente les variables (redacted) | Manuel |
+| `scripts/backup/env-check.mjs` | Vérifie les variables requises | Avant déploiement |
+| `scripts/backup/code-mirror-r2.mjs` | Miroir du code dans R2 | Manuel |
 
 ---
 
 ## Related docs
-- [env-vars.md](./env-vars.md) — Environment variables reference
-- [../security-credential-exposure-incident.md](../security-credential-exposure-incident.md) — Past Neon credential leak
-- [../architecture/decisions.md](../architecture/decisions.md) — Why we chose Neon + Vercel Blob
+- [../architecture.md](../architecture.md) — Stack technique
+- [../../DEPLOYMENT.md](../../DEPLOYMENT.md) — Commandes de déploiement

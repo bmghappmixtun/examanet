@@ -1,6 +1,6 @@
 'use client';
 // V2: "Aurora Border" — Animated conic gradient ring + Sunset gradient inner fill.
-// Stripe/Linear/Vercel 2026 style. Inner fill: orange → pink → purple (sunset).
+// Stripe/Linear 2026 style. Inner fill: orange → pink → purple (sunset).
 import { Link } from '@/i18n/navigation';
 
 export function ConnexionV2() {

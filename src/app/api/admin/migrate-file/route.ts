@@ -15,7 +15,7 @@ const ALLOWED_PREFIXES = [
 /**
  * POST /api/admin/migrate-file
  *
- * One-off migration endpoint: fetches a file from any upstream URL (Vercel Blob, bacweb.tn, etc.)
+ * One-off migration endpoint: fetches a file from any upstream URL (R2, bacweb.tn, etc.)
  * and uploads it to R2.
  *
  * Body: { key: string, url: string }

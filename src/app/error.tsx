@@ -17,9 +17,9 @@ import { generateErrorReference } from '@/lib/errors/types';
  * loading. This is honest about the state without alarming the user.
  *
  * The actual error is still logged to the error reporter (beacon POST
- * to /api/errors/log) so we can track issues from the Vercel logs.
+ * to /api/errors/log) so we can track issues from the Worker logs.
  *
- * On Vercel (or any working environment), the error.tsx still catches
+ * In a working environment, error.tsx still catches
  * ChunkLoadError and other transient errors via the auto-reload logic.
  */
 export default function Error({

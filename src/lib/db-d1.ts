@@ -3,7 +3,7 @@
  * D1 helpers for admin pages.
  *
  * 2026-08-30: Converted from prisma-compat to raw D1 SQL because prisma-compat
- * hits Neon (Hyperdrive) which has no user/catalog data.
+ * hits the decommissioned PostgreSQL DB which has no user/catalog data.
  */
 import { getCloudflareContext } from '@opennextjs/cloudflare';
 

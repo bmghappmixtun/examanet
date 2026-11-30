@@ -106,7 +106,7 @@ function contentDisposition(ascii: string): string {
  * 2026-11-12 — LECTURE DIRECTE DANS R2 (correction du 502 sur 100 % des
  * téléchargements).
  *
- * Après la migration Vercel Blob → R2, `Resource.fileUrl` contient un CHEMIN
+ * Après la migration Blob → R2, `Resource.fileUrl` contient un CHEMIN
  * RELATIF (`/api/file/teacher-library/<teacherId>/imported/xxx.pdf`) :
  * les 15 421 ressources PUBLISHED n'ont AUCUNE URL absolue (vérifié en D1).
  *

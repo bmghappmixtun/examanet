@@ -1,9 +1,7 @@
 // 2026-09-07: Serve static OG image (was disabled in POC).
-// Dynamic per-page OG generation with @vercel/og requires a TTF font
-// that bloats the bundle by ~1.5MB. For now we use a single static
-// image at /og-image.png (1200x630) and add the page title via the
-// OG meta tag. When bundle bloat becomes a concern, switch to
-// @vercel/og with a subset font.
+// Dynamic per-page OG generation requires a TTF font that bloats the
+// bundle by ~1.5MB. For now we use a single static image at
+// /og-image.png (1200x630) and add the page title via the OG meta tag.
 //
 // CF Workers cannot read the local filesystem at runtime, so we
 // redirect to the static asset served via the ASSETS binding.

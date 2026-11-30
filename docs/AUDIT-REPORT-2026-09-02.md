@@ -1,7 +1,7 @@
 # 📊 AUDIT REPORT - EduTunisie (CF Workers)
 **Date**: 2026-09-02
 **Worker version**: f7aba346-288c-406b-a9ab-4960d041499a
-**Platform**: Cloudflare Workers + D1 + R2 + Hyperdrive (Neon)
+**Platform**: Cloudflare Workers + D1 + R2
 
 ---
 
@@ -33,7 +33,7 @@
 ### 🚨 CRITICAL: /api/health has 80% error rate
 - **Cold start**: 0% success (5/5 fail with "error code: 1101")
 - **After warmup**: 20% success (2/10)
-- **Root cause**: Prisma + Hyperdrive (Neon) connection failing intermittently
+- **Root cause**: Prisma + Hyperdrive connection failing intermittently
 - Each 500: ~50ms (fast fail)
 - Each 200: ~1100ms (Hyperdrive connection works)
 - **Why users see this**: /api/health is called by the monitoring, but more importantly, Hyperdrive is used by several other endpoints via Prisma
@@ -58,7 +58,7 @@
 
 ## 🔍 ROOT CAUSE ANALYSIS
 
-### Hyperdrive (Neon) issues
+### Hyperdrive issues
 The Prisma/Hyperdrive stack is causing 80% of `/api/health` failures:
 - **Worker isolate cold start**: Hyperdrive connection takes ~1s to establish on first request
 - **Subsequent requests**: Mostly fail with the same connection

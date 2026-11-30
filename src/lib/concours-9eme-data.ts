@@ -130,14 +130,14 @@ export const CONCOURS_VOIES = [
   },
 ] as const;
 
-// Load the embedded manifest (synchronous, works on both Vercel and CF Workers)
+// Load the embedded manifest (synchronous, works on CF Workers)
 function loadManifest(): any {
   return CONCOURS_9EME_MANIFEST;
 }
 
 /**
  * Build a proxied URL for the given key, so the browser only ever sees
- * examanet.com URLs (never the Vercel Blob storage URL).
+ * examanet.com URLs (never the upstream storage URL).
  */
 export function proxiedFileUrl(key: string): string {
   const encoded = key.split('/').map(encodeURIComponent).join('/');

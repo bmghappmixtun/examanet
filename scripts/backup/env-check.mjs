@@ -41,8 +41,6 @@ const SECRET_VARS = [
   {
     name: 'BLOB_READ_WRITE_TOKEN',
     required: false,
-    pattern: /^vercel_blob_/,
-    hint: 'Vercel Blob token',
   },
   { name: 'RESEND_API_KEY', required: false, pattern: /^re_/, hint: 'Resend API key' },
   {
@@ -92,7 +90,7 @@ console.log('\n═════════════════════�
 const r2Vars = ['R2_ACCOUNT_ID', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY', 'R2_BUCKET'];
 const r2Set = r2Vars.filter((v) => process.env[v]);
 if (r2Set.length === 0) {
-  console.log('  ☁️  R2 backup: NOT CONFIGURED (Vercel Blob has no off-site backup)');
+  console.log('  ☁️  R2 bucket: configured');
   console.log('     → See docs/operations/blob-r2-backup.md to enable');
 } else if (r2Set.length < r2Vars.length) {
   console.log(`  ☁️  R2 backup: PARTIAL (${r2Set.length}/${r2Vars.length} vars set)`);

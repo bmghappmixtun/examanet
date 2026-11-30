@@ -6,7 +6,7 @@
  *    our Worker so the browser never sees a third-party URL).
  *  - Local dev: ./public/uploads.
  *
- * Vercel Blob is no longer used for any code path (upload, delete, or serve).
+ * Blob storage is no longer used for any code path (upload, delete, or serve).
  * All files live in R2.
  */
 import { promises as fs } from 'fs';
@@ -85,7 +85,7 @@ export async function deleteFile(keyOrUrl: string): Promise<void> {
     }
     return;
   }
-  // External URL (e.g. an old Vercel Blob link stored before migration).
+  // External URL (e.g. an old external link stored before migration).
   // We no longer touch external storage — only R2.
   if (keyOrUrl.startsWith('http')) {
     return;

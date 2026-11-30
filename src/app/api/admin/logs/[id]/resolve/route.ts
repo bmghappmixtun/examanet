@@ -16,14 +16,14 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ id:
   
   try {
     // Try CloudflareLog first
-    const vercel = await db.$queryRaw<any[]>`
+    const cfLog = await db.$queryRaw<any[]>`
       UPDATE "CloudflareLog" 
       SET reviewed = true, "reviewedAt" = NOW(), "updatedAt" = NOW()
       WHERE id = ${id}
       RETURNING id
     `;
     
-    if (vercel.length > 0) {
+    if (cfLog.length > 0) {
       return NextResponse.json({ ok: true, type: 'cloudflarelog', id });
     }
     

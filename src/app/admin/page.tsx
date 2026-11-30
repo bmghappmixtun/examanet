@@ -2,7 +2,7 @@
 /**
  * /admin dashboard
  *
- * 2026-08-30: Rewrote to use raw D1 SQL (prisma-compat points at Neon which
+ * 2026-08-30: Rewrote to use raw D1 SQL (prisma-compat points at the legacy
  * has no data). Same KPI numbers and layout, just D1 direct.
  */
 import { redirect } from 'next/navigation';

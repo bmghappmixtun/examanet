@@ -1,7 +1,7 @@
 // @ts-nocheck
 /**
  * Agent poll endpoint
- * Called by Vercel Cron to aggregate unseen errors and prepare a digest
+ * Called by CF Cron to aggregate unseen errors and prepare a digest
  * for the next Mavis session.
 
 The endpoint:

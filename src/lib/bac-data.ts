@@ -112,7 +112,7 @@ export const BAC_SUBJECTS: BacSubject[] = [
 
 // =============================================================================
 // MANIFEST LOADER
-// Uses the embedded BAC_MANIFEST (works on both Vercel and CF Workers).
+// Uses the embedded BAC_MANIFEST (works on CF Workers).
 // =============================================================================
 function loadManifest(): any {
   return BAC_MANIFEST;
@@ -142,7 +142,7 @@ function parseKey(
 
 /**
  * Build a proxied URL for the given key, so the browser only ever sees
- * examanet.com URLs (never the Vercel Blob storage URL).
+ * examanet.com URLs (never the upstream storage URL).
  */
 export function proxiedBacFileUrl(key: string): string {
   const encoded = key.split('/').map(encodeURIComponent).join('/');

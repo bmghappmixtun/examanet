@@ -83,10 +83,10 @@ export default function AdminErrorsPage() {
 
   // Clear history dialog state
   const [clearDialog, setClearDialog] = useState(false);
-  const [clearSource, setClearSource] = useState<'all' | 'vercel' | 'errorlog'>('all');
+  const [clearSource, setClearSource] = useState<'all' | 'cloudflare' | 'errorlog'>('all');
   const [clearDays, setClearDays] = useState<number | null>(null);
   const [clearing, setClearing] = useState(false);
-  const [preview, setPreview] = useState<{ vercel: number; errorlog: number } | null>(null);
+  const [preview, setPreview] = useState<{ cloudflare: number; errorlog: number } | null>(null);
 
   // Fetch function
   const fetchData = useCallback(async () => {
@@ -147,7 +147,7 @@ export default function AdminErrorsPage() {
       setClearDialog(false);
       // Refresh data
       await fetchData();
-      alert(`✓ ${d.deleted.vercel} entrée(s) Vercel + ${d.deleted.errorlog} entrée(s) ErrorLog supprimées`);
+      alert(`✓ ${d.deleted.cloudflare} entrée(s) Cloudflare + ${d.deleted.errorlog} entrée(s) ErrorLog supprimées`);
     } catch (e: any) {
       alert('Erreur : ' + e.message);
     } finally {
@@ -270,11 +270,11 @@ export default function AdminErrorsPage() {
                   <label className="text-sm font-medium text-slate-700">Source</label>
                   <select
                     value={clearSource}
-                    onChange={e => setClearSource(e.target.value as 'all' | 'vercel' | 'errorlog')}
+                    onChange={e => setClearSource(e.target.value as 'all' | 'cloudflare' | 'errorlog')}
                     className="mt-1 w-full px-3 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
                   >
-                    <option value="all">Toutes ({preview?.vercel != null && preview?.errorlog != null ? preview.vercel + preview.errorlog : '…'} entrées)</option>
-                    <option value="vercel">Vercel uniquement ({preview?.vercel ?? '…'})</option>
+                    <option value="all">Toutes ({preview?.cloudflare != null && preview?.errorlog != null ? preview.cloudflare + preview.errorlog : '…'} entrées)</option>
+                    <option value="cloudflare">Cloudflare uniquement ({preview?.cloudflare ?? '…'})</option>
                     <option value="errorlog">ErrorLog uniquement ({preview?.errorlog ?? '…'})</option>
                   </select>
                 </div>
@@ -297,8 +297,8 @@ export default function AdminErrorsPage() {
                   <div className="bg-slate-50 border border-slate-200 rounded-lg p-3 text-sm">
                     <strong>Suppression prévue :</strong>
                     <ul className="mt-1 text-slate-600">
-                      {clearSource !== 'errorlog' && <li>• {preview.vercel} entrée(s) Vercel</li>}
-                      {clearSource !== 'vercel' && <li>• {preview.errorlog} entrée(s) ErrorLog</li>}
+                      {clearSource !== 'errorlog' && <li>• {preview.cloudflare} entrée(s) Cloudflare</li>}
+                      {clearSource !== 'cloudflare' && <li>• {preview.errorlog} entrée(s) ErrorLog</li>}
                     </ul>
                   </div>
                 )}

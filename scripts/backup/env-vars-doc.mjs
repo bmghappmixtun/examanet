@@ -13,7 +13,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const ENV_FILES = ['.env', '.env.local', '.env.example', '.vercel/.env.development.local'];
+const ENV_FILES = ['.env', '.env.local', '.env.example', '.dev.vars'];
 
 // Vars we should NEVER log content of (just count chars)
 const SECRET_VARS = [
@@ -26,7 +26,6 @@ const SECRET_VARS = [
   'SEED_TOKEN',
   'I_LOVE_API_KEY',
   'I_LOVE_API_PUBLIC_KEY',
-  'VERCEL_OIDC_TOKEN',
   'GITHUB_TOKEN',
   'GITLAB_TOKEN',
 ];
@@ -72,14 +71,14 @@ const lines = [
   '## How to restore',
   '',
   '1. Create `.env.local` at the project root',
-  '2. Copy each variable below from the last known good source (1Password, Vercel dashboard, or this backup)',
+  '2. Copy each variable below from the last known good source (1Password, Cloudflare Worker secrets, or this backup)',
   '3. Run `npx prisma generate` after editing',
   '4. Verify with `node -e "require(\'dotenv\').config(); console.log(process.env.DATABASE_URL?.length)"`',
   '',
-  '## Production secrets in Vercel',
+  '## Production secrets (Cloudflare Workers)',
   '',
-  'Production values live in **Vercel Dashboard → Project → Settings → Environment Variables**.',
-  'Vercel OIDC token does NOT grant API access to read them back — you must copy them manually.',
+  'Production values live in the **Cloudflare Worker secrets** (`wrangler secret put`).',
+  'The Cloudflare API does NOT return secret values — you must copy them manually.',
   '',
   '## Variable inventory',
   '',
@@ -100,7 +99,7 @@ for (const key of sortedKeys) {
 lines.push('');
 lines.push('## Required for production');
 lines.push('');
-lines.push('These must be set in Vercel dashboard for the prod environment:');
+lines.push('These must be set as Cloudflare Worker secrets for the prod environment:');
 lines.push('');
 for (const key of sortedKeys) {
   if (isSecret(key)) {

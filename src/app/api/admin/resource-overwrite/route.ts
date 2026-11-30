@@ -5,7 +5,7 @@ export const dynamic = 'force-dynamic';
  * POST /api/admin/resource-overwrite
  * Overwrite the file for an existing Resource with a new PDF.
  *
- * 2026-09-07: Migrated from Vercel Blob to R2 (Phase 9).
+ * 2026-09-07: Migrated from Blob to R2 (Phase 9).
  * Uses a NEW path to bypass any CDN cache.
  */
 import { NextRequest, NextResponse } from 'next/server';
@@ -65,7 +65,7 @@ export async function POST(req: NextRequest) {
     const newFilename = `${Date.now()}-${Math.random().toString(36).substring(2, 10)}-${resourceId.substring(0, 6)}.pdf`;
     const newKey = `${keyDir}${newFilename}`;
 
-    // 2026-09-07: R2 migration — use uploadFile (was put() to Vercel Blob)
+    // 2026-09-07: R2 migration — use uploadFile (was put() to the Blob store)
     const result = await uploadFile(newKey, pdfBuffer, 'application/pdf');
 
     // ============================================================
@@ -124,7 +124,7 @@ export async function POST(req: NextRequest) {
     // Try to delete old R2 key (best effort)
     if (oldKey && oldKey !== result.key) {
       try {
-        // 2026-09-07: R2 migration — use deleteFile (was del() from Vercel Blob)
+        // 2026-09-07: R2 migration — use deleteFile (was del() from the Blob store)
         await deleteFile(oldUrl);
       } catch (e) {
         // Ignore

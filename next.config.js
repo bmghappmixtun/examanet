@@ -22,7 +22,6 @@ const nextConfig = {
       { protocol: 'https', hostname: 'pub-*.r2.dev' },
       { protocol: 'https', hostname: '*.r2.dev' },
       { protocol: 'https', hostname: '*.r2.cloudflarestorage.com' },
-      { protocol: 'https', hostname: '*.public.blob.vercel-storage.com' },
       { protocol: 'https', hostname: '*.amazonaws.com' },
       { protocol: 'https', hostname: 'lh3.googleusercontent.com' }, // Google avatars
       { protocol: 'https', hostname: 'platform-lookaside.fbsbx.com' }, // Facebook avatars
@@ -32,7 +31,7 @@ const nextConfig = {
   },
   experimental: {
     serverActions: { bodySizeLimit: '50mb' },
-    // 2026-07-30: Expanded for build perf (Vercel build time optimization).
+    // 2026-07-30: Expanded for build perf.
     // Each entry enables tree-shaking so only used icons/parts ship.
     optimizePackageImports: [
       'lucide-react',
@@ -202,10 +201,9 @@ const nextConfig = {
               "font-src 'self' https://fonts.gstatic.com data:",
               "img-src 'self' data: blob: https:",
               "media-src 'self' https: blob:",
-              "frame-src 'self' https://*.youtube.com https://*.vimeo.com https://*.public.blob.vercel-storage.com",
-              // SECURITY: connect-src must include Vercel Blob storage (where PDFs are hosted)
+              "frame-src 'self' https://*.youtube.com https://*.vimeo.com",
               // for the React PDF viewer to fetch them. Also includes R2 (backup storage) + analytics.
-              "connect-src 'self' https://*.examanet.com https://*.r2.dev https://*.amazonaws.com https://*.google-analytics.com https://*.googletagmanager.com https://www.google.com https://*.public.blob.vercel-storage.com blob:",
+              "connect-src 'self' https://*.examanet.com https://*.r2.dev https://*.amazonaws.com https://*.google-analytics.com https://*.googletagmanager.com https://www.google.com blob:",
               "worker-src 'self' blob:",
               "child-src 'self' blob:",
               "object-src 'none'",

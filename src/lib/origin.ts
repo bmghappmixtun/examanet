@@ -3,7 +3,7 @@ import { NextRequest } from 'next/server';
 /**
  * Build an absolute URL relative to the incoming request's origin.
  * Always uses the request's URL — works in dev, in production on CF Workers,
- * and doesn't depend on Vercel-specific env vars.
+ * and doesn't depend on platform-specific env vars.
  *
  * Falls back to NEXT_PUBLIC_SITE_URL (build-time constant) or NEXTAUTH_URL
  * if the request URL can't be parsed. Localhost is the final fallback.

@@ -89,20 +89,17 @@ edutunisie/
 
 ---
 
-## 🌐 Déploiement (Vercel — gratuit)
+## 🌐 Déploiement (Cloudflare Workers)
 
-1. Poussez le code sur GitHub
-2. Créez un projet sur [Vercel](https://vercel.com)
-3. Connectez votre repo
-4. Ajoutez les variables d'environnement :
-   - `DATABASE_URL` → URL PostgreSQL (Supabase, Neon, Railway)
-   - `NEXTAUTH_URL` → URL de votre site
-   - `NEXTAUTH_SECRET` → Clé secrète aléatoire
-5. Deploy !
+La plateforme est déployée sur **Cloudflare Workers** (OpenNext) + **D1** (base) + **R2** (fichiers).
 
-Pour **supabase** :
-```
-DATABASE_URL="postgresql://user:password@host:5432/dbname"
+1. Poussez le code sur GitHub (`main`) → `.github/workflows/deploy.yml` construit et déploie automatiquement.
+2. Les secrets vivent dans les **Worker secrets** Cloudflare (`wrangler secret put <NAME>`), jamais dans Git.
+3. Les bindings (D1 `DB`, R2 `PDFS_BUCKET`, KV, queues) sont déclarés dans `wrangler.prod.jsonc`.
+
+Pour un déploiement manuel :
+```bash
+npm run build && npx wrangler deploy --config wrangler.prod.jsonc
 ```
 
 ---

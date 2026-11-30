@@ -1,7 +1,7 @@
 #!/bin/bash
 # Cron: nightly cleanup of View table
 # - Keep last 90 days of page views (more than enough for trending/analytics)
-# - Run nightly at 3 AM UTC via Vercel Cron or similar
+# - Run nightly at 3 AM UTC via CF Cron Triggers
 
 set -e
 cd /workspace/edutunisie

@@ -219,7 +219,7 @@ model Resource {
   status          String @default("DRAFT")
 
   fileKey         String
-  /// Public URL of the file (Vercel Blob or R2). Unique per file — prevents accidental re-imports of the same blob.
+  /// Public URL of the file (R2). Unique per file — prevents accidental re-imports of the same blob.
   fileUrl         String         @unique
   fileSize        Int            @default(0)
   pageCount       Int?
@@ -227,7 +227,7 @@ model Resource {
   thumbnailUrl    String?
   /// 2026-08-24: R2 object key for this file (same as fileKey/pathname). NULL until
   /// the r2Key migration runs on the CF POC database (see scripts/_one-off/populate-r2key.mjs).
-  /// The Vercel site continues to use fileUrl (Vercel Blob); the CF POC uses r2Key when set.
+  /// The legacy site used fileUrl; the CF deployment uses r2Key when set.
   r2Key           String?
 
   classId         String?
@@ -466,7 +466,7 @@ model TeacherFile {
   pdfSize           Int?
   conversionStatus  String?  // PENDING, SUCCESS, FAILED
   /// 2026-08-24: R2 object keys (NULL until populated by the migration script on the CF POC DB).
-  /// CF proxy route uses these when set; Vercel site keeps using fileUrl/pdfUrl.
+  /// CF proxy route uses these when set; the legacy site kept using fileUrl/pdfUrl.
   r2Key             String?  // R2 key for the original file (same as fileKey)
   r2PdfKey          String?  // R2 key for the generated PDF (same as pdfKey)
 
@@ -877,9 +877,9 @@ model ErrorLog {
   userId          String?
   // User email (denormalized for emails without join)
   userEmail       String?
-  // Vercel region
+  // Region
   region          String?
-  // Vercel request ID (for log correlation)
+  // Request ID (for log correlation)
   requestId       String?
   // Additional context (component, action, etc.)
   context         Json?
@@ -926,45 +926,3 @@ enum ErrorSeverity {
   CRITICAL
 }
 
-// ============================================================================
-// VercelLog: Runtime logs from Vercel via Log Drain
-// ============================================================================
-model VercelLog {
-  id                String   @id @default(cuid())
-  // External ID from Vercel (for dedup)
-  externalId        String   @unique
-  // Timestamp from Vercel
-  timestamp         DateTime
-  // Log level
-  level             String   // "error" | "warning" | "info"
-  // Vercel metadata
-  deploymentId      String?
-  source            String?  // "function" | "edge" | "build" | "static"
-  domain            String?
-  // Request details
-  requestMethod     String?
-  requestPath       String?
-  responseStatusCode Int?
-  requestId         String?
-  // Environment
-  environment       String?  // "production" | "preview"
-  branch            String?
-  cache             String?
-  // The actual log content
-  message           String   @db.Text
-  // Project
-  projectId         String?
-  // Has been reviewed by the user/agent?
-  reviewed          Boolean  @default(false)
-  reviewedAt        DateTime?
-  // Timestamps
-  createdAt         DateTime @default(now())
-  updatedAt         DateTime @updatedAt
-
-  @@index([level, timestamp])
-  @@index([deploymentId, timestamp])
-  @@index([requestPath, timestamp])
-  @@index([responseStatusCode, timestamp])
-  @@index([reviewed, timestamp])
-  @@index([timestamp])
-}

@@ -19,7 +19,7 @@ import { tmpdir } from 'os';
 const execAsync = promisify(exec);
 
 export const runtime = 'nodejs'; // Required for child_process, fs
-export const maxDuration = 60; // Vercel max for hobby plan
+export const maxDuration = 60; // max duration of the Worker route
 
 const PROXY_BASE = process.env.NEXT_PUBLIC_SITE_URL || 'https://examanet.com';
 const INTERNAL_TOKEN = process.env.INTERNAL_BULK_TOKEN || 'devmanet-bulk-2026';

@@ -1,4 +1,3 @@
-// Vercel force rebuild - real change for Vercel to detect
 // 2026-07-30: removed 'use client' — was forcing the entire 653-line card
 // to ship as client JS. The only client state was a hover tooltip, which
 // has been extracted to AiBadge.tsx (a 25-line client island using pure

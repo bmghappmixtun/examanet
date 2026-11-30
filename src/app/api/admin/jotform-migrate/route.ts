@@ -69,7 +69,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Not a valid PDF' }, { status: 502 });
     }
 
-    // Upload to Vercel Blob
+    // Upload to R2
     const safeName = filename.replace(/[^a-zA-Z0-9.\-_]/g, '_');
     const key = `teacher-library/${teacherId}/jotform/${submissionId}-${Date.now()}-${safeName}`;
     const blob = await uploadFile(key, buffer, 'application/pdf');

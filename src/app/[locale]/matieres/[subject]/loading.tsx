@@ -6,7 +6,7 @@ import { Loader2, BookOpen, FileText, GraduationCap } from 'lucide-react';
  *
  * Why: /matieres/physique is heavy (3,157 resources, 7 parallel facets).
  * Without this, users see a frozen screen until the server responds,
- * or worse — a 500 error if Vercel times out during cold start.
+ * or worse — a 500 error if the Worker times out during a cold start.
  *
  * Design: animated 3-icon row + skeleton grid for resources.
  * Uses only Tailwind classes (no inline <style>) to avoid RSC issues.

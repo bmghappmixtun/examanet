@@ -30,7 +30,7 @@ TEST_FILES = [
 client = OpenAI(api_key=os.environ['OPENAI_API_KEY'])
 
 def get_blob_text(file_url):
-    """Download via Vercel Blob URL, extract text with PyPDF."""
+    """Download via the R2 proxy URL, extract text with PyPDF."""
     try:
         r = requests.get(file_url, timeout=30)
         if r.status_code != 200:

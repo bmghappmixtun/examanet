@@ -2,7 +2,7 @@
 /**
  * Examanet Database Backup — Prisma-based JSON dump
  *
- * Dumps all critical tables to JSON files. This complements Neon PITR
+ * Dumps all critical tables to JSON files. This complements D1 Time Travel
  * (which only restores the whole DB) by giving us table-level snapshots
  * we can inspect, diff, and selectively restore.
  *

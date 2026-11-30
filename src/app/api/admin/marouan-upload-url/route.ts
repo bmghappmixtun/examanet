@@ -32,7 +32,7 @@ export async function POST(req: NextRequest) {
     // Get content type
     const contentType = response.headers.get('content-type') || 'application/pdf';
     
-    // 2026-09-07: R2 migration — use uploadFile (was put() to Vercel Blob)
+    // 2026-09-07: R2 migration — use uploadFile (was put() to the Blob store)
     const buffer = Buffer.from(await response.arrayBuffer());
     const result = await uploadFile(pathname, buffer, contentType);
 

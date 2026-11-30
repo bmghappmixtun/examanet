@@ -9,7 +9,7 @@ export const dynamic = 'force-dynamic';
  * The PDF processing (download + watermark removal + branding) is done
  * LOCALLY before calling this endpoint. This endpoint just:
  *   1. Receives the processed PDF
- *   2. Uploads to Vercel Blob
+ *   2. Uploads to R2
  *   3. Creates Resource + TeacherFile in DB
  *
  * Body (multipart/form-data):
@@ -181,7 +181,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // Upload PDF to Vercel Blob (public, on examanet)
+    // Upload PDF to R2 (public, on examanet)
     const filePath = `teacher-library/${teacher.id}/imported/${fileId}.pdf`;
     const pdfBuffer = Buffer.from(await file.arrayBuffer());
     const blob = await uploadFile(filePath, pdfBuffer, 'application/pdf');
