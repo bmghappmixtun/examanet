@@ -18,8 +18,13 @@
  *   déclenchait le mail, 2 à 8 fois par jour, sur un site à 0 % d'erreur)
  * 
  * Storage: Uses CF Workers KV (examanet-prod-app-cache namespace).
- * Key: "metric:{timestamp}:{path}" with { durationMs, statusCode }
+ * Key: "metric:{bucket_10min}:{timestamp}:{path_hash}:{uuid}" with { durationMs, statusCode }
  * Each request writes 1 entry. We keep last 30min of data.
+ *
+ * 2026-12-01 : le scan est limite aux seaux de 10 min de la fenetre + pagination
+ * plafonnee (voir METRIC_BUCKET_MS / MAX_LIST_PAGES). Avant, le scan parcourait tout le
+ * namespace — 2 298 450 operations `list` payantes sur la periode de facturation du
+ * 09/11 au 09/12 (6,49 $ d'overage), 4 min 33 par run, pour zero cle exploitable.
  */
 
 import { NextRequest, NextResponse } from 'next/server';
@@ -49,6 +54,31 @@ const MIN_SAMPLES = 20;
 const MIN_SLOW_SAMPLES = 2;
 const ALERT_COOLDOWN_MS = 30 * 60 * 1000; // 30 min
 const WINDOW_MS = 5 * 60 * 1000; // 5 min
+
+// 2026-12-01 — FIN DU SCAN PAGINÉ ILLIMITÉ (facture Cloudflare : 6,49 $ d'overage KV
+// « list » sur la période 09/11→09/12, soit 2 298 450 opérations `list` sur le seul
+// namespace APP_CACHE).
+//
+// Le scan d'origine listait TOUT le namespace avec le préfixe « metric: ». Or KV renvoie
+// `list_complete: false` tant qu'il reste des TOMBSTONES (clés expirées ou supprimées) à
+// parcourir, même quand `keys` est vide : le namespace accumulait ~800 000 tombstones et
+// chaque scan parcourait ~780 pages — soit 4 min 33 et ~1 000 opérations `list` par scan,
+// pour ne récupérer AUCUNE clé exploitable (les 40 suppressions observées sur 23 jours
+// prouvent que le nettoyage n'a jamais abouti).
+//
+// Correctif : les clés sont rangées dans des SEAUX DE 10 MINUTES (« metric:{bucket}:{ts}:… »)
+// et le scan ne liste QUE le(s) seau(x) de la fenêtre. Le préfixe court-circuite tout le
+// backlog de tombstones : 2 opérations `list` au lieu de ~1 000. La pagination est en outre
+// plafonnée (MAX_LIST_PAGES) : quoi qu'il arrive, un run ne peut plus partir en vrille.
+const METRIC_BUCKET_MS = 10 * 60 * 1000;
+const MAX_LIST_PAGES = 3;
+const BUCKET_PAD = 10;
+const BULK_GET_CHUNK = 25;
+
+/** Index de seau (10 min) d'un timestamp, en largeur fixe : tri lexicographique = chronologique. */
+function metricBucket(ts: number): string {
+  return String(Math.floor(ts / METRIC_BUCKET_MS)).padStart(BUCKET_PAD, '0');
+}
 const ENDPOINTS_TO_MONITOR = [
   '/api/health',
   '/api/ressources-data',
@@ -84,10 +114,34 @@ export async function GET(req: NextRequest) {
     // Aggregate by endpoint
     const stats = new Map<string, { total: number; errors: number; latencies: number[] }>();
     
-    for (const key of metricKeys) {
-      const value = await kv.get(key, { type: 'json' });
-      if (!value) continue;
-      const m = value as { path: string; durationMs: number; statusCode: number };
+    // Lecture par lots : le binding KV accepte un tableau de clés (1 appel au lieu de N).
+    // L'ancien code faisait un `get` séquentiel par clé : ~125 requêtes par run.
+    const metricValues: MetricEntry[] = [];
+    try {
+      for (let i = 0; i < metricKeys.length; i += BULK_GET_CHUNK) {
+        const chunk = metricKeys.slice(i, i + BULK_GET_CHUNK);
+        const res: any = await kv.get(chunk);
+        const raws: any[] = Array.isArray(res) ? res : [res];
+        for (const raw of raws) {
+          const entry = parseMetricEntry(raw);
+          if (entry) metricValues.push(entry);
+        }
+      }
+    } catch {
+      metricValues.length = 0;
+    }
+
+    // Repli : si le bulk get n'est pas supporté ou ne rend rien d'exploitable,
+    // lecture séquentielle (correcte, juste plus lente).
+    if (metricValues.length === 0 && metricKeys.length > 0) {
+      for (const key of metricKeys) {
+        const entry = parseMetricEntry(await kv.get(key, { type: 'json' }));
+        if (entry) metricValues.push(entry);
+      }
+    }
+
+    for (const value of metricValues) {
+      const m = value;
       
       if (!stats.has(m.path)) {
         stats.set(m.path, { total: 0, errors: 0, latencies: [] });
@@ -174,48 +228,81 @@ export async function GET(req: NextRequest) {
   }
 }
 
+interface MetricEntry {
+  path: string;
+  durationMs: number;
+  statusCode: number;
+  ts: number;
+}
+
 /**
- * List metric keys in the given time window.
- * Metric key format: "metric:{timestamp}:{path_hash}:{uuid}"
+ * Extrait une entrée de métrique d'une valeur KV.
+ *
+ * 2026-12-01 : le bulk get (`get(tableau)`) renvoie des CHAÎNES — l'option `type` ne
+ * s'applique pas aux lectures groupées — selon les versions du runtime. On accepte donc
+ * aussi bien une chaîne JSON qu'un objet déjà typé, et on écarte ce qui n'est pas une
+ * entrée exploitable.
+ */
+function parseMetricEntry(raw: any): MetricEntry | null {
+  if (raw === null || raw === undefined) return null;
+  let v = raw;
+
+  if (typeof v === 'string') {
+    try { v = JSON.parse(v); } catch { return null; }
+  }
+  if (v && typeof v === 'object' && typeof v.value === 'string') {
+    try { v = JSON.parse(v.value); } catch { return null; }
+  }
+  if (!v || typeof v !== 'object' || typeof v.path !== 'string') return null;
+
+  return v as MetricEntry;
+}
+
+/**
+ * Clés de métriques de la fenêtre [start, end].
+ * Ne liste QUE les seaux de 10 min concernés (2 au maximum pour une fenêtre de 5 min).
+ * Format de clé : "metric:{bucket}:{timestamp}:{path_hash}:{uuid}".
  */
 async function listKeysInWindow(kv: any, start: number, end: number): Promise<string[]> {
   const keys: string[] = [];
-  let cursor: string | undefined;
-  do {
-    const result: any = await kv.list({ prefix: 'metric:', cursor, limit: 1000 });
-    for (const k of result.keys || []) {
-      // Parse timestamp from key
-      const match = k.name.match(/^metric:(\d+):/);
-      if (match) {
-        const ts = parseInt(match[1]);
-        if (ts >= start && ts <= end) {
-          keys.push(k.name);
+  const b0 = Math.floor(start / METRIC_BUCKET_MS);
+  const b1 = Math.floor(end / METRIC_BUCKET_MS);
+
+  for (let b = b0; b <= b1; b++) {
+    const prefix = `metric:${metricBucket(b * METRIC_BUCKET_MS)}:`;
+    let cursor: string | undefined;
+
+    for (let page = 0; page < MAX_LIST_PAGES; page++) {
+      const result: any = await kv.list({ prefix, cursor, limit: 1000 });
+      for (const k of result.keys || []) {
+        const match = k.name.match(/^metric:\d+:(\d+):/);
+        if (match) {
+          const ts = parseInt(match[1], 10);
+          if (ts >= start && ts <= end) {
+            keys.push(k.name);
+          }
         }
       }
+      cursor = result.list_complete ? undefined : result.cursor;
+      if (!cursor) break;
     }
-    cursor = result.list_complete ? undefined : result.cursor;
-  } while (cursor);
+  }
+
   return keys;
 }
 
-async function cleanupOldMetrics(kv: any, beforeTs: number) {
-  let cursor: string | undefined;
-  let deleted = 0;
-  do {
-    const result: any = await kv.list({ prefix: 'metric:', cursor, limit: 1000 });
-    for (const k of result.keys || []) {
-      const match = k.name.match(/^metric:(\d+):/);
-      if (match) {
-        const ts = parseInt(match[1]);
-        if (ts < beforeTs) {
-          await kv.delete(k.name);
-          deleted++;
-        }
-      }
-    }
-    cursor = result.list_complete ? undefined : result.cursor;
-  } while (cursor);
-  return deleted;
+/**
+ * Nettoyage des anciennes clés de métriques.
+ *
+ * 2026-12-01 — SUPPRIMÉ. L'expiration TTL de 30 min est déjà posée sur CHAQUE clé
+ * (`expirationTtl: 1800`) : le nettoyage manuel était redondant. Pire, il constituant un
+ * SECOND scan paginé complet du namespace par run — soit la moitié des opérations `list`
+ * payantes. Et comme il ne terminait jamais (40 suppressions sur 23 jours), il ne
+ * supprimait rien. Les clés expirent d'elles-mêmes ; les tombstones qu'elles laissent
+ * derrière ne sont plus parcourus, le scan étant désormais limité au seau courant.
+ */
+async function cleanupOldMetrics(_kv: any, _beforeTs: number): Promise<number> {
+  return 0;
 }
 
 function formatAlertEmail(alerts: any[]): string {

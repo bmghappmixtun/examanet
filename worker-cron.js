@@ -59,6 +59,18 @@ function simpleHash(str) {
   return hash >>> 0;
 }
 
+/**
+ * Seau de 10 min d'un timestamp (largeur fixe → tri lexicographique = chronologique).
+ * 2026-12-01 : les clés de métriques sont rangées par seau pour que le scan de
+ * /api/cron/monitor-alerts puisse lister UNIQUEMENT la fenêtre qui l'intéresse, au lieu
+ * de parcourir tout le namespace (et son backlog de tombstones) — 2 298 450 opérations
+ * `list` payantes sur la période de facturation 09/11→09/12 (6,49 $ d'overage).
+ */
+const METRIC_BUCKET_MS = 10 * 60 * 1000;
+function metricBucket(ts) {
+  return String(Math.floor(ts / METRIC_BUCKET_MS)).padStart(10, '0');
+}
+
 /** Record metric to KV (fire-and-forget). */
 function recordMetric(env, ctx, path, statusCode, durationMs) {
   if (!env.APP_CACHE) return;
@@ -66,7 +78,7 @@ function recordMetric(env, ctx, path, statusCode, durationMs) {
     const ts = Date.now();
     const pathHash = simpleHash(path).toString(16);
     const uuid = crypto.randomUUID().split('-')[0];
-    const key = `metric:${ts}:${pathHash}:${uuid}`;
+    const key = `metric:${metricBucket(ts)}:${ts}:${pathHash}:${uuid}`;
     const entry = { path, durationMs, statusCode, ts };
     ctx.waitUntil(
       env.APP_CACHE.put(key, JSON.stringify(entry), { expirationTtl: 30 * 60 })
