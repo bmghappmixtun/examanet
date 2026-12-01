@@ -373,8 +373,9 @@ payantes.
 | Opérations `list` par invocation | ~1 000 – 2 850 | **2 – 3** |
 | Durée d'un run de la route | **273 s** (tuée ou 200 tardif) | **0,87 s** (dev) / **1,55 s** (prod) |
 | Endpoints réellement surveillés | ~0 (les pages parcourues étaient des tombstones) | **10** (prod) |
-| `list` sur APP_CACHE prod, fenêtre de 12 min avant déploiement | 1 547 | — |
-| `list` sur APP_CACHE prod, fenêtre de 28 min après déploiement | — | **0** *(délai d'ingestion des métriques ≈ 12 min : à recontrôler)* |
+| `list` sur APP_CACHE prod, par minute avant déploiement | 125 – 336 | — |
+| `list` sur APP_CACHE prod, par fenêtre de 5 min après déploiement | — | **2 puis 1** |
+| `list` sur APP_CACHE prod, par jour (projection) | ~225 920 | **~576** |
 | `list` sur APP_CACHE dev, fenêtre de 30 min | — | **3** (contre 3 066 en prod sur la même fenêtre) |
 
 Soit **1 022× moins** d'opérations `list` par invocation, et ~**99,7 %** de list en moins par
@@ -391,9 +392,10 @@ jour : l'overage KV `list` de **6,49 $** tombe à ~0.
 
 ### Reste à faire
 
-- **Contrôler demain** que les `list` du namespace prod restent à ~0 (les métriques KV ont
-  un retard d'ingestion d'une douzaine de minutes : la fenêtre post-déploiement n'était pas
-  encore digérée au moment de la rédaction).
+- Les métriques KV ont un **retard d'ingestion d'une vingtaine de minutes** : la chute a été
+  confirmée en comparant les minutes 14:50-14:55 (125-336 `list`/min, avant déploiement) et
+  15:00 / 15:05 (2 puis 1 `list` par fenêtre de 5 min, après déploiement). soit **-99,8 %**.
+  L'overage KV `list` de **6,49 $** tombe à **~0 $** sur la période.
 - **Backlog de tombstones** : il s'évacue tout seul (purge Cloudflare), mais le namedspace
   reste gros. Les ~800 000 tombstones disparaîtront avec le temps ; aucune action requise.
 - **Économies restantes** : R2 (cycle de vie sur `examanet-cache`, ~1,80 $/mois) et CPU
