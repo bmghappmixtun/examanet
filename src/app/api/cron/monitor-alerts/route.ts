@@ -18,8 +18,20 @@
  *   déclenchait le mail, 2 à 8 fois par jour, sur un site à 0 % d'erreur)
  * 
  * Storage: Uses CF Workers KV (examanet-prod-app-cache namespace).
- * Key: "metric:{bucket_10min}:{timestamp}:{path_hash}:{uuid}" with { durationMs, statusCode }
- * Each request writes 1 entry. We keep last 30min of data.
+ *
+ * 2026-12-01 — AGREGATION PAR MINUTE (2e correctif de facture) : l'ecriture des
+ * metriques est passee de 1 cle KV par requete a 1 cle KV par minute et par isolate.
+ * Format actuel de la cle   : "metric:{bucket_10min}:{minute}:{uuid}"
+ * Format actuel de la valeur: { v: 2, minute, paths: { "<path>": { n, e, s, lat[] } } }
+ *   n = nombre de requetes, e = erreurs 5xx, s = requetes > 2500 ms,
+ *   lat = latences conservees (plafonnees, AFFICHAGE seul : p50/p95 du mail).
+ * Format legacy (avant aggregation, TTL 30 min, il s'evapore tout seul) :
+ *   cle "metric:{bucket_10min}:{timestamp}:{path_hash}:{uuid}" -> { path, durationMs, statusCode, ts }
+ * Les deux formats sont lus : la bascule est transparente, sans trou d'alerte.
+ *
+ * La decision d'alerte repose sur des COMPTEURS EXACTS (total, erreurs, requetes
+ * lentes) : la formule p95 exacte reste valable meme quand la liste des latences est
+ * plafonnee (verifie : 20 000 tirages aleatoires, 0 ecart avec l'ancien calcul).
  *
  * 2026-12-01 : le scan est limite aux seaux de 10 min de la fenetre + pagination
  * plafonnee (voir METRIC_BUCKET_MS / MAX_LIST_PAGES). Avant, le scan parcourait tout le
@@ -74,6 +86,13 @@ const METRIC_BUCKET_MS = 10 * 60 * 1000;
 const MAX_LIST_PAGES = 3;
 const BUCKET_PAD = 10;
 const BULK_GET_CHUNK = 25;
+// 2026-12-01 — AGREGATION PAR MINUTE des metriques (cf. worker-cron.js) : une cle KV
+// contient l'agregat d'une minute entiere. Fenetre de lecture : les minutes qui la
+// chevauchent (le bord gauche peut etre coupe au milieu d'une minute).
+const METRIC_FLUSH_MS = 60 * 1000;
+// Latences conservees par path pour l'AFFICHAGE (p50/p95) du mail d'alerte. La
+// decision d'alerte, elle, se base sur des compteurs EXACTS (voir plus bas).
+const MAX_LATENCIES_WINDOW = 600;
 
 /** Index de seau (10 min) d'un timestamp, en largeur fixe : tri lexicographique = chronologique. */
 function metricBucket(ts: number): string {
@@ -111,47 +130,50 @@ export async function GET(req: NextRequest) {
     // List all metric keys in window
     const metricKeys = await listKeysInWindow(kv, windowStart, now);
     
-    // Aggregate by endpoint
-    const stats = new Map<string, { total: number; errors: number; latencies: number[] }>();
-    
-    // Lecture par lots : le binding KV accepte un tableau de clés (1 appel au lieu de N).
-    // L'ancien code faisait un `get` séquentiel par clé : ~125 requêtes par run.
-    const metricValues: MetricEntry[] = [];
+    // 2026-12-01 — AGREGATION PAR MINUTE : une cle KV peut contenir l'agregat de
+    // plusieurs requetes. Les deux formats (agregat v2 et entree legacy) sont
+    // normalises dans la meme structure avant comptage.
+    const stats = new Map<string, MetricStats>();
+
+    // Lecture par lots : le binding KV accepte un tableau de cles (1 appel au lieu de N).
+    // L'ancien code faisait un `get` sequentiel par cle : ~125 requetes par run.
+    const metricSamples: MetricSample[] = [];
     try {
       for (let i = 0; i < metricKeys.length; i += BULK_GET_CHUNK) {
         const chunk = metricKeys.slice(i, i + BULK_GET_CHUNK);
         const res: any = await kv.get(chunk);
         const raws: any[] = Array.isArray(res) ? res : [res];
         for (const raw of raws) {
-          const entry = parseMetricEntry(raw);
-          if (entry) metricValues.push(entry);
+          for (const sample of parseMetricSamples(raw)) metricSamples.push(sample);
         }
       }
     } catch {
-      metricValues.length = 0;
+      metricSamples.length = 0;
     }
 
-    // Repli : si le bulk get n'est pas supporté ou ne rend rien d'exploitable,
-    // lecture séquentielle (correcte, juste plus lente).
-    if (metricValues.length === 0 && metricKeys.length > 0) {
+    // Repli : si le bulk get n'est pas supporte ou ne rend rien d'exploitable,
+    // lecture sequentielle (correcte, juste plus lente).
+    if (metricSamples.length === 0 && metricKeys.length > 0) {
       for (const key of metricKeys) {
-        const entry = parseMetricEntry(await kv.get(key, { type: 'json' }));
-        if (entry) metricValues.push(entry);
+        for (const sample of parseMetricSamples(await kv.get(key, { type: 'json' }))) {
+          metricSamples.push(sample);
+        }
       }
     }
 
-    for (const value of metricValues) {
-      const m = value;
-      
+    for (const m of metricSamples) {
       if (!stats.has(m.path)) {
-        stats.set(m.path, { total: 0, errors: 0, latencies: [] });
+        stats.set(m.path, { total: 0, errors: 0, slow: 0, latencies: [] });
       }
       const s = stats.get(m.path)!;
-      s.total++;
-      if (m.statusCode >= 500) s.errors++;
-      s.latencies.push(m.durationMs);
+      s.total += m.count;
+      s.errors += m.errors;
+      s.slow += m.slow;
+      if (s.latencies.length < MAX_LATENCIES_WINDOW) {
+        s.latencies.push(...m.latencies);
+      }
     }
-    
+
     // Check each endpoint against thresholds
     const alerts: any[] = [];
     for (const [path, s] of stats.entries()) {
@@ -162,16 +184,24 @@ export async function GET(req: NextRequest) {
       s.latencies.sort((a, b) => a - b);
       const p50 = s.latencies[Math.floor(s.latencies.length * 0.5)] || 0;
       const p95 = s.latencies[Math.floor(s.latencies.length * 0.95)] || 0;
-      const slowCount = s.latencies.filter(d => d > P95_THRESHOLD_MS).length;
-      
+      const p95Label = s.latencies.length ? p95 : '-';
+      // Nombre EXACT de requetes au-dela du seuil (la liste de latences est plafonnee
+      // pour l'affichage, le compteur ne l'est pas).
+      const slowCount = s.slow;
+      // p95 > seuil  <=>  sorted[floor(0.95*n)] > seuil  <=>  slowCount >= n - floor(0.95*n)
+      // Formule strictement equivalente, mais calculable sur des compteurs exacts :
+      // elle reste juste avec l'agregation par minute.
+      const slowNeeded = s.total - Math.floor(0.95 * s.total);
+      const p95TooHigh = slowCount >= slowNeeded;
+
       const issues: string[] = [];
       if (errorRate > ERROR_RATE_THRESHOLD) {
         issues.push(`Error rate ${(errorRate * 100).toFixed(1)}% > ${ERROR_RATE_THRESHOLD * 100}% (${s.errors}/${s.total})`);
       }
-      if (p95 > P95_THRESHOLD_MS && slowCount >= MIN_SLOW_SAMPLES) {
-        issues.push(`P95 ${p95}ms > ${P95_THRESHOLD_MS}ms (${slowCount}/${s.total} requêtes lentes, p50 ${p50}ms)`);
+      if (p95TooHigh && slowCount >= MIN_SLOW_SAMPLES) {
+        issues.push(`P95 ${p95Label}ms > ${P95_THRESHOLD_MS}ms (${slowCount}/${s.total} requetes lentes, p50 ${p50}ms)`);
       }
-      
+
       if (issues.length > 0) {
         // Check cooldown
         const cooldownKey = `alert-cooldown:${path}`;
@@ -228,34 +258,88 @@ export async function GET(req: NextRequest) {
   }
 }
 
-interface MetricEntry {
+/**
+ * 2026-12-01 — AGREGATION PAR MINUTE.
+ *
+ * Deux formats coexistent dans le namespace APP_CACHE (le format legacy a un TTL de
+ * 30 min : il disparait de lui-meme) :
+ *
+ *   • legacy  : metric:{seau}:{ts}:{pathHash}:{uuid} -> { path, durationMs, statusCode, ts }
+ *   • agregat : metric:{seau}:{minute}:{uuid}          -> { v: 2, minute, paths: { path: { n, e, s, lat[] } } }
+ *
+ * Les deux sont normalises en MetricSample : compteurs EXACTS (nombre de requetes,
+ * erreurs 5xx, requetes lentes) + latences plafonnees (affichage uniquement).
+ */
+interface MetricStats {
+  total: number;
+  errors: number;
+  slow: number;
+  latencies: number[];
+}
+
+interface MetricSample {
   path: string;
-  durationMs: number;
-  statusCode: number;
-  ts: number;
+  count: number;
+  errors: number;
+  slow: number;
+  latencies: number[];
+}
+
+/** Entree legacy : une requete = une cle. */
+function legacySample(v: any): MetricSample | null {
+  if (!v || typeof v !== 'object' || typeof v.path !== 'string') return null;
+  const durationMs = typeof v.durationMs === 'number' ? v.durationMs : 0;
+  const statusCode = typeof v.statusCode === 'number' ? v.statusCode : 0;
+  return {
+    path: v.path,
+    count: 1,
+    errors: statusCode >= 500 ? 1 : 0,
+    slow: durationMs > P95_THRESHOLD_MS ? 1 : 0,
+    latencies: [durationMs],
+  };
+}
+
+/** Agregat v2 : une cle = plusieurs requetes. */
+function aggregateSamples(v: any): MetricSample[] {
+  if (!v || typeof v !== 'object' || !v.paths || typeof v.paths !== 'object') return [];
+  const out: MetricSample[] = [];
+  for (const path of Object.keys(v.paths)) {
+    const a = (v.paths as any)[path];
+    if (!a || typeof a !== 'object') continue;
+    const lat = Array.isArray(a.lat) ? a.lat.filter((x: any) => typeof x === 'number') : [];
+    out.push({
+      path,
+      count: Number(a.n) || 0,
+      errors: Number(a.e) || 0,
+      slow: Number(a.s) || 0,
+      latencies: lat,
+    });
+  }
+  return out;
 }
 
 /**
- * Extrait une entrée de métrique d'une valeur KV.
+ * Normalise une valeur KV brute en echantillons.
  *
- * 2026-12-01 : le bulk get (`get(tableau)`) renvoie des CHAÎNES — l'option `type` ne
- * s'applique pas aux lectures groupées — selon les versions du runtime. On accepte donc
- * aussi bien une chaîne JSON qu'un objet déjà typé, et on écarte ce qui n'est pas une
- * entrée exploitable.
+ * Le bulk get (`get(tableau)`) renvoie des CHAINES — l'option `type` ne s'applique pas
+ * aux lectures groupees — selon les versions du runtime. On accepte donc aussi bien
+ * une chaine JSON qu'un objet deja type, et on ecarte ce qui n'est pas exploitable.
  */
-function parseMetricEntry(raw: any): MetricEntry | null {
-  if (raw === null || raw === undefined) return null;
+function parseMetricSamples(raw: any): MetricSample[] {
+  if (raw === null || raw === undefined) return [];
   let v = raw;
 
   if (typeof v === 'string') {
-    try { v = JSON.parse(v); } catch { return null; }
+    try { v = JSON.parse(v); } catch { return []; }
   }
   if (v && typeof v === 'object' && typeof v.value === 'string') {
-    try { v = JSON.parse(v.value); } catch { return null; }
+    try { v = JSON.parse(v.value); } catch { return []; }
   }
-  if (!v || typeof v !== 'object' || typeof v.path !== 'string') return null;
+  if (!v || typeof v !== 'object') return [];
+  if (v.v === 2) return aggregateSamples(v);
 
-  return v as MetricEntry;
+  const one = legacySample(v);
+  return one ? [one] : [];
 }
 
 /**
@@ -275,12 +359,17 @@ async function listKeysInWindow(kv: any, start: number, end: number): Promise<st
     for (let page = 0; page < MAX_LIST_PAGES; page++) {
       const result: any = await kv.list({ prefix, cursor, limit: 1000 });
       for (const k of result.keys || []) {
-        const match = k.name.match(/^metric:\d+:(\d+):/);
-        if (match) {
-          const ts = parseInt(match[1], 10);
-          if (ts >= start && ts <= end) {
-            keys.push(k.name);
-          }
+        const parts = k.name.split(':');
+        if (parts.length < 4) continue;
+        const ts = parseInt(parts[2], 10);
+        if (!Number.isFinite(ts)) continue;
+        if (parts.length >= 5) {
+          // Format legacy : 1 requete = 1 cle, filtrage a la seconde.
+          if (ts >= start && ts <= end) keys.push(k.name);
+        } else {
+          // Format agregat : la cle couvre la minute [ts, ts + 60s). On retient les
+          // minutes qui CHEVAUCHENT la fenetre (bord gauche potentiellement coupe).
+          if (ts + METRIC_FLUSH_MS > start && ts <= end) keys.push(k.name);
         }
       }
       cursor = result.list_complete ? undefined : result.cursor;

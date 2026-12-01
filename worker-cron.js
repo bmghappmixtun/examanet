@@ -49,40 +49,79 @@ function shouldRecordMetric(pathname) {
   return METRICS_PATTERNS.some((p) => p.test(pathname));
 }
 
-// Simple FNV-1a hash
-function simpleHash(str) {
-  let hash = 0x811c9dc5;
-  for (let i = 0; i < str.length; i++) {
-    hash ^= str.charCodeAt(i);
-    hash = Math.imul(hash, 0x01000193);
-  }
-  return hash >>> 0;
-}
-
 /**
- * Seau de 10 min d'un timestamp (largeur fixe → tri lexicographique = chronologique).
- * 2026-12-01 : les clés de métriques sont rangées par seau pour que le scan de
- * /api/cron/monitor-alerts puisse lister UNIQUEMENT la fenêtre qui l'intéresse, au lieu
- * de parcourir tout le namespace (et son backlog de tombstones) — 2 298 450 opérations
- * `list` payantes sur la période de facturation 09/11→09/12 (6,49 $ d'overage).
+ * 2026-12-01 — AGREGATION DES METRIQUES (facture Cloudflare).
+ *
+ * AVANT : 1 ecriture KV par requete qualifiee (~4,75/min en prod, soit ~205 k
+ *         ecritures par mois sur le seul namespace APP_CACHE).
+ * APRES : 1 ecriture KV par MINUTE et par isolate, qui contient l'agregat de tous
+ *         les paths du minute ecoule.
+ *
+ * Les compteurs (total, erreurs 5xx, requetes > 2 500 ms) restent EXACTS : c'est sur
+ * eux que repose la decision d'alerte de /api/cron/monitor-alerts (la formule p95 y
+ * est equivalente). Seule la liste des latences est plafonnee : elle ne sert qu'a
+ * l'affichage p50/p95 du mail d'alerte.
+ *
+ * Format de la valeur : { v: 2, minute, paths: { "<path>": { n, e, s, lat[] } } }
+ * Format de la cle    : metric:{seau10min}:{minute}:{uuid}
  */
-const METRIC_BUCKET_MS = 10 * 60 * 1000;
-function metricBucket(ts) {
-  return String(Math.floor(ts / METRIC_BUCKET_MS)).padStart(10, '0');
+const METRIC_FLUSH_MS = 60 * 1000;
+const METRIC_SLOW_MS = 2500;
+const METRIC_MAX_LATENCIES = 60;
+const METRIC_TTL_SECONDS = 30 * 60;
+
+/** Agregat du minute en cours : { minute, paths: Map<path, {n,e,s,lat[]}> } */
+let metricBuffer = null;
+let metricLastFlush = 0;
+
+/** Ecrit l'agregat d'un minute dans KV (fire-and-forget). */
+function writeMetricBuffer(env, ctx, buffer) {
+  if (!buffer || buffer.paths.size === 0) return;
+  const paths = {};
+  for (const [path, a] of buffer.paths) {
+    paths[path] = { n: a.n, e: a.e, s: a.s, lat: a.lat };
+  }
+  const payload = JSON.stringify({ v: 2, minute: buffer.minute, paths });
+  const key = `metric:${metricBucket(buffer.minute)}:${buffer.minute}:${crypto.randomUUID().split('-')[0]}`;
+  const put = env.APP_CACHE.put(key, payload, { expirationTtl: METRIC_TTL_SECONDS });
+  if (ctx && ctx.waitUntil) ctx.waitUntil(put);
 }
 
-/** Record metric to KV (fire-and-forget). */
+/** Enregistre la metrique (fire-and-forget) — agregee par minute. */
 function recordMetric(env, ctx, path, statusCode, durationMs) {
   if (!env.APP_CACHE) return;
   try {
-    const ts = Date.now();
-    const pathHash = simpleHash(path).toString(16);
-    const uuid = crypto.randomUUID().split('-')[0];
-    const key = `metric:${metricBucket(ts)}:${ts}:${pathHash}:${uuid}`;
-    const entry = { path, durationMs, statusCode, ts };
-    ctx.waitUntil(
-      env.APP_CACHE.put(key, JSON.stringify(entry), { expirationTtl: 30 * 60 })
-    );
+    const now = Date.now();
+    const minute = Math.floor(now / METRIC_FLUSH_MS) * METRIC_FLUSH_MS;
+
+    // Bascule de minute : le minute precedent part en KV, le nouveau demarre vide.
+    if (!metricBuffer || metricBuffer.minute !== minute) {
+      const previous = metricBuffer;
+      metricBuffer = { minute, paths: new Map() };
+      if (previous) {
+        metricLastFlush = now;
+        try { writeMetricBuffer(env, ctx, previous); } catch (e) { /* silent fail */ }
+      }
+    }
+
+    let agg = metricBuffer.paths.get(path);
+    if (!agg) {
+      agg = { n: 0, e: 0, s: 0, lat: [] };
+      metricBuffer.paths.set(path, agg);
+    }
+    agg.n += 1;
+    if (statusCode >= 500) agg.e += 1;
+    if (durationMs > METRIC_SLOW_MS) agg.s += 1;
+    if (agg.lat.length < METRIC_MAX_LATENCIES) agg.lat.push(durationMs);
+
+    // Vidage opportuniste : 1 ecriture par minute et par isolate, sans timer (un
+    // timer de plus de 30 s ne survivrait pas au waitUntil).
+    if (now - metricLastFlush >= METRIC_FLUSH_MS) {
+      const buffer = metricBuffer;
+      metricBuffer = null;
+      metricLastFlush = now;
+      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { /* silent fail */ }
+    }
   } catch (e) {
     // Silent fail
   }
@@ -112,6 +151,14 @@ export default {
    * Cloudflare appelle ce handler à chaque déclenchement cron du script.
    */
   async scheduled(event, env, ctx) {
+    // Filet de securite : si cet isolate porte encore des metriques non videes,
+    // on les ecrit maintenant plutot que d'attendre la prochaine requete.
+    if (metricBuffer && metricBuffer.paths.size > 0) {
+      const buffer = metricBuffer;
+      metricBuffer = null;
+      metricLastFlush = Date.now();
+      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { /* silent fail */ }
+    }
     await runCronJobs(event, env, ctx);
   },
 };
