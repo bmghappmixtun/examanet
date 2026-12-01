@@ -75,7 +75,9 @@ const METRIC_TTL_SECONDS = 30 * 60;
 
 /** Agregat du minute en cours : { minute, paths: Map<path, {n,e,s,lat[]}> } */
 let metricBuffer = null;
-let metricLastFlush = 0;
+// Instantane du chargement du module : la premiere requete d'un isolate froid
+// ne vide pas un tampon d'une seule requete.
+let metricLastFlush = Date.now();
 
 /** Ecrit l'agregat d'un minute dans KV (fire-and-forget). */
 function writeMetricBuffer(env, ctx, buffer) {
@@ -103,7 +105,7 @@ function recordMetric(env, ctx, path, statusCode, durationMs) {
       metricBuffer = { minute, paths: new Map() };
       if (previous) {
         metricLastFlush = now;
-        try { writeMetricBuffer(env, ctx, previous); } catch (e) { /* silent fail */ }
+        try { writeMetricBuffer(env, ctx, previous); } catch (e) { console.warn('[metrics] flush failed:', e && e.message); }
       }
     }
 
@@ -123,10 +125,12 @@ function recordMetric(env, ctx, path, statusCode, durationMs) {
       const buffer = metricBuffer;
       metricBuffer = null;
       metricLastFlush = now;
-      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { /* silent fail */ }
+      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { console.warn('[metrics] flush failed:', e && e.message); }
     }
   } catch (e) {
-    // Silent fail
+    // 2026-12-01 : on ne tait plus (un ReferenceError rendait les metriques muettes
+    // sans trace). Le niveau "warn" reste hors du digest d'erreurs de l'agent.
+    console.warn('[metrics] write failed:', e && e.message);
   }
 }
 
@@ -205,7 +209,7 @@ export default {
       const buffer = metricBuffer;
       metricBuffer = null;
       metricLastFlush = Date.now();
-      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { /* silent fail */ }
+      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { console.warn('[metrics] flush failed:', e && e.message); }
     }
     await runCronJobs(event, env, ctx);
   },
