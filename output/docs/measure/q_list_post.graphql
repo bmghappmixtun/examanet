@@ -1,0 +1,6 @@
+{ viewer { accounts(filter:{accountTag:"59cffdeaadf3809cc3d2039c43f836e0"}) {
+  kvOperationsAdaptiveGroups(filter:{datetime_geq:"2026-12-01T15:00:00Z", datetime_leq:"2026-12-01T23:59:59Z"}, limit:10000){
+    sum { requests }
+    dimensions { datetimeHour namespaceId actionType }
+  }
+} } }

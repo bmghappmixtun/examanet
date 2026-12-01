@@ -400,3 +400,198 @@ jour : l'overage KV `list` de **6,49 $** tombe à ~0.
   reste gros. Les ~800 000 tombstones disparaîtront avec le temps ; aucune action requise.
 - **Économies restantes** : R2 (cycle de vie sur `examanet-cache`, ~1,80 $/mois) et CPU
   Workers (1,74 $ — chantier SSR, hors périmètre de ce correctif).
+
+---
+
+## 8. Deuxième vague de leviers (2026-12-01) — cycle de vie R2 + agrégation des métriques
+
+### 8.1 D'abord, une correction de prix (elle change la conclusion)
+
+Trois tarifs utilisés dans l'estimation initiale étaient faux. Vérifiés sur la
+documentation Cloudflare le 01/12 :
+
+| Poste | Chiffre utilisé avant | Chiffre vérifié |
+|---|---:|---:|
+| R2 stockage **Standard** | $0,15 / Go / mois | **$0,015 / Go / mois** |
+| R2 stockage **Infrequent Access** | $0,01 / Go / mois | $0,01 / Go **mais** Class B × 2,5 ($0,90/M au lieu de $0,36/M) **et** retrieval $0,01 / Go |
+| KV **reads** inclus / mois | 1 M | **10 M** |
+| Quotas KV | par namespace | **mutualisés par compte** |
+
+**Conséquence directe : le levier « classe Infrequent Access » coûte plus cher qu'il ne
+rapporte, et il a été abandonné.**
+
+Sur `examanet-pdf-prod` (11,427 Go, 957 lectures/jour, objet moyen 0,63 Mo) :
+
+| Poste | Gain / perte par mois |
+|---|---:|
+| Stockage : 11,427 Go × ($0,015 − $0,01) | **+ $0,057** |
+| Retrieval IA : 957 × 0,63 Mo ≈ 18 Go/mois × $0,01 | **− $0,180** |
+| Class B majoré : 28,7 k lectures × ($0,90 − $0,36)/M | − $0,016 |
+| **Net** | **≈ − $0,14 / mois (plus cher)** |
+
+Sur `examanet-cache` ce serait pire encore : 28 219 lectures/jour × 0,25 Mo ≈ 213 Go/mois
+de retrieval, soit **− $2,13 / mois** pour un gain de stockage de $0,06.
+
+> Rappel : le stockage R2 complet du compte (23,73 Go) ne coûte que **$0,36 / mois** au
+> tarif réel. C'est une fraction marginale de la facture : le levier R2 ne peut pas
+> faire plus de quelques diximes de dollars. Il reste utile pour **borner la croissance**
+> (voir 8.2), pas pour économiser.
+
+### 8.2 Levier A — cycle de vie R2 sur `examanet-cache` (appliqué en prod)
+
+**Constat :** le bucket ne contient que du cache incrémental OpenNext
+(`incremental-cache/{tag}/{hash}.fetch`, 48 967 objets, 12,124 Go), écrit par le runtime
+OpenNext via le binding `NEXT_INC_CACHE_R2_BUCKET` — **pas par le code du dépôt**
+(0 occurrence dans `src/`), ce qui explique la croissance non bornée :
+
+| | 20/11 | 01/12 | croissance |
+|---|---:|---:|---:|
+| volume | 4,788 Go | 12,124 Go | **+ 0,82 Go / jour** |
+| objets | 20 301 | 48 967 | **+ 3 200 / jour** |
+| suppressions | — | **0** | rien n'est jamais effacé |
+
+Les objets ISR ont une durée de revalidation de 120 s à 3 600 s (`export const revalidate`
+dans `src/app/[locale]/**`). Une version de plus de 7 jours est donc **une version déjà
+périmée, jamais relue** : l'URL visitée est réécrite à chaque revalidation.
+
+**Règle appliquée** (API `PUT /accounts/{a}/r2/buckets/examanet-cache/lifecycle`,
+vérifiée par `GET` après coup) :
+
+    { "id": "expire-incremental-cache-7d",
+      "enabled": true,
+      "conditions": { "prefix": "incremental-cache/" },
+      "deleteObjectsTransition": { "condition": { "type": "Age", "maxAge": 604800 } } }
+
+- préfixe `incremental-cache/` : la règle ne peut rien toucher d'autre dans le bucket ;
+- 7 jours = 168 × le plus long `revalidate` du site ;
+- la règle « multipart abort » par défaut est conservée.
+
+**Effet** : le stockage du cache se stabilise à ~7 jours d'écritures (~19 900 objets,
+≈ 5 Go) au lieu de +0,82 Go/j ; soit **− $0,11 / mois** immédiatement et jusqu'à
+**− $0,45 / mois** d'ici le 09/12 (sans la règle : 23,73 → ~48 Go, $0,72 / mois), avec
+un plafond durable. Les opérations de suppression (Class A) restent dans le forfait.
+
+### 8.3 Levier B — agrégation des métriques KV par minute (appliqué en prod)
+
+**Constat (mesuré, pas supposé) :** l'écriture des métriques était de **1 clé KV par
+requête qualifiée**. En PROD, ça faisait **~4,75 clés/minute** (190 clés mesurées sur
+4 seaux de 10 min, 96 paths distincts) — et **non** les 30/minute estimées. Sur un mois,
+~205 k écritures, soit **17 %** des 40 810 writes/jour du namespace APP_CACHE.
+
+**Changement :** 1 écriture KV **par minute et par isolate**, contenant l'agrégat de
+tous les paths du minute écoulé.
+
+    clé    : metric:{seau10min}:{minute}:{uuid}
+    valeur: { v: 2, minute, paths: { "<path>": { n, e, s, lat[] } } }
+            n = nombre de requêtes, e = erreurs 5xx, s = requêtes > 2500 ms
+
+Le compteur `s` remplace la liste complète des latences : la décision d'alerte repose
+désormais sur des **compteurs exacts**, et la formule p95 est **strictement équivalente**
+à l'ancien calcul :
+
+> p95 > seuil ⟺ sorted[floor(0.95·n)] > seuil ⟺ slowCount ≥ n − floor(0.95·n)
+
+Vérifié par simulation : **20 000 tirages aléatoires + 13 cas limites + 5 000 tirages
+avec latences plafonnées → 0 écart** de décision. Seule l'**affichage** p50/p95 du mail
+d'alerte se dégrade (latences plafonnées à 60 par flush) ; le déclenchement, lui, ne
+change pas. `/api/cron/monitor-alerts` lit les **deux formats** (v2 + legacy, TTL 30 min)
+: la bascule est transparente, aucun trou d'alerte.
+
+**Effet :** writes APP_CACHE 40 810/jour → **~36 000/jour**, soit un overage mensuel
+qui passe de 224 k à ~94 k écritures : **− $0,65 / mois**. Plus : ~5 000 tombstones/jour
+en moins dans le namespace (c'est ce backlog qui avait causé les 6,49 $ de `list`).
+
+### 8.4 Un bug trouvé et corrigé en route (à garder au dossier)
+
+Le premier déploiement de l'agrégation (16:12:13) a rendu la prod **silencieusement
+muette** : 0 clé de métrique écrite après le déploiement. Cause : le patch avait
+supprimé, dans `worker-cron.js` **seulement**, la constante `METRIC_BUCKET_MS` et la
+fonction `metricBucket()` — un `ReferenceError` rattrapé par un `catch` muet. Le
+worker dev n'était pas touché (ordre des blocs différent) : dev vert, prod vide.
+
+Deux garde-fous ont été ajoutés :
+
+1. les `catch` du chemin métriques loguent en `warn` (hors digest d'erreurs de l'agent,
+   qui ne collecte que les événements `error`) — un ReferenceError ne peut plus être
+   invisible ;
+2. un **test de régression** (`output/docs/measure/test-worker-metrics.mjs`) extrait le
+   code métrique des workers, l'exécute avec un faux KV et vérifie : aucune exception
+   avalée, une clé par minute, compteurs exacts, aucune perte entre les minutes. Il
+   échoue explicitement sur la version cassée (`metricBucket is not defined`) et passe
+   sur la version corrigée.
+
+> Leçon : un `catch` muet sur un chemin d'observabilité est un point aveugle. Le
+> `tsc --noEmit` ne l'attrapait pas non plus (les workers `.js` de la racine ne sont
+> pas dans le `include` du tsconfig).
+
+### 8.5 Projection corrigée — période 09/12 → 09/01
+
+Base : moyennes mesurées sur 6 jours pleins (25/11 → 30/11), requêtes d'Aggregation
+sans troncature (dimension `date` : 38 groupes, pas de `limit` atteint — les mesures
+antérieures en `datetime`secondes étaient **tronquées** et surestimaient le CPU).
+
+| Poste | Calcul | $/mois |
+|---|---|---:|
+| Workers Paid (forfait) | — | **5.00** |
+| Workers CPU | 4,75 M CPU-ms/j × 30 = 142,6 M − 30 M inclus = 112,6 M × $0,02/M | **2.25** |
+| Workers requêtes | 86 300/j × 30 = 2,59 M < 10 M inclus | 0.00 |
+| KV reads (4 namespaces) | 231 300/j × 30 = 6,94 M < 10 M inclus | 0.00 |
+| KV writes | 40 200/j × 30 = 1,21 M − 1 M = 206 k × $5/M | **1.03** |
+| KV `list` | ~24/h × 720 h = 0,017 M (le scan de monitor-alerts) | 0.00 |
+| KV deletes | négligeable | 0.00 |
+| R2 Class A (PutObject) | 85 k/mois < 10 M inclus | 0.00 |
+| R2 Class B (GetObject) | 875 k/mois < 10 M inclus | 0.00 |
+| R2 stockage | 16,8 Go × $0,015 | **0.25** |
+| D1 / Vectorize | — | ~0.00 |
+| **TOTAL** | | **≈ 8,53** |
+
+- Sans les deux leviers de ce jour : **≈ 9,00 $** (writes à 42 600/j, stockage 23,73 Go).
+- Avec les deux leviers : **≈ 8,53 $** → **− $0,47 / mois**, plus le plafond de croissance R2.
+- Seuil d'alerte observé : **11,79 $** → **~28 % de marge**.
+
+La facture est désormais dominée par des postes **structurels** : le forfait Workers
+(5,00 $ = 59 %) et le CPU de rendu SSR (2,25 $ = 26 %). À eux deux : **8,53 $ sur 8,53 $**
+de postes variables. Les KV writes ne représentent plus que 12 % du total.
+
+> Rappel : l'e-mail d'alerte annonçait « Current total: $11.79 ». C'est un **instantané**
+> au moment du déclenchement, pas le total de la période (09/11 → 09/12). La période en
+> cours est déjà engagée ; le compteur repart au 09/12 avec la nouvelle projection.
+> L'écart de $2,72 entre le modèle et l'e-mail s'explique par cet instantané (et non par
+> un poste caché) — le modèle recalibré colle désormais à ± $0,5.
+
+### 8.6 Les leviers qui restent (par gain décroissant)
+
+1. **KV writes — $1,03 / mois.** Le seuil est à **1 M d'écritures/mois** ; on en est à
+   1,21 M. Il suffit de retirer **~10 %** des écritures pour repasser sous le quota et
+   faire tomber ce poste à $0. Mesure : les écritures APP_CACHE suivent les lectures
+   **1:1** (pic horaire mesuré : 5 827 writes / 5 257 reads) — c'est la signature d'un
+   chemin *read-modify-write*. Piste la plus probable dans le dépôt : le cache des
+   fiches ressources (`resource-detail-v1-{numericId}`, **TTL 60 s**, une écriture par
+   miss) et le cache `d1:*` (TTL 3 600 s). Un TTL plus long (300 s) sur les fiches
+   ressources, ou un cache en mémoire d'isolate, réduirait les writes **et** les reads
+   du même coup. *L'origine exacte des écritures restantes reste à confirmer* : la
+   métrique Cloudflare ne descend pas au niveau de la clé, et le namespace ne contient
+   que 261 clés vivantes (toutes à TTL court) — il faudrait un compteur par préfixe.
+2. **Workers CPU — $2,25 / mois.** 4,75 M CPU-ms/jour, soit ~55 ms CPU par requête.
+   C'est du rendu SSR. Levier : augmenter le taux de cache edge (`s-maxage=120`) ou
+  déplacer les pages les plus vues en ISR long. Chantier plus lourd.
+3. **KV reads — $0 aujourd'hui, mais la marge est de 3 M/mois** (6,94 M utilisés sur
+   10 M inclus). 187 k/jour de ces lectures sont les tags du cache incrémental
+   (namespace `NEXT_TAG_CACHE_KV`, 6,6 lectures de tags par hit R2). Une hausse de
+   trafic de +45 % ferait basculer ce poste à ~$1,15/mois.
+4. **Forfait Workers — $5,00 / mois.** Non réductible sans repasser en free plan
+   (qui supprime les crons, donc la supervision). C'est le plancher de la facture.
+
+### 8.5 bis — note de méthode : les outils de mesure sont facturés
+
+Les scripts d'énumération de ce dossier listent le namespace via l'API REST : **chaque
+page listée est une opération `list` payante** (1 000 clés par page). Une énumération
+complète du namespace = **778 opérations `list`**. Les relevés horaires du 01/12
+(15:00 → 418 `list`, 16:00 → 1 575 `list`) incluent donc **mes propres mesures** :
+le taux réel du site après le correctif est de **~24 `list`/heure** (2 par run de
+monitor-alerts, soit 288 runs/jour). À l'inverse, le relevé « 13:00 → 12 296 `list` »
+est le taux réel d'avant le correctif.
+
+*Conséquence pratique : pour mesurer le coût `list` à l'ère des buckets, il faut
+préférer le compteur de la route (2 `list` par run) et ne pas confondre avec les
+énumérations manuelles.*
