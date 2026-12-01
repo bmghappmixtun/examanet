@@ -340,3 +340,61 @@ node /workspace/kv-pages2.mjs b06e8c86184c45b690594f5fd7aa524f 400
 - [Cloudflare Workers KV — List keys](https://developers.cloudflare.com/kv/api/list-keys/)
 - [Cloudflare Workers KV — Pricing](https://developers.cloudflare.com/kv/platform/pricing/)
 - [Cloudflare Workers — Pricing](https://developers.cloudflare.com/workers/platform/pricing/)
+
+---
+
+## 7. Correctif appliqué (2026-12-01)
+
+**Branche** : `fix/kv-monitor-alerts-2026-12-01` (commit `5f3a2111`), mergée dans `main`
+(`b81c8976`), poussée (`a7acd034`) — déploiement prod par la CI *Build & Deploy to Cloudflare*
+(verte).
+
+### Ce qui a changé
+
+| Fichier | Changement |
+|---|---|
+| `src/app/api/cron/monitor-alerts/route.ts` | scan limité aux **seaux de 10 min** de la fenêtre + pagination **plafonnée** (3 pages) ; suppression du 2ᵉ scan (`cleanupOldMetrics`) ; lecture des valeurs **par lots** (bulk get) avec repli séquentiel |
+| `worker-cron.js` (entrée prod) | écriture des clés au format `metric:{bucket}:{ts}:{hash}:{uuid}` |
+| `worker-with-cache.js` (entrée dev) | idem |
+| `src/lib/metrics.ts` (code mort) | idem, pour cohérence |
+
+Le format de clé change car **un préfixe `metric:` seul laisse passer tout le backlog de
+tombstones** : c'est le préfixe par seau qui court-circuite le backlog. La pagination est
+plafonnée **en plus**, pour qu'aucun appelant ne puisse plus provoked une vrille.
+
+Le 2ᵉ scan a été supprimé : le TTL de 30 min est déjà posé sur chaque clé, le nettoyage
+manuel était redondant — et c'était lui qui constituait la moitié des opérations `list`
+payantes.
+
+### Mesures (avant / après)
+
+| | Avant | Après |
+|---|---:|---:|
+| Opérations `list` par invocation | ~1 000 – 2 850 | **2 – 3** |
+| Durée d'un run de la route | **273 s** (tuée ou 200 tardif) | **0,87 s** (dev) / **1,55 s** (prod) |
+| Endpoints réellement surveillés | ~0 (les pages parcourues étaient des tombstones) | **10** (prod) |
+| `list` sur APP_CACHE prod, fenêtre de 12 min avant déploiement | 1 547 | — |
+| `list` sur APP_CACHE prod, fenêtre de 28 min après déploiement | — | **0** *(délai d'ingestion des métriques ≈ 12 min : à recontrôler)* |
+| `list` sur APP_CACHE dev, fenêtre de 30 min | — | **3** (contre 3 066 en prod sur la même fenêtre) |
+
+Soit **1 022× moins** d'opérations `list` par invocation, et ~**99,7 %** de list en moins par
+jour : l'overage KV `list` de **6,49 $** tombe à ~0.
+
+### Non-régression
+
+- `tsc --noEmit` : **124 lignes, identiques à `main`** (aucune nouvelle erreur).
+- Build : `prisma generate` → `next build --no-lint` → `opennextjs-cloudflare build` : exit 0.
+- Smoke tests prod : `/api/health` 200, `/fr` 200, `/ar` 200, `/fr/ressources` 200,
+  `/fr/bac/archives` 200, `/api/status/uptime` 200, `/api/cron/monitor-alerts` **401 sans
+  secret** (auth intacte), `/api/agent/session-start` OK (17 erreurs / 24 h, 3 groupes —
+  uniquement des erreurs de cache `/fr/recherche`, préexistantes).
+
+### Reste à faire
+
+- **Contrôler demain** que les `list` du namespace prod restent à ~0 (les métriques KV ont
+  un retard d'ingestion d'une douzaine de minutes : la fenêtre post-déploiement n'était pas
+  encore digérée au moment de la rédaction).
+- **Backlog de tombstones** : il s'évacue tout seul (purge Cloudflare), mais le namedspace
+  reste gros. Les ~800 000 tombstones disparaîtront avec le temps ; aucune action requise.
+- **Économies restantes** : R2 (cycle de vie sur `examanet-cache`, ~1,80 $/mois) et CPU
+  Workers (1,74 $ — chantier SSR, hors périmètre de ce correctif).
