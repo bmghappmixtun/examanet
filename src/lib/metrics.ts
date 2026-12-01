@@ -9,6 +9,15 @@
 
 const METRICS_TTL = 30 * 60; // 30 min in seconds
 
+// 2026-12-01 : seau de 10 min → le scan de /api/cron/monitor-alerts ne liste que la
+// fenêtre qui l'intéresse (voir METRIC_BUCKET_MS côté route). Format de clé :
+// "metric:{bucket}:{timestamp}:{path_hash}:{uuid}".
+const METRIC_BUCKET_MS = 10 * 60 * 1000;
+
+function metricBucket(ts: number): string {
+  return String(Math.floor(ts / METRIC_BUCKET_MS)).padStart(10, '0');
+}
+
 export interface MetricEntry {
   path: string;
   durationMs: number;
@@ -41,7 +50,7 @@ export async function recordMetric(
     // We use a small path hash to keep keys short but unique
     const pathHash = simpleHash(path).toString(16);
     const uuid = crypto.randomUUID().split('-')[0]; // short uuid
-    const key = `metric:${ts}:${pathHash}:${uuid}`;
+    const key = `metric:${metricBucket(ts)}:${ts}:${pathHash}:${uuid}`;
     
     const entry: MetricEntry = { path, durationMs, statusCode, ts };
     
