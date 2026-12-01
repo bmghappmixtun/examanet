@@ -1,0 +1,4120 @@
+{
+  "viewer": {
+    "accounts": [
+      {
+        "kvOperationsAdaptiveGroups": [
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:56Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:05Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:54Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 13
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:27Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 7
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:07Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:48Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:00:26Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:00:33Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:42Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:29Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:08Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:59:14Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:51Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:03:00Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:07:41Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:50Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:05:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:07:16Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:57:56Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:03:10Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:04:54Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 10
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:05:02Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:22Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:55:18Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 4
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:32Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:54:04Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 30
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:06:35Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:58:19Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:51Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:00Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:51Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:07:31Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:18Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:57:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:32Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:22Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:52Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:55:15Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:35Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:22Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:35Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:00:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:55Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:06Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:42Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:09Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:05:03Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:56:17Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:31Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:09Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:07:42Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:12Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:59:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:45Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 24
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:44Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:27Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:24Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:57:37Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:50:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:06:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:08:21Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:31Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:59:11Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:05:57Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:03:39Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 11
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:41Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:56:46Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:23Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:57Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:04:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T15:05:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:04:53Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:50:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:49Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:12Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:56:00Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:56:55Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:59:18Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:04:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:35Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:37Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:47Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 5
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:36Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:11Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:56:54Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:55:48Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:14Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:56:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:23Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:04:36Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:07:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:06:15Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:46Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:17Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 20
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:19Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 5
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:55:17Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:46Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:12Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 16
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:59:15Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:30Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:06Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:58:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:41Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 9
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:46Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:31Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:43Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:40Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 4
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:00Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:13Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:57:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:59:12Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:59:47Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:57:21Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 11
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:06:03Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:58:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:59Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:10Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:15Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:05Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 4
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:28Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:59:02Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:04:55Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:57Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:45Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:20Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:16Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:44Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:54:03Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 16
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:28Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:57Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:52Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:55Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:14Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:14Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 7
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:44Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "delete",
+              "datetime": "2026-12-01T14:53:06Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:23Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 24
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:12Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:56:16Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:03:10Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:32Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 13
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:57:51Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:50Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 7
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:14Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:33Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:01:58Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:12Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:53Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:13Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 4
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:50:05Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:54:34Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 9
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:07:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:34Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:56:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:07:31Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 11
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:08:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:18Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:06:09Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:10Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:16Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:07:19Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "delete",
+              "datetime": "2026-12-01T14:53:05Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:06:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:07:03Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:58Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:01:37Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:55Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "delete",
+              "datetime": "2026-12-01T14:52:58Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:34Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:57:32Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 78
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:34Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:57:23Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:59:13Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:17Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:05:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:07:50Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:06:17Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 5
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:05:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 40
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:59Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:57:21Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:30Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:10Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:08Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 7
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:27Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:54:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:56:00Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:03:41Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:04:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:57:57Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:06:04Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:18Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "delete",
+              "datetime": "2026-12-01T14:53:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 24
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:04:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:11Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:47Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:36Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 9
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:57:56Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:37Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:29Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:47Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:56:46Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:08Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:05Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:59:47Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:03:11Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:29Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:49Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:34Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:05:01Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:30Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:58:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:05:57Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:49Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:07Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:34Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:10Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 5
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:35Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:24Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 5
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:41Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "delete",
+              "datetime": "2026-12-01T14:53:00Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:45Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:21Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:01:23Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:58:19Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:40Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 20
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:13Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:49Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:07Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:40Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 24
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:43Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:03:14Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:51Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:54Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 11
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:10Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:07:35Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:55:16Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:01Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "delete",
+              "datetime": "2026-12-01T14:52:56Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:59Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 13
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:07:39Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:23Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:06Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 7
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:19Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:43Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:56Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:37Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:13Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 4
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:00Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:03:40Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:03:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:57:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:51Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:36Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:02Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:50Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:01:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:30Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:39Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 20
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:44Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:26Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:54:32Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:24Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 20
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:44Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:06Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:59Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:37Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 4
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:11Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:03Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:51Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:06Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:00:14Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:36Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:15Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:00:55Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:03:14Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:49Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:07Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:57Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:56:53Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 13
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:06:35Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:24Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:50:21Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:41Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:29Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:58:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:13Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 19
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:08Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:06Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 26
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:50:17Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:25Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 32
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:56Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:54:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:41Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 19
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:11Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 38
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:06:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:34Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:57Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:59:17Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:15Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:04Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:38Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 7
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:33Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:59Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:43Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:01:58Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 13
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:47Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:34Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:52Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "delete",
+              "datetime": "2026-12-01T14:52:57Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:05Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:56Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 65
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:37Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:51Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 20
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:57:52Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:54:35Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:07:19Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:09Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:50:29Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:50:46Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:12Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 20
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:24Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:55:16Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:07Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:58:03Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 16
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:57Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:06:16Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:07Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 14
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:48Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:56:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:53:49Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 27
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:21Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:45Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:13Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:55:31Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:15Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:56Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:30Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:02:58Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:03Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:33Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:00:54Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 10
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:59:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:52:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 4
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:06:08Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:23Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:55:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:19Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:37Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:29Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:09Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:55Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:06Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:59:37Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:53:09Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:54:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:53:13Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 4
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:51:52Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T15:00:32Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 2
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:06:54Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:02:03Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 16
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:59:12Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 19
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:50:16Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:07:20Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:57:50Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:05:39Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T14:51:42Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:06:06Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:54:47Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 18
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:52:22Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 8
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:02Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 3
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:01:23Z",
+              "namespaceId": "c71ef22c749349b0a68266c3f2ecb6b4"
+            },
+            "sum": {
+              "requests": 12
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:05Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T14:54:13Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:51:57Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 21
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "list",
+              "datetime": "2026-12-01T14:52:48Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 6
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "read",
+              "datetime": "2026-12-01T15:05:53Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          },
+          {
+            "dimensions": {
+              "actionType": "write",
+              "datetime": "2026-12-01T15:07:42Z",
+              "namespaceId": "b06e8c86184c45b690594f5fd7aa524f"
+            },
+            "sum": {
+              "requests": 1
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

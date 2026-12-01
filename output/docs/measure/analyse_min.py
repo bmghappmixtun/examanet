@@ -1,6 +1,6 @@
 import json, collections
 
-d = json.load(open('/workspace/min2.json'))
+d = json.load(open('min2.json'))
 g = d['viewer']['accounts'][0]['kvOperationsAdaptiveGroups']
 P = collections.defaultdict(int)
 for x in g:
