@@ -5,6 +5,7 @@ import { unstable_cache as nextCache } from 'next/cache';
 import { getCloudflareContext } from '@opennextjs/cloudflare';
 import HomeClient from '@/components/home/HomeClient';
 import { itemListSchema } from '@/lib/structured-data';
+import { cachedD1Query } from '@/lib/kv-cache';
 import { localeAlternatesFor } from '@/lib/seo-alternates';
 import { getLocale } from 'next-intl/server';
 
@@ -77,13 +78,21 @@ const getCachedHomeData = nextCache(
       LIMIT 8
     `).all();
 
-    // Stats (parallel)
-    const [totalResources, totalTeachers, totalStudents, totalDownloads] = await Promise.all([
-      db.prepare("SELECT COUNT(*) as c FROM Resource WHERE status = 'PUBLISHED'").first(),
-      db.prepare("SELECT COUNT(*) as c FROM User WHERE role = 'TEACHER' AND status = 'ACTIVE'").first(),
-      db.prepare("SELECT COUNT(*) as c FROM User WHERE role = 'STUDENT' AND status = 'ACTIVE'").first(),
-      db.prepare("SELECT COALESCE(SUM(downloadsCount), 0) as s FROM Resource WHERE status = 'PUBLISHED'").first(),
-    ]);
+    // Stats — PERF 2026-12-01 (nightly #42) : COUNT/SUM plein scan (15 421
+    // lignes) = 114 ms de CPU D1 par exec ; x303 exec/jour (revalidate 5 min)
+    // = 60 % de TOUT le CPU D1 du site (API CF D1, 2026-11-30). => cache KV 1 h.
+    const stats = await cachedD1Query({
+      key: 'home-stats-v1', ttl: 3600,
+      query: async () => {
+        const [r, t, s, d] = await Promise.all([
+          db.prepare("SELECT COUNT(*) as c FROM Resource WHERE status = 'PUBLISHED'").first(),
+          db.prepare("SELECT COUNT(*) as c FROM User WHERE role = 'TEACHER' AND status = 'ACTIVE'").first(),
+          db.prepare("SELECT COUNT(*) as c FROM User WHERE role = 'STUDENT' AND status = 'ACTIVE'").first(),
+          db.prepare("SELECT COALESCE(SUM(downloadsCount), 0) as s FROM Resource WHERE status = 'PUBLISHED'").first(),
+        ]);
+        return { resources: r?.c || 0, teachers: t?.c || 0, students: s?.c || 0, downloads: d?.s || 0 };
+      },
+    });
 
     // Subjects
     const subjectsResult: any = await db.prepare(
@@ -93,12 +102,7 @@ const getCachedHomeData = nextCache(
     return {
       popular: (popularResult?.results || []).map(formatResource),
       recent: (recentResult?.results || []).map(formatResource),
-      stats: {
-        resources: totalResources?.c || 0,
-        teachers: totalTeachers?.c || 0,
-        students: totalStudents?.c || 0,
-        downloads: totalDownloads?.s || 0,
-      },
+      stats: stats || { resources: 0, teachers: 0, students: 0, downloads: 0 },
       subjects: (subjectsResult?.results || []),
     };
   },
