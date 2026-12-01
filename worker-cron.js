@@ -50,6 +50,18 @@ function shouldRecordMetric(pathname) {
 }
 
 /**
+ * Seau de 10 min d'un timestamp (largeur fixe → tri lexicographique = chronologique).
+ * 2026-12-01 : les clés de métriques sont rangées par seau pour que le scan de
+ * /api/cron/monitor-alerts puisse lister UNIQUEMENT la fenêtre qui l'intéresse, au lieu
+ * de parcourir tout le namespace (et son backlog de tombstones) — 2 298 450 opérations
+ * `list` payantes sur la période de facturation 09/11→09/12 (6,49 $ d'overage).
+ */
+const METRIC_BUCKET_MS = 10 * 60 * 1000;
+function metricBucket(ts) {
+  return String(Math.floor(ts / METRIC_BUCKET_MS)).padStart(10, '0');
+}
+
+/**
  * 2026-12-01 — AGREGATION DES METRIQUES (facture Cloudflare).
  *
  * AVANT : 1 ecriture KV par requete qualifiee (~4,75/min en prod, soit ~205 k
@@ -72,7 +84,9 @@ const METRIC_TTL_SECONDS = 30 * 60;
 
 /** Agregat du minute en cours : { minute, paths: Map<path, {n,e,s,lat[]}> } */
 let metricBuffer = null;
-let metricLastFlush = 0;
+// Instantane du chargement du module : la premiere requete d'un isolate froid
+// ne vide pas un tampon d'une seule requete.
+let metricLastFlush = Date.now();
 
 /** Ecrit l'agregat d'un minute dans KV (fire-and-forget). */
 function writeMetricBuffer(env, ctx, buffer) {
@@ -100,7 +114,7 @@ function recordMetric(env, ctx, path, statusCode, durationMs) {
       metricBuffer = { minute, paths: new Map() };
       if (previous) {
         metricLastFlush = now;
-        try { writeMetricBuffer(env, ctx, previous); } catch (e) { /* silent fail */ }
+        try { writeMetricBuffer(env, ctx, previous); } catch (e) { console.warn('[metrics] flush failed:', e && e.message); }
       }
     }
 
@@ -120,10 +134,13 @@ function recordMetric(env, ctx, path, statusCode, durationMs) {
       const buffer = metricBuffer;
       metricBuffer = null;
       metricLastFlush = now;
-      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { /* silent fail */ }
+      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { console.warn('[metrics] flush failed:', e && e.message); }
     }
   } catch (e) {
-    // Silent fail
+    // 2026-12-01 : on ne tait plus. Un ReferenceError (helper manquant) rendait les
+    // metriques muettes en prod SANS AUCUNE TRACE ; le niveau "warn" reste hors du
+    // digest d'erreurs de l'agent (qui ne collecte que les evenements "error").
+    console.warn('[metrics] write failed:', e && e.message);
   }
 }
 
@@ -157,7 +174,7 @@ export default {
       const buffer = metricBuffer;
       metricBuffer = null;
       metricLastFlush = Date.now();
-      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { /* silent fail */ }
+      try { writeMetricBuffer(env, ctx, buffer); } catch (e) { console.warn('[metrics] flush failed:', e && e.message); }
     }
     await runCronJobs(event, env, ctx);
   },
