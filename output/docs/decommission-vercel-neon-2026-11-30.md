@@ -1,5 +1,22 @@
 # Décommissionnement Vercel + Neon — Examanet (2026-11-30)
 
+> ## ⛔ CLÔTURÉ SANS ACTION — 2026-12-01
+>
+> **Le propriétaire a supprimé lui-même les comptes Vercel et Neon** : les deux
+> ressources n'existent plus, donc **il n'y a rien à purger** et **aucun credential
+> n'est nécessaire**. Les runbooks et scripts de ce dossier (`scripts/decommission/
+> purge-vercel-project.sh`, `purge-neon-project.sh`) sont **conservés pour la trace**
+> mais sont désormais **inutilisables et sans objet**.
+>
+> Conséquences traitées le 01/12 :
+> - la tâche planifiée **`neon-monthly-cost-monitor`** (mensuelle, `monitor_neon.py`) a
+>   été **supprimée** — elle aurait échoué chaque 1er du mois sur une API key morte ;
+> - les blocages « token Vercel révoqué / clé Neon sans droit sur l'org » ** Tombent** :
+>   plus aucune action de ma part n'est attendue sur ce sujet.
+>
+> Ce qui reste réellement à traiter sur le dépôt public (historique Git, secrets
+> exposés) est **indépendant** de Vercel/Neon et reste ouvert — voir §7.
+
 > Contexte : la plateforme a migré de **Vercel + Neon** vers **Cloudflare Workers + D1 + R2**
 > (migration terminée le 24/08/2026). Vercel et le projet Neon legacy sont **annulés**,
 > mais les deux ressources existent toujours **en ligne** et sont **facturées**
