@@ -195,13 +195,14 @@ async function fetchRessourcesData(opts: any) {
       catParts.push("(cls.levelId = 'cmqi8nqzg00012n4a7ymw26l1' AND r.schoolType = 'PILOTE')");
     }
     if (collegeOrdinaire) {
-      catParts.push("(cls.levelId = 'cmqi8nqzg00012n4a7ymw26l1' AND (r.schoolType = 'PUBLIC' OR r.schoolType IS NULL))");
+      // 2026-12-04 : 'PRIVATE' (propose par le formulaire prof) rejoint l'ordinaire.
+      catParts.push("(cls.levelId = 'cmqi8nqzg00012n4a7ymw26l1' AND (r.schoolType = 'PUBLIC' OR r.schoolType = 'PRIVATE' OR r.schoolType IS NULL))");
     }
     if (lyceePilote) {
       catParts.push("(cls.levelId = 'cmqi8nqzj00022n4ansnot863' AND r.schoolType = 'PILOTE')");
     }
     if (lyceeOrdinaire) {
-      catParts.push("(cls.levelId = 'cmqi8nqzj00022n4ansnot863' AND (r.schoolType = 'PUBLIC' OR r.schoolType = 'LYCEE' OR r.schoolType IS NULL))");
+      catParts.push("(cls.levelId = 'cmqi8nqzj00022n4ansnot863' AND (r.schoolType = 'PUBLIC' OR r.schoolType = 'PRIVATE' OR r.schoolType = 'LYCEE' OR r.schoolType IS NULL))");
     }
     conditions.push(`(${catParts.join(' OR ')})`);
   }
@@ -344,10 +345,10 @@ async function fetchRessourcesData(opts: any) {
     const st = r.schoolType;
     if (lvl === COLLEGE_LEVEL_ID) {
       if (st === 'PILOTE') collegePiloteCount++;
-      else if (st === 'PUBLIC' || st == null) collegeOrdinaireCount++;
+      else if (st === 'PUBLIC' || st === 'PRIVATE' || st == null) collegeOrdinaireCount++;
     } else if (lvl === LYCEE_LEVEL_ID) {
       if (st === 'PILOTE') lyceePiloteCount++;
-      else if (st === 'PUBLIC' || st === 'LYCEE' || st == null) lyceeOrdinaireCount++;
+      else if (st === 'PUBLIC' || st === 'PRIVATE' || st === 'LYCEE' || st == null) lyceeOrdinaireCount++;
     }
   }
 

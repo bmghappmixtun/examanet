@@ -52,19 +52,20 @@ async function searchResources(db: any, q: string, limit: number): Promise<Sugge
       'LEFT JOIN `Subject` s ON r.subjectId = s.id',
       'LEFT JOIN `Class` c ON r.classId = c.id',
       "WHERE r.status = 'PUBLISHED' AND r.isHidden = 0",
-      '  AND (instr(lower(r.title), lower(?)) > 0 OR instr(lower(r.description), lower(?)) > 0 OR instr(lower(r.summary), lower(?)) > 0)',
+      // 2026-12-04 : tags cherchables (l'auto-tagger les genere).
+      "  AND (instr(lower(r.title), lower(?)) > 0 OR instr(lower(r.description), lower(?)) > 0 OR instr(lower(r.summary), lower(?)) > 0 OR instr(lower(IFNULL(r.tags, '')), lower(?)) > 0)",
       'ORDER BY r.viewsCount DESC',
       'LIMIT ?',
     ].join(' ');
 
   let r: any;
   try {
-    r = await db.prepare(buildSql(true)).bind(trimmed, trimmed, trimmed, limit).all();
+    r = await db.prepare(buildSql(true)).bind(trimmed, trimmed, trimmed, trimmed, limit).all();
   } catch (e: any) {
     // If a future migration drops resource_views_idx, fall back to the plain
     // query instead of 500-ing the whole autocomplete.
     if (!/no such index/i.test(e?.message || '')) throw e;
-    r = await db.prepare(buildSql(false)).bind(trimmed, trimmed, trimmed, limit).all();
+    r = await db.prepare(buildSql(false)).bind(trimmed, trimmed, trimmed, trimmed, limit).all();
   }
 
   return (r?.results || []).map((row: any) => ({

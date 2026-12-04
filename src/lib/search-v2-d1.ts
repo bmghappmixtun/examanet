@@ -240,10 +240,12 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
       // returning nothing). instr() does the same case-insensitive substring
       // match, with no pattern-length limit and no wildcard escaping needed.
       const needle = q.slice(0, 200);
+      // 2026-12-04 : les tags sont enfin cherchables. L'auto-tagger les genere
+      // (src/lib/auto-tagger.ts) mais la recherche les ignorait.
       conditions.push(
-        '(instr(lower(r.title), lower(?)) > 0 OR instr(lower(r.description), lower(?)) > 0 OR instr(lower(r.summary), lower(?)) > 0)'
+        "(instr(lower(r.title), lower(?)) > 0 OR instr(lower(r.description), lower(?)) > 0 OR instr(lower(r.summary), lower(?)) > 0 OR instr(lower(IFNULL(r.tags, '')), lower(?)) > 0)"
       );
-      params.push(needle, needle, needle);
+      params.push(needle, needle, needle, needle);
     }
     if (subjectIds.length) {
       const placeholders = subjectIds.map(() => '?').join(',');

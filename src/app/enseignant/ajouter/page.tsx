@@ -20,6 +20,12 @@ import toast from 'react-hot-toast';
 import ModernUploader from '@/components/teacher/ModernUploader';
 import { autoGenerateTags, autoGenerateTagsEnriched } from '@/lib/auto-tagger';
 import {
+  RESOURCE_LANGUAGES,
+  RESOURCE_LANGUAGE_LABELS,
+  detectResourceLanguage,
+  type ResourceLanguage,
+} from '@/lib/resource-language';
+import {
   SCHOOL_YEARS,
   CLASSES,
   getSectionsForClass,
@@ -107,6 +113,10 @@ export default function AddResourcePage() {
   const [tags, setTags] = useState<string>('');
   const [trimester, setTrimester] = useState<string>('');
   const [tagsManuallyEdited, setTagsManuallyEdited] = useState<boolean>(false);
+  // 2026-12-04 : langue de la ressource. Avant, l'API forçait 'fr' et le
+  // formulaire n'avait aucun champ -> un devoir en arabe était étiqueté français.
+  const [language, setLanguage] = useState<ResourceLanguage>('fr');
+  const [languageManuallySet, setLanguageManuallySet] = useState<boolean>(false);
 
   // Fetch teacher info on mount
   useEffect(() => {
@@ -291,6 +301,14 @@ export default function AddResourcePage() {
     isTronc,
   ]);
 
+  // 2026-12-04 : pré-remplit la langue d'après le titre tant que le prof n'a pas
+  // choisi explicitement (titre en arabe -> 'ar', sinon 'fr').
+  useEffect(() => {
+    if (languageManuallySet) return;
+    const t = generatedTitle || customTitle || otherTypeLabel || '';
+    if (t) setLanguage(detectResourceLanguage(t));
+  }, [generatedTitle, customTitle, otherTypeLabel, languageManuallySet]);
+
   // Validation per type
   const validation = useMemo(() => {
     const errors: string[] = [];
@@ -354,6 +372,8 @@ export default function AddResourcePage() {
           homeworkNumber: fileType === 'DEVOIR' && homeworkNumber ? Number(homeworkNumber) : null,
           // School
           schoolType,
+          // Langue (2026-12-04)
+          language,
           // Correction
           hasCorrection,
           correctionSummary: hasCorrection && correctionSummary ? correctionSummary : null,
@@ -834,6 +854,26 @@ export default function AddResourcePage() {
               );
             })}
           </div>
+        </div>
+        <div className="mt-4">
+          <Label>Langue du document</Label>
+          <select
+            value={language}
+            onChange={(e) => {
+              setLanguage(e.target.value as ResourceLanguage);
+              setLanguageManuallySet(true);
+            }}
+            className="input"
+          >
+            {RESOURCE_LANGUAGES.map((code) => (
+              <option key={code} value={code}>
+                {RESOURCE_LANGUAGE_LABELS[code]}
+              </option>
+            ))}
+          </select>
+          <p className="text-xs text-slate-500 mt-1">
+            Pré-rempli d&apos;après le titre (arabe détecté automatiquement). À corriger si besoin.
+          </p>
         </div>
       </Section>
 
