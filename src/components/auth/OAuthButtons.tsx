@@ -15,16 +15,26 @@ export default function OAuthButtons({
   const [loading, setLoading] = useState(false);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState('');
+  // 2026-12-04 : /api/auth/providers renvoie desormais la forme attendue par
+  // next-auth (objet indexe par id de provider) + le flag magicLink. Avant, la
+  // reponse etait { providers: string[], magicLink } : le client next-auth
+  // (`'google' in providers`) concluait que le provider n'existait pas et
+  // renoncait a lancer le flux OAuth.
   const [availableProviders, setAvailableProviders] = useState<{
-    providers: string[];
+    providers: Record<string, { id: string; name: string; type: string }>;
     magicLink: boolean;
   } | null>(null);
 
   useEffect(() => {
     fetch('/api/auth/providers')
       .then((r) => r.json())
-      .then((d) => setAvailableProviders(d))
-      .catch(() => setAvailableProviders({ providers: [], magicLink: true }));
+      .then((d) =>
+        setAvailableProviders({
+          providers: d && typeof d === 'object' ? d : {},
+          magicLink: d?.magicLink !== false,
+        }),
+      )
+      .catch(() => setAvailableProviders({ providers: {}, magicLink: true }));
   }, []);
 
   async function handleOAuth(provider: string) {
@@ -72,9 +82,9 @@ export default function OAuthButtons({
   // NEXTAUTH_URL (redirect_uri localhost -> redirect_uri_mismatch) et l'INSERT de
   // creation de compte (colonne `newId` inexistante). Le provider reste pilote par
   // /api/auth/providers : si Google n'y est plus, le bouton disparait de lui-meme.
-  const showGoogle = availableProviders?.providers.includes('google') ?? false;
-  const showFacebook = availableProviders?.providers.includes('facebook') ?? false;
-  const showApple = availableProviders?.providers.includes('apple') ?? false;
+  const showGoogle = !!availableProviders?.providers?.google;
+  const showFacebook = !!availableProviders?.providers?.facebook;
+  const showApple = !!availableProviders?.providers?.apple;
   const hasOAuth = showGoogle || showFacebook || showApple;
   const showMagicLink = availableProviders?.magicLink ?? true;
 
