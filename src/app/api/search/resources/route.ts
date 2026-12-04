@@ -60,9 +60,12 @@ export async function GET(req: NextRequest) {
     const binds: any[] = [];
 
     if (q) {
-      const like = `%${q}%`;
-      conditions.push('(r.title LIKE ? OR r.description LIKE ? OR r.summary LIKE ?)');
-      binds.push(like, like, like);
+      // 2026-12-04 : instr() au lieu de LIKE (D1 refuse les motifs > 48 octets,
+      // cf. search-v2) + les tags sont cherchables.
+      conditions.push(
+        "(instr(lower(r.title), lower(?)) > 0 OR instr(lower(r.description), lower(?)) > 0 OR instr(lower(r.summary), lower(?)) > 0 OR instr(lower(IFNULL(r.tags, '')), lower(?)) > 0)"
+      );
+      binds.push(q, q, q, q);
     }
     if (subjectId) {
       conditions.push('r.subjectId = ?');

@@ -7,6 +7,7 @@ import { getCurrentUser } from '@/lib/auth';
 import { d1All, d1First, d1Run, genId } from '@/lib/db-d1';
 import { properSlugify } from '@/lib/slugify';
 import { autoGenerateTags } from '@/lib/auto-tagger';
+import { normalizeResourceLanguage } from '@/lib/resource-language';
 import { checkTeacherCanPublish } from '@/lib/teacher-eligibility';
 
 export const maxDuration = 60;
@@ -58,6 +59,8 @@ export async function POST(req: NextRequest) {
       product = null,
       hasCorrection = false,
       correctionSummary = null,
+      // 2026-12-04 : la langue n'est plus forcee a 'fr' (voir resource-language.ts)
+      language = null,
     } = body;
 
     if (!title || !type || !subjectSlug || !classSlug) {
@@ -214,6 +217,8 @@ export async function POST(req: NextRequest) {
     const finalProduct =
       product && typeof product === 'string' ? String(product).trim().substring(0, 200) : null;
     const finalHasCorrection = hasCorrection === true || hasCorrection === 'true';
+    // 2026-12-04 : langue validee, sinon detectee depuis le titre (arabe -> 'ar').
+    const finalLanguage = normalizeResourceLanguage(language, title);
     const finalCorrectionSummary =
       correctionSummary && typeof correctionSummary === 'string'
         ? String(correctionSummary).trim().substring(0, 500)
@@ -235,7 +240,7 @@ export async function POST(req: NextRequest) {
         ) VALUES (?, ?, ?, ?, ?, ?, 'PENDING_APPROVAL',
           ?, ?, ?, ?,
           ?, ?, ?, ?,
-          ?, ?, ?, 'fr',
+          ?, ?, ?, ?,
           ?, ?, ?, ?,
           0, 0,
           0, 0, 0, 0, 0, 0,
@@ -261,6 +266,7 @@ export async function POST(req: NextRequest) {
         trimester,
         year,
         finalTags || null,
+        finalLanguage,
         finalHomeworkSubtype,
         finalHomeworkNumber,
         finalSchoolType,
