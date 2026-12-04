@@ -66,10 +66,13 @@ export default function OAuthButtons({
     }
   }
 
-  // 2026-09-15: Temporarily hide Google OAuth buttons until Google validation is obtained.
-  // The provider is still configured in the API; we just hide the UI entry point.
-  // To re-enable: replace `false` with `availableProviders?.providers.includes('google') ?? false`
-  const showGoogle = false;
+  // 2026-09-15 : bouton Google masque en attendant la validation Google.
+  // 2026-12-04 : reactive — l'app est desormais verifiee par Google (Project checkup :
+  // « Your app has been verified by Google ») et les deux blocages sont corriges :
+  // NEXTAUTH_URL (redirect_uri localhost -> redirect_uri_mismatch) et l'INSERT de
+  // creation de compte (colonne `newId` inexistante). Le provider reste pilote par
+  // /api/auth/providers : si Google n'y est plus, le bouton disparait de lui-meme.
+  const showGoogle = availableProviders?.providers.includes('google') ?? false;
   const showFacebook = availableProviders?.providers.includes('facebook') ?? false;
   const showApple = availableProviders?.providers.includes('apple') ?? false;
   const hasOAuth = showGoogle || showFacebook || showApple;
