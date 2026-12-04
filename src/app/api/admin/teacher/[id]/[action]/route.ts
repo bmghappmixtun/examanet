@@ -3,6 +3,7 @@ export const dynamic = 'force-dynamic';
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentUser } from '@/lib/auth';
 import { d1First, d1Run, genId } from '@/lib/db-d1';
+import { generateUniqueTeacherSlug } from '@/lib/teacher-slug';
 import { isValidOrigin } from '@/lib/security';
 import { invalidateCache } from '@/lib/kv-cache';
 import { sendTeacherFileRequestEmail } from '@/lib/email';
@@ -22,7 +23,7 @@ export async function POST(
     return NextResponse.json({ error: 'Action invalide' }, { status: 400 });
   }
   const teacher: any = await d1First(
-    'SELECT id, role, status, email, firstName, lastName, lastInvitationId FROM User WHERE id = ?',
+    'SELECT id, role, status, email, firstName, lastName, firstNameAr, lastNameAr, slug, numericId, lastInvitationId FROM User WHERE id = ?',
     id,
   );
   if (!teacher || teacher.role !== 'TEACHER') {
@@ -45,6 +46,50 @@ export async function POST(
         now, user.id, now, id,
       );
       if (!r.success) return NextResponse.json({ error: r.error }, { status: 500 });
+
+      // 2026-12-04 — SLUG DE PROFIL (meme correctif que approve-verification).
+      // Un prof invite passe DIRECTEMENT en ACTIVE + verifie, sans passer par la
+      // verification des fichiers : sans slug il serait invisible dans
+      // /fr/professeurs (filtre `slug != ''`) et son URL courte renverrait 404.
+      let profileSlug: string | null = teacher.slug || null;
+      if (!profileSlug) {
+        try {
+          profileSlug = await generateUniqueTeacherSlug(
+            {
+              id: teacher.id,
+              numericId: teacher.numericId,
+              firstName: teacher.firstName,
+              lastName: teacher.lastName,
+              firstNameAr: teacher.firstNameAr,
+              lastNameAr: teacher.lastNameAr,
+              email: teacher.email,
+            },
+            async (slug) => {
+              const row = await d1First(
+                'SELECT id FROM User WHERE slug = ? AND id != ? LIMIT 1',
+                slug,
+                teacher.id,
+              );
+              return !!row;
+            },
+          );
+          const u = await d1Run(
+            'UPDATE User SET slug = ?, updatedAt = ? WHERE id = ?',
+            profileSlug,
+            now,
+            id,
+          );
+          if (!u.success) {
+            console.error('[teacher approve] slug update failed:', u.error);
+            profileSlug = null;
+          }
+        } catch (e) {
+          // L'approbation ne doit jamais echouer pour un slug : on log et on continue.
+          console.error('[teacher approve] slug generation failed:', (e as any)?.message);
+          profileSlug = null;
+        }
+      }
+
       await invalidateCache('user-counts-v1');
       // 2026-09-13: Track final approval on journey
       const { trackJourney } = await import('@/lib/teacher-journey');
@@ -57,6 +102,7 @@ export async function POST(
         success: true,
         status: 'ACTIVE',
         verified: true,
+        slug: profileSlug,
         message: 'Enseignant invité approuvé et marqué comme vérifié.',
       });
     }
