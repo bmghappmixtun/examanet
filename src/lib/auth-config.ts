@@ -147,7 +147,7 @@ export const authOptions: AuthOptions = {
         await db.prepare(
           `INSERT INTO User (
             id, email, role, status, emailVerifiedAt,
-            newId,  avatarUrl,
+            firstName, lastName, avatarUrl,
             oauthProvider, oauthId,
             createdAt, updatedAt
           ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
@@ -157,8 +157,8 @@ export const authOptions: AuthOptions = {
           'STUDENT',
           'ACTIVE',
           now,
-          newId,
-          
+          firstName,
+          lastName,
           avatarUrl,
           oauthProvider,
           oauthId,
