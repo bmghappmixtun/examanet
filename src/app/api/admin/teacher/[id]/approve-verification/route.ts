@@ -4,6 +4,7 @@ export const dynamic = 'force-dynamic';
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentUser } from '@/lib/auth';
 import { d1First, d1Run, genId } from '@/lib/db-d1';
+import { generateUniqueTeacherSlug } from '@/lib/teacher-slug';
 import { isValidOrigin } from '@/lib/security';
 import { invalidateCache } from '@/lib/kv-cache';
 import { sendTeacherVerifiedEmail } from '@/lib/email';
@@ -37,7 +38,7 @@ export async function POST(
   }
 
   const teacher: any = await d1First(
-    'SELECT id, email, firstName, lastName, role, status FROM User WHERE id = ?',
+    'SELECT id, email, firstName, lastName, firstNameAr, lastNameAr, role, status, slug, numericId FROM User WHERE id = ?',
     id,
   );
   if (!teacher || teacher.role !== 'TEACHER') {
@@ -71,6 +72,50 @@ export async function POST(
       now, now, id,
     );
     if (!r.success) return NextResponse.json({ error: r.error }, { status: 500 });
+
+    // 2026-12-04 — SLUG DE PROFIL. Sans slug, le prof reste invisible dans
+    // /fr/professeurs (la liste filtre `slug IS NOT NULL AND slug != ''`) et son
+    // URL courte /professeurs/{numericId} part en boucle de redirection. Aucun
+    // code ne generait de slug jusqu'ici (l'inscription insere slug = ''), d'ou
+    // le rattrapage au moment ou le prof devient public.
+    let profileSlug: string | null = teacher.slug || null;
+    if (!profileSlug) {
+      try {
+        profileSlug = await generateUniqueTeacherSlug(
+          {
+            id: teacher.id,
+            numericId: teacher.numericId,
+            firstName: teacher.firstName,
+            lastName: teacher.lastName,
+            firstNameAr: teacher.firstNameAr,
+            lastNameAr: teacher.lastNameAr,
+            email: teacher.email,
+          },
+          async (slug) => {
+            const row = await d1First(
+              'SELECT id FROM User WHERE slug = ? AND id != ? LIMIT 1',
+              slug,
+              teacher.id,
+            );
+            return !!row;
+          },
+        );
+        const u = await d1Run(
+          'UPDATE User SET slug = ?, updatedAt = ? WHERE id = ?',
+          profileSlug,
+          now,
+          id,
+        );
+        if (!u.success) {
+          console.error('[approve-verification] slug update failed:', u.error);
+          profileSlug = null;
+        }
+      } catch (e) {
+        // L'approbation ne doit jamais echouer pour un slug : on log et on continue.
+        console.error('[approve-verification] slug generation failed:', (e as any)?.message);
+        profileSlug = null;
+      }
+    }
 
     // 2026-09-15 BUG FIX: previous code referenced `user.id` and `method`
     // which were undefined (variable is `admin`, `method` was never declared).
@@ -118,6 +163,7 @@ export async function POST(
       status: 'ACTIVE',
       verified: true,
       emailSent,
+      slug: profileSlug,
       message: emailSent
         ? `Enseignant marqué comme vérifié. Email de félicitations envoyé.`
         : `Enseignant marqué comme vérifié (email non envoyé).`,

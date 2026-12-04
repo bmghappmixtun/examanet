@@ -69,17 +69,29 @@ export async function GET(
       return new NextResponse('Not found', { status: 404 });
     }
 
+    // 2026-12-04 : sans slug, on NE redirige pas. La cible
+    // /professeurs/{numericId}/ (slug vide) re-matche cette route, qui redirige
+    // a nouveau vers la meme URL -> boucle de redirection infinie (constate en
+    // prod le 04/12 : curl s'arrete au max de redirections). Un 404 propre vaut
+    // mieux qu'une boucle : le slug est desormais genere a l'approbation.
+    if (!teacher.slug) {
+      return new NextResponse('Not found', { status: 404 });
+    }
+
     // Extract locale from req.url to preserve it in the redirect
     // req.url is like https://examanet.com/fr/professeurs/15
     // We need to redirect to /fr/professeurs/15/{slug}
     const url = new URL(req.url);
     const locale = url.pathname.split('/')[1]; // 'fr' or 'ar'
 
+    // Garde-fou anti-boucle : si la cible vaut l'URL courante, on repond 404.
+    const target = new URL(`/${locale}/professeurs/${numericId}/${teacher.slug}`, req.url);
+    if (target.pathname === new URL(req.url).pathname) {
+      return new NextResponse('Not found', { status: 404 });
+    }
+
     // 308 = Permanent redirect (preserves method, SEO-friendly)
-    return NextResponse.redirect(
-      new URL(`/${locale}/professeurs/${numericId}/${teacher.slug}`, req.url),
-      308
-    );
+    return NextResponse.redirect(target, 308);
   } catch (e: any) {
     console.error('[teacher short URL] error:', e?.message);
     return new NextResponse('Server error', { status: 500 });
