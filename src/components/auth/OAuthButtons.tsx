@@ -39,7 +39,13 @@ export default function OAuthButtons({
 
   async function handleOAuth(provider: string) {
     try {
-      await signIn(provider, { callbackUrl });
+      // 2026-12-04 : la callbackUrl du flux OAuth passe par /api/auth/oauth-complete,
+      // qui convertit la session NextAuth en session de l'application (cookie
+      // __Secure-examanet_session + ligne Session). Sans ce pont, Google connecte
+      // cote NextAuth mais le site ne voit pas l'utilisateur.
+      await signIn(provider, {
+        callbackUrl: `/api/auth/oauth-complete?next=${encodeURIComponent(callbackUrl)}`,
+      });
     } catch (e: any) {
       console.error(`[OAuth] ${provider} error:`, e);
       setError(`Connexion ${provider} indisponible pour le moment. Réessayez ou utilisez le lien magique.`);
