@@ -6,6 +6,7 @@ import {
   renderEditRejectedEmail,
   renderNewEditPendingEmail,
   renderAdminTeacherNotifiedEmail,
+  SignupEmailContext,
 } from './email-templates';
 import {
   renderEmailShell,
@@ -232,12 +233,13 @@ export async function sendWelcomeConfirmedEmail(
   to: string,
   firstName: string,
   role: string,
+  signup?: SignupEmailContext,
 ): Promise<EmailResult> {
   if (process.env.DISABLE_EMAILS === 'true' || process.env.NODE_ENV === 'test') {
     console.log(`[EMAIL SKIP] Welcome confirmed for ${to}`);
     return new EmailResult(true, 'test-mode');
   }
-  const html = renderWelcomeConfirmedEmail(firstName, role);
+  const html = renderWelcomeConfirmedEmail(firstName, role, signup);
 
   const sendResult = await sendViaResend({
     to: [to],
@@ -465,7 +467,27 @@ export function renderWelcomeEmail(firstName: string, role: string): string {
   });
 }
 
-export function renderWelcomeConfirmedEmail(firstName: string, role: string): string {
+/**
+ * 2026-12-05: bloc « inscription via un bouton OAuth » pour l'email eleve.
+ * L'eleve doit savoir que son compte a ete active automatiquement ET qu'il
+ * a utilise le bouton Google (son email a ete verifie par Google).
+ */
+function renderStudentSignupBlock(signup: SignupEmailContext): string {
+  const F = EMAIL_FONT_STACK;
+  const safeLabel = signup.label.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const safeProvider = signup.providerName.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return `
+      <div style="background:#EFF6FF;border-left:4px solid #3B82F6;border-radius:8px;padding:16px;margin:20px 0;font-family:${F};">
+        <p style="margin:0 0 8px;color:#1E40AF;font-weight:bold;">🔵 Inscription via le bouton « ${safeLabel} »</p>
+        <p style="margin:4px 0;color:#1E3A8A;font-size:14px;">Votre compte a été créé et activé automatiquement : votre adresse email a été vérifiée par ${safeProvider}, donc aucun code de confirmation n'est nécessaire. Connectez-vous pour profiter de toutes les ressources Examanet.</p>
+      </div>`;
+}
+
+export function renderWelcomeConfirmedEmail(
+  firstName: string,
+  role: string,
+  signup?: SignupEmailContext,
+): string {
   return renderEmailShell({
     accent: 'green',
     icon: '🎉',
@@ -473,8 +495,11 @@ export function renderWelcomeConfirmedEmail(firstName: string, role: string): st
     subtitle: 'Votre email a été vérifié',
     preheader: 'Compte activé',
     body: `
-      <p style="margin:0 0 8px;color:#0F172A;font-size:16px;font-family:${EMAIL_FONT_STACK};">Bonjour <strong style="color:#0F172A;">${firstName}</strong>,</p>
+      ${firstName
+        ? `<p style="margin:0 0 8px;color:#0F172A;font-size:16px;font-family:${EMAIL_FONT_STACK};">Bonjour <strong style="color:#0F172A;">${firstName}</strong>,</p>`
+        : `<p style="margin:0 0 8px;color:#0F172A;font-size:16px;font-family:${EMAIL_FONT_STACK};">Bonjour,</p>`}
       ${paragraph('Votre adresse email a été vérifiée avec succès. Votre compte Examanet est maintenant actif !')}
+      ${signup ? renderStudentSignupBlock(signup) : ''}
       ${paragraph(`Vous pouvez désormais profiter pleinement d'Examanet en tant que <strong>${role === 'TEACHER' ? 'enseignant' : 'élève'}</strong>.`)}
     `,
   });

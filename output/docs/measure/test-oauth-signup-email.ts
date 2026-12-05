@@ -113,6 +113,7 @@ function makeFakeDb() {
 async function main() {
   const { handleOAuthSignup } = await import('../../../src/lib/oauth-signup');
   const { renderNewStudentEmail } = await import('../../../src/lib/email-templates');
+  const { renderWelcomeConfirmedEmail } = await import('../../../src/lib/email');
   const { signupContextFromProvider } = await import('../../../src/lib/admin-notify');
 
   let failures = 0;
@@ -160,29 +161,27 @@ async function main() {
     assert.strictEqual(result.created, true);
     assert.strictEqual(result.notified, true);
   });
-  check('UN SEUL email a ete envoye (et il est parti AVANT le retour)', () => {
-    assert.strictEqual(sentEmails.length, 1, 'emails envoyes : ' + sentEmails.length);
+  const adminEmail = sentEmails.find((e) => e.to.includes('boutiti.mehdi@gmail.com'));
+  const studentEmail = sentEmails.find((e) => e.to.includes('noussa.bags@gmail.com'));
+
+  check('DEUX emails envoyes ET ils sont partis AVANT le retour', () => {
+    assert.strictEqual(sentEmails.length, 2, 'emails envoyes : ' + sentEmails.length);
   });
-  check("le destinataire est l admin (config + admins en base)", () => {
-    const to = sentEmails[0].to;
-    assert.ok(to.includes('boutiti.mehdi@gmail.com'), 'admin config absent : ' + JSON.stringify(to));
-    assert.ok(to.includes('admin@example.com'), 'admin base absent : ' + JSON.stringify(to));
+  check('un email a l admin (config + admins en base)', () => {
+    assert.ok(adminEmail, 'email admin absent');
+    assert.ok(adminEmail.to.includes('admin@example.com'), 'admin base absent');
+    assert.ok(adminEmail.subject.includes('bouton Google'), 'objet : ' + adminEmail.subject);
+    assert.ok(adminEmail.html.includes('Compte activé'), 'mention activation absente');
+    assert.ok(adminEmail.html.includes('Connexion avec Google'), 'mention bouton absente');
   });
-  check("l objet mentionne le bouton Google", () => {
-    assert.ok(
-      sentEmails[0].subject.includes('bouton Google'),
-      'objet : ' + sentEmails[0].subject,
-    );
-  });
-  check("le corps dit que le compte est active", () => {
-    assert.ok(sentEmails[0].html.includes('Compte activé'), 'mention activation absente');
-  });
-  check("le corps dit que le bouton Google a ete utilise", () => {
-    assert.ok(
-      sentEmails[0].html.includes('Connexion avec Google'),
-      'mention du bouton absente',
-    );
-    assert.ok(sentEmails[0].html.includes('vérifiée par Google'), 'mention verification absente');
+  check('un email a l eleve : compte active + bouton Google', () => {
+    assert.ok(studentEmail, 'email eleve absent');
+    assert.strictEqual(studentEmail.to.length, 1);
+    assert.strictEqual(studentEmail.to[0], 'noussa.bags@gmail.com');
+    assert.ok(studentEmail.subject.includes('Compte activé'), 'objet : ' + studentEmail.subject);
+    assert.ok(studentEmail.html.includes('Compte activé'), 'mention activation absente');
+    assert.ok(studentEmail.html.includes('Connexion avec Google'), 'mention bouton absente');
+    assert.ok(studentEmail.html.includes('vérifiée par Google'), 'mention verification absente');
   });
   check('la notification in-app a bien ete creee', () => {
     assert.strictEqual(db.state.notifications.length, 1);
@@ -240,6 +239,22 @@ async function main() {
   check('le template garde son contenu historique', () => {
     assert.ok(htmlForm.includes('Nouvel élève inscrit'));
     assert.ok(htmlForm.includes('achour@example.com'));
+  });
+
+  const htmlStudent = renderWelcomeConfirmedEmail('Nousayra', 'STUDENT');
+  check('le template eleve sans contexte signup ne mentionne pas le bouton', () => {
+    assert.ok(!htmlStudent.includes('Connexion avec Google'), 'bloc signup present a tort');
+    assert.ok(htmlStudent.includes('Compte activé'), 'mention activation absente');
+  });
+
+  const htmlStudentGoogle = renderWelcomeConfirmedEmail(
+    'Nousayra',
+    'STUDENT',
+    signupContextFromProvider('google'),
+  );
+  check('le template eleve avec le bouton Google le mentionne', () => {
+    assert.ok(htmlStudentGoogle.includes('Connexion avec Google'), 'bouton absent');
+    assert.ok(htmlStudentGoogle.includes('Compte activé'), 'activation absente');
   });
 
   /* ================================================================ */
