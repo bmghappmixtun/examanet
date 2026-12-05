@@ -13,7 +13,7 @@ import CredentialsProvider from 'next-auth/providers/credentials';
 import GoogleProvider from 'next-auth/providers/google';
 import FacebookProvider from 'next-auth/providers/facebook';
 import AppleProvider from 'next-auth/providers/apple';
-import { notifyAdminsNewStudent } from '@/lib/admin-notify';
+import { handleOAuthSignup } from '@/lib/oauth-signup';
 
 async function getD1() {
   const { getCloudflareContext } = await import('@opennextjs/cloudflare');
@@ -114,64 +114,30 @@ export const authOptions: AuthOptions = {
       const db = await getD1();
       if (!db) return false;
 
-      const userEmail = user.email.toLowerCase();
-      const oauthProvider = account.provider; // 'google', 'facebook', 'apple'
-      const oauthId = account.providerAccountId;
-
       try {
-        // Look up existing user by email
-        const existing: any = await db.prepare(
-          'SELECT id, email, role, status, oauthProvider, oauthId FROM User WHERE email = ? LIMIT 1'
-        ).bind(userEmail).first();
-
-        if (existing) {
-          // Link OAuth to existing user
-          await db.prepare(
-            'UPDATE User SET oauthProvider = COALESCE(oauthProvider, ?), oauthId = COALESCE(oauthId, ?), emailVerifiedAt = COALESCE(emailVerifiedAt, ?) WHERE id = ?'
-          ).bind(
-            oauthProvider,
-            oauthId,
-            Date.now(),
-            existing.id,
-          ).run();
-          return true;
+        // 2026-12-05: la logique d'inscription (creation du compte eleve +
+        // notification admin) vit dans src/lib/oauth-signup.ts. Ici on fournit
+        // seulement le binding D1 et le waitUntil du Worker.
+        let waitUntil: ((p: Promise<any>) => void) | undefined;
+        try {
+          const { getCloudflareContext } = await import('@opennextjs/cloudflare');
+          const cfCtx: any = await getCloudflareContext({ async: true });
+          if (cfCtx && typeof cfCtx.waitUntil === 'function') {
+            waitUntil = (p: Promise<any>) => cfCtx.waitUntil(p);
+          }
+        } catch {
+          // Pas de contexte Cloudflare (execution Node) : la notification sera
+          // simplement attendue avant de rendre la main.
         }
 
-        // Auto-create as STUDENT (new OAuth user)
-        const newId = crypto.randomUUID().replace(/-/g, '').slice(0, 25);
-        const now = Date.now();
-        const firstName = (profile as any)?.given_name || (user.name?.split(' ')[0] ?? '');
-        const lastName = (profile as any)?.family_name || (user.name?.split(' ').slice(1).join(' ') ?? '');
-        const avatarUrl = (user as any).image || null;
-
-        await db.prepare(
-          `INSERT INTO User (
-            id, email, role, status, emailVerifiedAt,
-            firstName, lastName, avatarUrl,
-            oauthProvider, oauthId,
-            createdAt, updatedAt
-          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-        ).bind(
-          newId,
-          userEmail,
-          'STUDENT',
-          'ACTIVE',
-          now,
-          firstName,
-          lastName,
-          avatarUrl,
-          oauthProvider,
-          oauthId,
-          now,
-          now,
-        ).run();
-
-        // Fire-and-forget admin notification for new OAuth student signup
-        notifyAdminsNewStudent(newId).catch((e) =>
-          console.error('[oauth] notifyAdminsNewStudent failed:', e)
-        );
-
-        return true;
+        const result = await handleOAuthSignup({
+          db,
+          user,
+          account,
+          profile,
+          waitUntil,
+        });
+        return !!result;
       } catch (e) {
         console.error('[oauth signIn callback] error:', e);
         return false;

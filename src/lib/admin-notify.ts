@@ -8,6 +8,7 @@ import {
   renderNewRatingEmail,
   renderNewCommentEmail,
   renderStudentActivatedEmail,
+  SignupEmailContext,
 } from './email-templates';
 import { getAdminEmailsFromConfig } from './admin-config';
 
@@ -484,6 +485,32 @@ export async function notifyAdminsConversionFailed(opts: {
 }
 
 /**
+ * 2026-12-05: contexte d'inscription pour une inscription via un bouton OAuth.
+ *
+ * Le compte est cree avec status = 'ACTIVE' et emailVerifiedAt renseigne
+ * (l'email est verifie par le fournisseur), contrairement au formulaire qui
+ * demande un code OTP. L'email admin doit le mentionner.
+ */
+export function signupContextFromProvider(provider: string): SignupEmailContext {
+  const known: Record<string, { label: string; providerName: string }> = {
+    google: { label: 'Connexion avec Google', providerName: 'Google' },
+    facebook: { label: 'Connexion avec Facebook', providerName: 'Facebook' },
+    apple: { label: 'Connexion avec Apple', providerName: 'Apple' },
+  };
+  const entry = known[provider] || {
+    label: `Connexion via ${provider}`,
+    providerName: provider,
+  };
+  return {
+    method: provider,
+    label: entry.label,
+    shortLabel: `bouton ${entry.providerName}`,
+    providerName: entry.providerName,
+    activated: true,
+  };
+}
+
+/**
  * 2026-09-08: Notify all admins that a new STUDENT has registered.
  * Students don't need admin approval, but admins should know about
  * new signups to monitor growth and detect abuse.
@@ -493,8 +520,13 @@ export async function notifyAdminsConversionFailed(opts: {
  * was insufficient). Resend is configured for this account and works for
  * other admin notifications, so we mirror that pattern here.
  */
-export async function notifyAdminsNewStudent(studentId: string) {
-  const db = await getD1();
+export async function notifyAdminsNewStudent(
+  studentId: string,
+  opts?: { signup?: SignupEmailContext; db?: any },
+) {
+  // 2026-12-05: la base peut etre injectee (tests hors Worker) ; en
+  // production on lit toujours le binding D1 du contexte Cloudflare.
+  const db = opts?.db || (await getD1());
   const student = await db
     .prepare('SELECT firstName, lastName, email, schoolName, governorate, classLevel FROM User WHERE id = ? LIMIT 1')
     .bind(studentId)
@@ -546,6 +578,7 @@ export async function notifyAdminsNewStudent(studentId: string) {
       student.classLevel,
       student.schoolName,
       student.governorate,
+      opts?.signup,
     );
     const adminEmails = getAdminEmailsFromConfig();
     const recipients = new Set<string>(adminEmails);
@@ -556,9 +589,15 @@ export async function notifyAdminsNewStudent(studentId: string) {
       console.warn('[notifyAdminsNewStudent] no admin recipients');
       return;
     }
+    // 2026-12-05: l'objet precise la methode d'inscription (bouton Google)
+    // pour que l'admin distingue une inscription OAuth d'une inscription
+    // par le formulaire — UN SEUL email, pas deux.
+    const subject = opts?.signup
+      ? `🎓 Nouvel élève inscrit via le ${opts.signup.shortLabel} : ${fullName}`
+      : `🎓 Nouvel élève inscrit : ${fullName}`;
     const result = await sendEmail({
       to: Array.from(recipients),
-      subject: `🎓 Nouvel élève inscrit : ${fullName}`,
+      subject,
       html,
     });
     if (!result.ok) {

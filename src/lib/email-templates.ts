@@ -305,6 +305,46 @@ export function renderConversionFailedEmail(
 }
 
 /**
+ * 2026-12-05: contexte d'inscription passe a l'email admin « nouvel eleve
+ * inscrit ». Pour une inscription via un bouton OAuth (Google, Facebook,
+ * Apple), le compte est cree ET actif immediatement : l'email doit le dire
+ * explicitement, sinon l'admin ne sait pas si le compte doit etre valide.
+ */
+export interface SignupEmailContext {
+  /** 'google' | 'facebook' | 'apple' | 'form' */
+  method: string;
+  /** Libelle complet du bouton, ex. « Connexion avec Google » */
+  label: string;
+  /** Libelle court pour l'objet du mail, ex. « bouton Google » */
+  shortLabel: string;
+  /** Nom du fournisseur, ex. « Google » */
+  providerName: string;
+  /** true = compte actif immediatement (email deja verifie par le fournisseur) */
+  activated: boolean;
+}
+
+/**
+ * Bloc « methode d'inscription + etat du compte » de l'email admin.
+ */
+function renderSignupBlock(signup: SignupEmailContext): string {
+  const F = EMAIL_FONT_STACK;
+  const safeLabel = signup.label.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const safeProvider = signup.providerName.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  if (signup.activated) {
+    return `
+      <div style="background:#F0FDF4;border-left:4px solid #16A34A;border-radius:8px;padding:16px;margin:20px 0;font-family:${F};">
+        <p style="margin:0 0 8px;color:#166534;font-weight:bold;">🚀 Inscription via le bouton « ${safeLabel} »</p>
+        <p style="margin:4px 0;color:#14532D;font-size:14px;"><strong>Compte activé :</strong> oui — l'adresse email a été vérifiée par ${safeProvider}, le compte est donc <strong>actif immédiatement</strong> (ni code de confirmation, ni validation par un administrateur).</p>
+      </div>`;
+  }
+  return `
+      <div style="background:#FEF9C3;border-left:4px solid #EAB308;border-radius:8px;padding:16px;margin:20px 0;font-family:${F};">
+        <p style="margin:0 0 8px;color:#854D0E;font-weight:bold;">📝 Inscription via le formulaire</p>
+        <p style="margin:4px 0;color:#713F12;font-size:14px;"><strong>Compte activé :</strong> en attente — l'élève doit confirmer son adresse email avec le code qu'il vient de recevoir.</p>
+      </div>`;
+}
+
+/**
  * 2026-09-08: Email sent to admins when a new STUDENT signs up.
  * Students don't need admin approval, but admins should know about
  * new signups to monitor growth and detect abuse.
@@ -316,6 +356,7 @@ export function renderNewStudentEmail(
   classLevel: string | null,
   schoolName: string | null,
   governorate: string | null,
+  signup?: SignupEmailContext,
 ): string {
   const safeClass = classLevel ? classLevel.replace(/</g, '&lt;').replace(/>/g, '&gt;') : null;
   const safeSchool = schoolName ? schoolName.replace(/</g, '&lt;').replace(/>/g, '&gt;') : null;
@@ -336,6 +377,7 @@ export function renderNewStudentEmail(
         <p style="margin:4px 0;color:#075985;font-size:14px;"><strong>Email :</strong> <a href="mailto:${email}" style="color:#0369A1;">${email}</a></p>
         ${meta ? `<p style="margin:4px 0;color:#075985;font-size:14px;"><strong>Profil :</strong> ${meta}</p>` : ''}
       </div>
+      ${signup ? renderSignupBlock(signup) : ''}
       ${muted("Vous pouvez consulter la liste complète des élèves depuis votre dashboard admin.")}
       ${ctaButton(`${SITE_URL}/admin/utilisateurs?role=STUDENT`, 'Voir les élèves', 'blue')}
     `,
