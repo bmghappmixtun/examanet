@@ -2,7 +2,6 @@ import { Link } from '@/i18n/navigation';
 import { Facebook, Twitter, Instagram, Youtube, GraduationCap } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
 import LanguagePicker from './LanguagePicker';
-import ServiceStatusBadge from '@/components/status/ServiceStatusBadge';
 
 export default async function Footer() {
   const t = await getTranslations();
@@ -201,16 +200,9 @@ export default async function Footer() {
           <p className="text-xs text-slate-500">
             {t('footer.copyright', { year: String(currentYear) })}
           </p>
+          {/* 2026-12-05 : badge « État du service · Opérationnel » retiré du bas de page.
+              Le lien vers /statut reste dans la colonne « À propos » du menu. */}
           <div className="flex items-center gap-3">
-            <ServiceStatusBadge
-              href="/statut"
-              labels={{
-                operational: t('status.up'),
-                degraded: t('status.shortDegraded'),
-                down: t('status.downLabel'),
-                link: t('status.footerLink'),
-              }}
-            />
             <LanguagePicker />
             <p className="text-xs text-slate-500">{t('footer.madeWith')}</p>
           </div>
