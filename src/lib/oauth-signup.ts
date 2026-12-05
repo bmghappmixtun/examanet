@@ -14,6 +14,7 @@
  *    avec une erreur de connexion (elle doit JAMAIS bloquer la connexion).
  */
 import { notifyAdminsNewStudent, signupContextFromProvider } from './admin-notify';
+import { sendWelcomeConfirmedEmail } from './email';
 
 /**
  * Garde-fou de delai : un appel Resend lent ne doit pas faire attendre
@@ -118,12 +119,30 @@ export async function handleOAuthSignup(params: {
   //    MAINTENANT : la promesse est enregistree dans waitUntil (le Worker la
   //    termine apres la reponse) ET attendue, avec un garde-fou de delai pour
   //    qu'un appel Resend lent ne retarde jamais la connexion de l'eleve.
-  const notifyPromise = notifyAdminsNewStudent(newId, {
-    signup: signupContextFromProvider(oauthProvider),
+  const signup = signupContextFromProvider(oauthProvider);
+
+  // 3a) Notification ADMIN (in-app + email « nouvel eleve inscrit »).
+  const adminPromise = notifyAdminsNewStudent(newId, {
+    signup,
     db,
   }).catch((e) => {
     console.error('[oauth] notifyAdminsNewStudent failed:', e);
   });
+
+  // 3b) Notification ELEVE : « votre compte est active ». Un seul email a
+  //     l'eleve (il n'en recevait aucun avant) — le meme objet que le
+  //     parcours par formulaire (« Compte active — Bienvenue sur Examanet »),
+  //     complete par la mention du bouton utilise.
+  const studentPromise = sendWelcomeConfirmedEmail(
+    userEmail,
+    firstName,
+    'STUDENT',
+    signup,
+  ).catch((e) => {
+    console.error('[oauth] email eleve (compte active) failed:', e);
+  });
+
+  const notifyPromise = Promise.all([adminPromise, studentPromise]).then(() => undefined);
 
   if (waitUntil) {
     try {
