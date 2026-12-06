@@ -1,6 +1,7 @@
 import createMiddleware from 'next-intl/middleware';
 import { type NextRequest, NextResponse } from 'next/server';
 import { routing } from '@/i18n/routing';
+import { getCanonicalRedirectUrl } from '@/lib/canonical-host';
 
 /**
  * Next-intl middleware.
@@ -27,6 +28,29 @@ const intlMiddleware = createMiddleware(routing);
 const LOCALE_PREFIXES = routing.locales.map((l) => `/${l}/`);
 
 export default async function middleware(request: NextRequest) {
+  // 2026-12-06 : www.examanet.com -> examanet.com (hote canonique).
+  //
+  // Le site est servi sur les deux hotes (meme worker, meme contenu). Or le
+  // redirect_uri Google est epingle sur l'apex : un flux Google demarre sur
+  // www posait son cookie d'etat (__Secure-next-auth.state) avec le scope
+  // 'www' uniquement, et le callback (qui revient sur l'apex) ne le recevait
+  // pas -> « State cookie was missing. » => le bouton Google echouait sur
+  // www (erreur interne, prouvee le 05/12).
+  //
+  // Rediriger AVANT tout le reste garantit que la page de connexion est
+  // servie sur l'apex : le clic sur « Google » poste alors /api/auth/signin
+  // sur l'apex, le cookie d'etat est pose sur l'apex, et le callback
+  // (apex) le retrouve. Redirection 308 : methode et corps preserves.
+  const canonicalUrl = getCanonicalRedirectUrl({
+    protocol: request.nextUrl.protocol,
+    hostname: request.nextUrl.hostname,
+    pathname: request.nextUrl.pathname,
+    search: request.nextUrl.search,
+  });
+  if (canonicalUrl) {
+    return NextResponse.redirect(canonicalUrl, 308);
+  }
+
   const response = await intlMiddleware(request);
 
   // PERF 2026-09-02: If the URL already has a locale prefix, the Set-Cookie
