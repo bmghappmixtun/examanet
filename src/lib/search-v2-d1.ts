@@ -15,6 +15,7 @@
  */
 
 import { getCloudflareContext } from '@opennextjs/cloudflare';
+import { getSearchMeta } from '@/lib/search-meta-cache';
 // resolveSlugs inlined in D1 version - no search-cache dependency
 
 export interface SearchFilters {
@@ -326,16 +327,30 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
       'LIMIT ? OFFSET ?',
     ].join('\n');
     
-    // 6. Count query
-    const countSql = "SELECT COUNT(*) as total FROM Resource r WHERE " + whereClause;
-    
-    // 7. Run in parallel
-    const [resourcesResult, countResult] = await Promise.all([
+    // 6. Count + facettes : mis en cache KV 10 min (2026-12-06)
+    //
+    // Mesure 24 h (05/12) : la recherche = 75 % du CPU D1 du site.
+    //   COUNT(*)        : 1 732 exec/j (328 s, 26,7 M rows lues)
+    //   GROUP BY facets : plein scan aussi
+    // Les deux partagent le meme WHERE et ne dependent QUE de (q, filtres) :
+    // ni la page, ni le tri. Le cache de reponse (60 s) ne suffisait pas
+    // (les requetes revenaient ~toutes les minutes).
+    const countSql = 'SELECT COUNT(*) as total FROM Resource r WHERE ' + whereClause;
+
+    const facetsSql = [
+      'SELECT type, subjectId, classId, sectionId, year, trimester, language, hasCorrection, COUNT(*) as cnt',
+      'FROM Resource r',
+      'WHERE ' + whereClause,
+      'GROUP BY type, subjectId, classId, sectionId, year, trimester, language, hasCorrection',
+    ].join('\n');
+
+    // 7. Run in parallel : resultats (page courante) + meta (cache KV)
+    const [resourcesResult, meta] = await Promise.all([
       db.prepare(resourcesSql).bind(...params, limit, offset).all(),
-      db.prepare(countSql).bind(...params).first(),
+      getSearchMeta({ db, q, filters, countSql, facetsSql, params }),
     ]);
-    
-    const total = countResult?.total || 0;
+
+    const total = meta.total;
     const resources = resourcesResult?.results || [];
     
     // 8. Format results
@@ -363,48 +378,9 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
       trgmScore: 0,
     }));
     
-    // 9. Get facets (in parallel with the above would be ideal, but for now sequential)
-    // Facets: count by type, subjectId, classId, etc.
-    // Use the same WHERE clause but no LIMIT
-    // 2026-11-17: aggregate in SQL instead of pulling every matching row.
-    // The old query returned ONE ROW PER RESOURCE (15,422 rows / 3.2 MB per
-    // search) and counted them in JS. That burned the D1 10s CPU budget, and
-    // once the budget was blown EVERY other D1 query failed with
-    // "D1 DB is overloaded. Too many resources consumed within a 10 second
-    // window" (observed 2026-11-16: 105 x HTTP 500 on /ar/professeurs/* and
-    // /fr/recherche, plus the [teacher short URL] + [search-v2-d1] errors).
-    // GROUP BY returns 3,134 rows / 677 KB and yields the EXACT same counters
-    // (verified row-by-row against the live DB on 2026-11-17).
-    const facetsSql = [
-      'SELECT type, subjectId, classId, sectionId, year, trimester, language, hasCorrection, COUNT(*) as cnt',
-      'FROM Resource r',
-      'WHERE ' + whereClause,
-      'GROUP BY type, subjectId, classId, sectionId, year, trimester, language, hasCorrection',
-    ].join('\n');
-    const facetsResult = await db.prepare(facetsSql).bind(...params).all();
-    const facets = facetsResult?.results || [];
-    
-    const byType: Record<string, number> = {};
-    const bySubjectId: Record<string, number> = {};
-    const byClassId: Record<string, number> = {};
-    const bySectionId: Record<string, number> = {};
-    const byYear: Record<string, number> = {};
-    const byTrimester: Record<string, number> = {};
-    const byLanguage: Record<string, number> = {};
-    let withCorrection = 0;
-    
-    for (const r of facets) {
-      const cnt = Number(r.cnt) || 0;
-      if (r.type) byType[r.type] = (byType[r.type] || 0) + cnt;
-      if (r.subjectId) bySubjectId[r.subjectId] = (bySubjectId[r.subjectId] || 0) + cnt;
-      if (r.classId) byClassId[r.classId] = (byClassId[r.classId] || 0) + cnt;
-      if (r.sectionId) bySectionId[r.sectionId] = (bySectionId[r.sectionId] || 0) + cnt;
-      if (r.year) byYear[r.year] = (byYear[r.year] || 0) + cnt;
-      if (r.trimester) byTrimester[r.trimester] = (byTrimester[r.trimester] || 0) + cnt;
-      if (r.language) byLanguage[r.language] = (byLanguage[r.language] || 0) + cnt;
-      if (r.hasCorrection) withCorrection += cnt;
-    }
-    
+    // 9. Facettes : viennent du cache meta (voir getSearchMeta)
+    const facets = meta.facets;
+
     return {
       query: q,
       variants: expandedQuery.variants,
@@ -418,16 +394,7 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
       durationMs: Date.now() - t0,
       filters,
       results,
-      facets: {
-        type: byType,
-        subjectId: bySubjectId,
-        classId: byClassId,
-        sectionId: bySectionId,
-        year: byYear,
-        trimester: byTrimester,
-        language: byLanguage,
-        hasCorrection: withCorrection,
-      },
+      facets,
     };
   } catch (e: any) {
     console.error('[search-v2-d1] error:', e?.message);
