@@ -132,15 +132,24 @@ async function checkTarget(target) {
     const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
     const res = await fetch(url, {
       method: target.method,
-      redirect: 'manual',
+      // 2026-12-07 : on SUIT les redirections. Depuis le 06/12, l'hote www
+      // redirige (308) vers l'apex ; avec `redirect: 'manual'` on recevait un
+      // 308 SANS CORPS -> « corps de reponse vide » -> la route annoncait le
+      // site en PANNE alors qu'il repondait (faux incident sur www).
+      // En suivant la redirection, on controle la page reellement servie et
+      // on conserve la detection de la page d'erreur servie en 200.
+      redirect: 'follow',
       signal: controller.signal,
       headers: { 'user-agent': 'Examanet-UptimeCheck/1.0' },
     });
     clearTimeout(timer);
     const latencyMs = Date.now() - started;
 
+    // Un 3xx prouve que le site repond : il n'y a pas de corps a inspecter.
+    const isRedirect = res.status >= 300 && res.status < 400;
+
     let bodyError: string | undefined;
-    if (target.inspectBody) {
+    if (target.inspectBody && !isRedirect) {
       const head = await sniffBody(res, BODY_SNIFF_BYTES);
       // Une page d'erreur Next.js commence par <html id="__next_error__">.
       if (head.includes('__next_error__')) {
