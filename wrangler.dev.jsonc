@@ -77,5 +77,33 @@
       "database_id": "22ad2e7f-1692-486e-9131-d6c4062012e1",
       "migrations_dir": "drizzle-migrations"
     }
+  ],
+  // 2026-12-08 : Durable Object de la file de revalidation ISR (OpenNext).
+  //
+  // Sans ce binding, OpenNext ne peut pas revalider une page perimee : chaque
+  // sitemap perime produit « Failed to revalidate stale page /sitemap-*.xml »
+  // (bruit de log, ~250 ev/7 j, 1re source d erreurs serveur du site).
+  // Les sitemaps restent servis en 200 (x-nextjs-cache: STALE) : impact
+  // fonctionnel nul, impact « bruit » fort.
+  //
+  // La classe DOQueueHandler utilise l API SQL du DO (this.sql.exec) -> la
+  // migration doit etre une migration SQLITE (new_sqlite_classes), sinon
+  // ctx.storage.sql est undefined et le DO casse.
+  //
+  // L override OpenNext « durable-queue » a besoin du binding
+  // NEXT_CACHE_DO_QUEUE + du service WORKER_SELF_REFERENCE (deja present).
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "NEXT_CACHE_DO_QUEUE",
+        "class_name": "DOQueueHandler"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["DOQueueHandler"]
+    }
   ]
 }

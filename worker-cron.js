@@ -145,6 +145,12 @@ function recordMetric(env, ctx, path, statusCode, durationMs) {
 }
 
 import openNextWorker from './.open-next/worker.js';
+// 2026-12-08 : la classe DO de la file de revalidation ISR doit etre
+// exportee par le SCRIPT D ENTREE du worker. Sans cet export, le binding
+// NEXT_CACHE_DO_QUEUE n a pas de classe -> chaque revalidation perimee
+// echoue (« Failed to revalidate stale page /sitemap-*.xml »).
+export { DOQueueHandler } from './.open-next/worker.js';
+
 import { runCronJobs } from './cron-jobs.js';
 
 export default {
