@@ -6,10 +6,12 @@ import r2IncrementalCache from "@opennextjs/cloudflare/overrides/incremental-cac
 // au-delà → exception avalée (message invisible) → cache de tags inopérant
 // → rendus à froid en boucle. Voir open-next/kv-next-tag-cache.ts.
 import kvNextTagCache from "./open-next/kv-next-tag-cache";
+import doQueue from "@opennextjs/cloudflare/overrides/queue/do-queue";
 
 export default defineCloudflareConfig({
   incrementalCache: r2IncrementalCache,
   tagCache: kvNextTagCache,
+  queue: doQueue,
   // PERF 2026-09-02: Enable CF edge cache interception (Step 6)
   // When enabled, the Worker respects Cache-Control: s-maxage headers and
   // serves cached HTML from the edge instead of running the Worker on every request.
