@@ -2,7 +2,7 @@ require('dotenv').config({ path: '/workspace/edutunisie/.env.local' });
 const fs = require('fs');
 const https = require('https');
 
-const TOKEN = process.env.SEED_TOKEN || 'cffa7e495ff6a441d253b03b8cf1efa7';
+const TOKEN = process.env.SEED_TOKEN;
 const ENDPOINT = 'https://examanet.com/api/admin/update-3l-metadata';
 const payload = JSON.parse(fs.readFileSync('/workspace/edutunisie/scripts/fr_lycee_payload.json', 'utf-8'));
 

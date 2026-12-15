@@ -228,7 +228,12 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
     }
     
     // 3. Build WHERE clause
-    const conditions: string[] = ["r.status = 'PUBLISHED'"];
+    // 2026-12-15 : isHidden = 0 obligatoire.
+    // Une ressource masquee (isHidden=1) ne doit JAMAIS remonter dans la
+    // recherche publique : sans ce filtre, la recherche ressortait les copies
+    // redondantes que le nettoyage catalogue vient de masquer, et les
+    // ressourcesmises en ligne par leur enseignant avec isHidden=1.
+    const conditions: string[] = ["r.status = 'PUBLISHED'", "r.isHidden = 0"];
     const params: any[] = [];
     
     if (q) {

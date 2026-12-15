@@ -20,7 +20,7 @@ OPENAI_API_KEY = os.environ.get('OPENAI_API_KEY')
 print(f"API Key: {OPENAI_API_KEY[:20]}...")
 
 API_BASE = "https://examanet.com"
-SEED_TOKEN = "cffa7e495ff6a441d253b03b8cf1efa7"
+SEED_TOKEN = os.environ.get("SEED_TOKEN", "")
 
 # 1. Get a sample resource (Arabic, template description)
 print("\n1. Fetching sample resource from DB...")

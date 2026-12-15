@@ -147,20 +147,6 @@ export async function POST(req: NextRequest) {
     const source: string = metadata.source || 'tunisiecollege.net';
     const originalFormat = metadata.originalFormat || null; // 'docx' or 'doc' if uploaded
 
-    // Check if already imported
-    const existing = await db.resource.findFirst({
-      where: { originalSubmissionId: String(fileId) },
-      select: { id: true },
-    });
-    if (existing) {
-      return NextResponse.json({
-        success: true,
-        skipped: true,
-        resourceId: existing.id,
-        message: 'Déjà importé',
-      });
-    }
-
     // Ensure teacher
     const teacher = await ensureTeacher(teacherName, providedTeacherId, source);
 
@@ -181,9 +167,40 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    // 2026-12-15 : idempotence REELLE de l import (le controle precedant
+    // etait un no-op permanent).
+    //
+    // Il portait sur `originalSubmissionId` : cette colonne N EXISTE PAS dans
+    // la table D1 Resource (elle est dans prisma/schema.prisma, mais la
+    // migration D1 ne l a jamais creee). d1-admin.findFirst avale l erreur
+    // SQL ("no such column") et renvoie null -> le controle ne declenchait
+    // jamais, et chaque passage d un script d import recrait une copie du
+    // meme fichier. Bilan : 1 193 groupes de doublons, 1 681 copies
+    // redondantes dans le catalogue.
+    //
+    // On controle donc sur des colonnes REELLEMENT presentes, sur le contenu
+    // du document (titre + matiere + classe + taille du PDF), et AVANT
+    // l upload R2 pour ne pas laisser d objet orphelin.
+    const pdfBuffer = Buffer.from(await file.arrayBuffer());
+    const existing = await db.resource.findFirst({
+      where: {
+        title: parsed.title,
+        subjectId,
+        classId,
+        fileSize: pdfBuffer.length,
+      },
+    });
+    if (existing) {
+      return NextResponse.json({
+        success: true,
+        skipped: true,
+        resourceId: existing.id,
+        message: 'Déjà importé (doublon détecté)',
+      });
+    }
+
     // Upload PDF to R2 (public, on examanet)
     const filePath = `teacher-library/${teacher.id}/imported/${fileId}.pdf`;
-    const pdfBuffer = Buffer.from(await file.arrayBuffer());
     const blob = await uploadFile(filePath, pdfBuffer, 'application/pdf');
 
     // Optional: upload original Word file (kept in teacher library, not public)
@@ -226,7 +243,9 @@ export async function POST(req: NextRequest) {
         importedByAdmin: true,
         importedAt: new Date(),
         importedFrom: source,
-        originalSubmissionId: String(fileId),
+        // 2026-12-15 : originalSubmissionId retire -> la colonne n existe pas en D1
+        // (l INSERT echouait en silence, d1-admin.create avale l erreur et
+        // renvoie null -> la ressource n etait jamais creee).
         publishedAt: new Date(),
         approvedAt: new Date(),
         approvedById: admin.id,
@@ -253,7 +272,7 @@ export async function POST(req: NextRequest) {
         importedByAdmin: true,
         importedAt: new Date(),
         importedFrom: source,
-        originalSubmissionId: String(fileId),
+        // 2026-12-15 : idem, colonne inexistante en D1 (TeacherFile).
         readOnly: true,
       },
     });

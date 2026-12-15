@@ -2,7 +2,9 @@ import fs from 'fs';
 import path from 'path';
 import { spawn } from 'child_process';
 
-const SEED_TOKEN = 'cffa7e495ff6a441d253b03b8cf1efa7';
+const SEED_TOKEN = process.env.SEED_TOKEN;
+
+if (!SEED_TOKEN) { console.error("ERREUR: variable d'environnement SEED_TOKEN requise"); process.exit(1); }
 
 function loConvertWithTimeout(inputPath, outputDir, timeoutMs = 45000) {
   return new Promise((resolve, reject) => {

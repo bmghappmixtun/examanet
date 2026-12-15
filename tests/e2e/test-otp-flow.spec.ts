@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const BASE_URL = 'https://examanet.com';
-const TEST_TOKEN = 'cffa7e495ff6a441d253b03b8cf1efa7';
+const TEST_TOKEN = process.env.SEED_TOKEN;
 
 test('Full OTP flow - student registration', async ({ page, request }) => {
   // Generate unique email

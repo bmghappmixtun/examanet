@@ -1,7 +1,9 @@
 import fs from 'fs';
 import { setTimeout } from 'timers/promises';
 
-const SEED_TOKEN = 'cffa7e495ff6a441d253b03b8cf1efa7';
+const SEED_TOKEN = process.env.SEED_TOKEN;
+
+if (!SEED_TOKEN) { console.error("ERREUR: variable d'environnement SEED_TOKEN requise"); process.exit(1); }
 const CONVERTAPI_TOKEN = '6U3h59DvBIYZHpH8pN3gjU3R49f0UY05';
 
 const BUDGET = 55;  // 4th free token (250 conversions)

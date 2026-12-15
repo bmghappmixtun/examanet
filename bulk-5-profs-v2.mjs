@@ -56,7 +56,9 @@ async function downloadFile(url) {
   return Buffer.from(await resp.arrayBuffer());
 }
 
-const SEED_TOKEN = 'cffa7e495ff6a441d253b03b8cf1efa7';
+const SEED_TOKEN = process.env.SEED_TOKEN;
+
+if (!SEED_TOKEN) { console.error("ERREUR: variable d'environnement SEED_TOKEN requise"); process.exit(1); }
 
 // Teacher metadata for proper subject/class mapping
 const TEACHER_LOOKUP = {

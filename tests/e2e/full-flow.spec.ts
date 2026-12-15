@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const BASE = process.env.BASE_URL || 'http://localhost:3000';
-const SEED_TOKEN = process.env.SEED_TOKEN || 'cffa7e495ff6a441d253b03b8cf1efa7';
+const SEED_TOKEN = process.env.SEED_TOKEN;
 
 test('End-to-end: teacher registers, admin gets notified, teacher cannot login before approval', async ({ request }) => {
   const timestamp = Date.now();

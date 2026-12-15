@@ -2,8 +2,8 @@ import { test, expect } from '@playwright/test';
 import { Pool } from 'pg';
 
 const BASE = process.env.BASE_URL || 'http://localhost:3000';
-const SEED_TOKEN = process.env.SEED_TOKEN || 'cffa7e495ff6a441d253b03b8cf1efa7';
-const ADMIN_TOKEN = `Bearer ${process.env.SEED_TOKEN || 'cffa7e495ff6a441d253b03b8cf1efa7'}`;
+const SEED_TOKEN = process.env.SEED_TOKEN;
+const ADMIN_TOKEN = `Bearer ${process.env.SEED_TOKEN}`;
 
 test.describe('Admin email notifications verification', () => {
   test('Admin receives in-app notification when a teacher registers', async ({ request }) => {
