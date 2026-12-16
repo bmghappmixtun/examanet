@@ -280,8 +280,11 @@ async function fetchRessourcesData(opts: any) {
       query: () => db.prepare("SELECT id, slug, nameFr, nameAr, levelId FROM `Class`").all(),
     }),
     cachedD1Query({
-      key: 'all-sections-v1',
-      ttl: 3600,
+      // 2026-12-16 : v2 + TTL 10 min. La table Section a change (sections creees
+      // pour 4AS/3AS/2AS) ; avec un cache de 1 h, les nouvelles sections
+      // etaient absentes des facettes pendant pres d'une heure.
+      key: 'all-sections-v2',
+      ttl: 600,
       query: () => db.prepare("SELECT id, slug, nameFr, nameAr, numericId FROM `Section`").all(),
     }),
     cachedD1Query({
@@ -312,6 +315,16 @@ async function fetchRessourcesData(opts: any) {
   const subjectMap = new Map<string, any>();
   for (const s of (allSubjects?.results || [])) subjectMap.set(s.id, s);
 
+  // 2026-12-16 : classes selectionnees, pour ne compter dans les facettes de
+  // section que les ressources de la classe affichee (les slugs de section sont
+  // partages entre classes : `maths` existe en 3AS et en 4AS).
+  const selectedClassIds = new Set<string>();
+  if (classSlug.length > 0) {
+    for (const c of (allClasses?.results || [])) {
+      if (classSlug.includes(c.slug)) selectedClassIds.add(c.id);
+    }
+  }
+
   for (const r of facets) {
     if (r.type) byType[r.type] = (byType[r.type] || 0) + 1;
     if (r.trimester) byTrimestre[r.trimester] = (byTrimestre[r.trimester] || 0) + 1;
@@ -324,7 +337,12 @@ async function fetchRessourcesData(opts: any) {
     }
     if (r.r_sectionId) {
       const sec = sectionMap.get(r.r_sectionId);
-      if (sec) sectionCounts.set(sec.slug, (sectionCounts.get(sec.slug) || 0) + 1);
+      // 2026-12-16 : le compteur affiche doit correspondre a la liste affichee.
+      // Sans ce filtre, le menu affiche 2 124 "Mathematiques" (3AS + 4AS) alors
+      // que la liste 4AS affichee n'en contient que 1 596.
+      if (sec && (selectedClassIds.size === 0 || selectedClassIds.has(r.r_classId))) {
+        sectionCounts.set(sec.slug, (sectionCounts.get(sec.slug) || 0) + 1);
+      }
     }
     if (r.r_subjectId) {
       const sub = subjectMap.get(r.r_subjectId);

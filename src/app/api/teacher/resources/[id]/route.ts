@@ -3,7 +3,8 @@ export const dynamic = 'force-dynamic';
 
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentUser } from '@/lib/auth';
-import { d1First, d1Run } from '@/lib/db-d1';
+import { d1All, d1First, d1Run } from '@/lib/db-d1';
+import { pickSectionForClass } from '@/lib/section-slug';
 import { isValidOrigin } from '@/lib/security';
 import { checkTeacherCanPublish } from '@/lib/teacher-eligibility';
 
@@ -37,7 +38,9 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
 
     const { id } = await params;
     const resource = await d1First(
-      'SELECT id, teacherId, status, slug, numericId FROM Resource WHERE id = ?',
+      // 2026-12-16 : classId est necessaire pour resoudre la section dans
+      // le bon cadre (les slugs de section sont partages entre classes).
+      'SELECT id, teacherId, status, slug, numericId, classId FROM Resource WHERE id = ?',
       id,
     );
     if (!resource) return NextResponse.json({ error: 'Ressource introuvable' }, { status: 404 });
@@ -110,8 +113,21 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
     if ('section' in body) {
       const slug = body.section;
       if (slug) {
-        const r: any = await d1First('SELECT id FROM Section WHERE slug = ?', String(slug));
-        if (r) allowedFields.sectionId = r.id;
+        // 2026-12-16 : la section doit appartenir a la classe de la ressource
+        // (classe mise a jour dans la meme requete, sinon classe actuelle).
+        const rows = await d1All(
+          'SELECT id, slug, classId FROM Section WHERE slug = ?',
+          String(slug),
+        );
+        const targetClassId = allowedFields.classId || resource.classId;
+        const picked = pickSectionForClass(rows, targetClassId);
+        if (!picked) {
+          return NextResponse.json(
+            { error: 'Section invalide pour cette classe' },
+            { status: 400 },
+          );
+        }
+        allowedFields.sectionId = picked.id;
       }
     }
 

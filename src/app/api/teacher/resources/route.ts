@@ -5,6 +5,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { isValidOrigin, isProduction } from '@/lib/security';
 import { getCurrentUser } from '@/lib/auth';
 import { d1All, d1First, d1Run, genId } from '@/lib/db-d1';
+import { pickSectionForClass } from '@/lib/section-slug';
 import { properSlugify } from '@/lib/slugify';
 import { autoGenerateTags } from '@/lib/auto-tagger';
 import { normalizeResourceLanguage } from '@/lib/resource-language';
@@ -73,9 +74,24 @@ export async function POST(req: NextRequest) {
     if (!subjectRec || !classRec) {
       return NextResponse.json({ error: 'Matière ou classe invalide' }, { status: 400 });
     }
-    const sectionRec = sectionSlug
-      ? await d1First('SELECT id, slug FROM Section WHERE slug = ?', sectionSlug)
-      : null;
+    // 2026-12-16 : les slugs de section ne sont plus uniques (`maths` existe
+    // en 3AS ET en 4AS). On resout la section dans le cadre de la classe
+    // choisie : correspondance exacte d'abord, slug unique en repli, sinon
+    // refus explicite plutot qu'un rattachement a l'autre classe.
+    let sectionRec: any = null;
+    if (sectionSlug) {
+      const rows = await d1All(
+        'SELECT id, slug, classId FROM Section WHERE slug = ?',
+        String(sectionSlug),
+      );
+      sectionRec = pickSectionForClass(rows, classRec.id);
+      if (!sectionRec) {
+        return NextResponse.json(
+          { error: 'Section invalide pour cette classe' },
+          { status: 400 },
+        );
+      }
+    }
 
     // Get D1 context
     const { getCloudflareContext } = await import('@opennextjs/cloudflare');

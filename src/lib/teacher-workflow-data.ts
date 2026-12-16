@@ -68,7 +68,11 @@ export const SECTIONS_BY_CLASS: Record<ClassSlug, { slug: SectionSlug; name: str
   // 3AS — 7 sections
   '3eme-secondaire': [
     { slug: 'maths', name: 'Mathématiques' },
-    { slug: 'sciences', name: 'Sciences Expérimentales' },
+    // 2026-12-16 : `sciences-experimentales` (et non `sciences`) — c'est le
+    // slug canonique en base et dans les URL SEO pour la 3AS et la 4AS.
+    // `sciences` designe la section de la 2ème annee : sans cette correction,
+    // un prof de 3AS/4AS rattachait son document a la 2AS.
+    { slug: 'sciences-experimentales', name: 'Sciences Expérimentales' },
     { slug: 'technique', name: 'Sciences Techniques' },
     { slug: 'sciences-informatique', name: "Sciences de l'Informatique" },
     { slug: 'eco-gestion', name: 'Économie et Gestion' },
@@ -78,7 +82,8 @@ export const SECTIONS_BY_CLASS: Record<ClassSlug, { slug: SectionSlug; name: str
   // 4AS (Bac) — 7 sections
   '4eme-secondaire': [
     { slug: 'maths', name: 'Bac Mathématiques' },
-    { slug: 'sciences', name: 'Bac Sciences Expérimentales' },
+    // 2026-12-16 : slug canonique `sciences-experimentales` (voir 3AS).
+    { slug: 'sciences-experimentales', name: 'Bac Sciences Expérimentales' },
     { slug: 'technique', name: 'Bac Sciences Techniques' },
     { slug: 'sciences-informatique', name: "Bac Sciences de l'Informatique" },
     { slug: 'eco-gestion', name: 'Bac Économie et Gestion' },
@@ -267,7 +272,7 @@ export const SUBJECTS_INDEX: Record<string, SubjectOption[]> = {
   '2eme-secondaire::sport': LYCEE_2AS_SPORT,
   // 3AS — 7 sections
   '3eme-secondaire::maths': LYCEE_MATHS,
-  '3eme-secondaire::sciences': LYCEE_SC_EXP,
+  '3eme-secondaire::sciences-experimentales': LYCEE_SC_EXP,
   '3eme-secondaire::technique': LYCEE_TECHNIQUE,
   '3eme-secondaire::sciences-informatique': LYCEE_SI,
   '3eme-secondaire::eco-gestion': LYCEE_ECO,
@@ -275,7 +280,7 @@ export const SUBJECTS_INDEX: Record<string, SubjectOption[]> = {
   '3eme-secondaire::sport': LYCEE_SPORT,
   // 4AS — 7 sections (BAC)
   '4eme-secondaire::maths': LYCEE_MATHS,
-  '4eme-secondaire::sciences': LYCEE_SC_EXP,
+  '4eme-secondaire::sciences-experimentales': LYCEE_SC_EXP,
   '4eme-secondaire::technique': LYCEE_TECHNIQUE,
   '4eme-secondaire::sciences-informatique': LYCEE_SI,
   '4eme-secondaire::eco-gestion': LYCEE_ECO,

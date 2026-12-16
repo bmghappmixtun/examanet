@@ -136,16 +136,39 @@ export default async function NiveauxPage() {
   const ctx = await getCloudflareContext({ async: true });
   const db = (ctx as any).env.DB;
 
-  const [levelsRaw, classesRaw, sectionsRaw, resourcesRaw, subjectsRaw] = await Promise.all([
+  const [levelsRaw, classesRaw, sectionsRaw, subjectsRaw] = await Promise.all([
     db.prepare('SELECT * FROM "Level" ORDER BY "order" ASC').all(),
     db.prepare('SELECT * FROM "Class" ORDER BY "order" ASC').all(),
     db.prepare('SELECT * FROM "Section" ORDER BY "nameFr" ASC').all(),
-    // 2026-09-14: BUGFIX — added `numericId` to SELECT. ClassAccordion links use
-    // `/ressources/${r.numericId}/${r.slug}` — without numericId here, every
-    // link was `/ressources/undefined/...` and resources couldn't open.
-    db.prepare("SELECT numericId, id, slug, title, type, trimester, year, pageCount, fileSize, viewsCount, downloadsCount, classId, sectionId, subjectId, teacherId FROM Resource WHERE status = ? ORDER BY publishedAt DESC LIMIT 8").bind("PUBLISHED").all(),
     db.prepare('SELECT id, slug, nameFr, color FROM "Subject"').all(),
   ]);
+
+  // 2026-12-16 : APERCU PAR SECTION (et non plus une liste globale partagee).
+  //
+  // Avant, une seule requete globale (`ORDER BY publishedAt DESC LIMIT 8`) etait
+  // repetee dans TOUTES les sections : les 8 memes ressources (les n°1 a 8 du
+  // catalogue, des devoirs de college) etaient affiches sous "Technologies de
+  // l'informatique (TI) - 2eme annee". Chaque section interroge maintenant la
+  // base avec les memes criteres que /api/ressources-data : sectionId ET classId
+  // de la section, statut PUBLISHED, isHidden = 0.
+  //
+  // 2026-09-14: `numericId` reste dans le SELECT : ClassAccordion utilise
+  // `/ressources/${r.numericId}/${r.slug}` pour les liens.
+  const sectionRows = (sectionsRaw.results || []) as any[];
+  const previewStmts = sectionRows.map((s) =>
+    db
+      .prepare(
+        "SELECT numericId, id, slug, title, type, trimester, year, pageCount, fileSize, viewsCount, downloadsCount, subjectId, teacherId " +
+          "FROM Resource WHERE sectionId = ? AND classId = ? AND status = 'PUBLISHED' AND isHidden = 0 " +
+          "ORDER BY publishedAt DESC LIMIT 8"
+      )
+      .bind(s.id, s.classId)
+  );
+  const previewResults = previewStmts.length ? await db.batch(previewStmts) : [];
+  const previewBySection = new Map<string, any[]>();
+  sectionRows.forEach((s, i) => {
+    previewBySection.set(s.id, (previewResults[i]?.results || []) as any[]);
+  });
 
   // Build lookup maps
   const subjectMap = new Map<string, any>();
@@ -163,8 +186,14 @@ export default async function NiveauxPage() {
   }
 
   // 2026-09-14: REAL section counts
+  // 2026-12-16 : la classe de la ressource doit etre celle de la section.
+  // Sans cette condition, une section annoncait 1 999 fichiers alors que sa
+  // page (/classes/[classe]/[section]) n'en affiche aucun : les compteurs
+  // doivent refleter exactement ce que le visiteur verra apres un clic.
   const sectionCountsRaw = await db.prepare(
-    "SELECT sectionId, COUNT(*) as c FROM Resource WHERE status = 'PUBLISHED' AND isHidden = 0 AND sectionId IS NOT NULL GROUP BY sectionId"
+    "SELECT s.id AS sectionId, COUNT(r.id) as c FROM Section s " +
+      "LEFT JOIN Resource r ON r.sectionId = s.id AND r.classId = s.classId AND r.status = 'PUBLISHED' AND r.isHidden = 0 " +
+      "GROUP BY s.id"
   ).all();
   const sectionCounts = new Map<string, number>();
   for (const row of (sectionCountsRaw.results || [])) {
@@ -182,7 +211,7 @@ export default async function NiveauxPage() {
       nameFr: s.nameFr,
       nameAr: s.nameAr,
       _count: { resources: sectionCounts.get(s.id) || 0 },
-      resources: (resourcesRaw.results || []).slice(0, 8).map((r: any) => ({
+      resources: (previewBySection.get(s.id) || []).map((r: any) => ({
         numericId: r.numericId,
         id: r.id,
         slug: r.slug,

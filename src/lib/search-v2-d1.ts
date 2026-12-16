@@ -16,6 +16,7 @@
 
 import { getCloudflareContext } from '@opennextjs/cloudflare';
 import { getSearchMeta } from '@/lib/search-meta-cache';
+import { filterSectionsByClass } from './section-slug';
 // resolveSlugs inlined in D1 version - no search-cache dependency
 
 export interface SearchFilters {
@@ -222,8 +223,13 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
     }
     if (filters.section?.length) {
       const placeholders = filters.section.map(() => '?').join(',');
-      const r = await db.prepare(`SELECT id FROM Section WHERE slug IN (${placeholders})`).bind(...filters.section).all();
-      sectionIds = (r?.results || []).map((s: any) => s.id);
+      const r = await db.prepare(`SELECT id, slug, classId FROM Section WHERE slug IN (${placeholders})`).bind(...filters.section).all();
+      // 2026-12-16 : les slugs de section sont partages entre classes
+      // (`maths` existe en 3AS ET en 4AS). Si un filtre de classe est actif,
+      // on ne garde que les sections de ces classes ; sinon on conserve
+      // toutes les sections portant ce slug (3AS + 4AS).
+      const rows = filterSectionsByClass(r?.results || [], classIds);
+      sectionIds = rows.map((s: any) => s.id);
       if (!sectionIds.length) return emptyResponse({ q, page, limit, sort, filters, t0, expandedQuery });
     }
     

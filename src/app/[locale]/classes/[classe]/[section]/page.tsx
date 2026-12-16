@@ -86,8 +86,10 @@ async function getResources(classe: string, section: string) {
   }
   if (!db) return { items: [] as LandingResource[], total: 0 };
 
+  // 2026-12-16 : `sec.classId = cls.id` — la section affichee doit etre
+  // celle de la classe (les slugs sont partages : `maths` existe en 3AS et 4AS).
   const baseWhere =
-    "r.status = 'PUBLISHED' AND r.isHidden = 0 AND cls.slug = ? AND sec.slug = ?";
+    "r.status = 'PUBLISHED' AND r.isHidden = 0 AND cls.slug = ? AND sec.slug = ? AND sec.classId = cls.id";
 
   try {
     const rows: any = await db

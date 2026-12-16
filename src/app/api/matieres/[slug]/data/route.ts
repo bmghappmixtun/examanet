@@ -65,8 +65,18 @@ export async function GET(
       params.push(spAnnee);
     }
     if (spSection) {
-      conds.push("r.sectionId IN (SELECT id FROM Section WHERE slug = ?)");
-      params.push(spSection);
+      // 2026-12-16 : les slugs de section sont partages entre classes. Quand
+      // une classe est selectionnee, on ne vise que SA section ; sinon le
+      // filtre `maths` melangeait la 3AS et la 4AS.
+      if (spAnnee) {
+        conds.push(
+          'r.sectionId IN (SELECT id FROM Section WHERE slug = ? AND classId = (SELECT id FROM "Class" WHERE slug = ?))',
+        );
+        params.push(spSection, spAnnee);
+      } else {
+        conds.push('r.sectionId IN (SELECT id FROM Section WHERE slug = ?)');
+        params.push(spSection);
+      }
     }
 
     // 3. Sort
@@ -111,7 +121,10 @@ export async function GET(
       safeQuery("SELECT type, COUNT(*) as c FROM Resource r WHERE " + facetWhere + " GROUP BY type", facetParams),
       safeQuery("SELECT trimester, COUNT(*) as c FROM Resource r WHERE " + facetWhere + " AND trimester IS NOT NULL GROUP BY trimester", facetParams),
       safeQuery("SELECT cl.id as id, cl.slug as slug, cl.nameFr as nameFr, cl.nameAr as nameAr, cl.[order] as class_order, COUNT(r.id) as count FROM Resource r INNER JOIN [Class] cl ON r.classId = cl.id WHERE " + facetWhere + " GROUP BY cl.id, cl.slug, cl.nameFr, cl.nameAr, cl.[order] ORDER BY cl.[order] ASC", facetParams),
-      safeQuery("SELECT sec.id as id, sec.slug as slug, sec.nameFr as nameFr, sec.nameAr as nameAr, COUNT(r.id) as count FROM Resource r INNER JOIN Section sec ON r.sectionId = sec.id WHERE " + facetWhere + " GROUP BY sec.id, sec.slug, sec.nameFr, sec.nameAr ORDER BY sec.nameFr ASC", facetParams),
+      // 2026-12-16 : agregation par slug (le meme slug existe dans plusieurs
+      // classes : `maths` en 3AS et en 4AS). Sans ca, le menu des sections
+      // affichait deux fois "Mathematiques".
+      safeQuery("SELECT sec.slug as slug, MIN(sec.nameFr) as nameFr, MIN(sec.nameAr) as nameAr, COUNT(r.id) as count FROM Resource r INNER JOIN Section sec ON r.sectionId = sec.id WHERE " + facetWhere + " GROUP BY sec.slug ORDER BY MIN(sec.nameFr) ASC", facetParams),
       safeQuery("SELECT t.id as id, t.firstName, t.lastName, t.firstNameAr, t.lastNameAr, t.avatarUrl, t.schoolName, COUNT(r.id) as count FROM Resource r INNER JOIN User t ON r.teacherId = t.id WHERE " + facetWhere + " AND t.role = 'TEACHER' AND t.status = 'ACTIVE' GROUP BY t.id, t.firstName, t.lastName, t.firstNameAr, t.lastNameAr, t.avatarUrl, t.schoolName ORDER BY count DESC LIMIT 30", facetParams),
       safeQuery("SELECT cl.id, cl.slug, cl.nameFr, cl.nameAr, cl.[order] FROM [Class] cl WHERE cl.id IN (SELECT DISTINCT classId FROM Resource WHERE " + subWhere + " AND classId IS NOT NULL) ORDER BY cl.[order] ASC", facetParams),
       safeQuery("SELECT sec.id, sec.slug, sec.nameFr, sec.nameAr FROM Section sec WHERE sec.id IN (SELECT DISTINCT sectionId FROM Resource WHERE " + subWhere + " AND sectionId IS NOT NULL) ORDER BY sec.nameFr ASC LIMIT 100", facetParams),
@@ -222,9 +235,12 @@ export async function GET(
       classes: (classesRes || []).map((r: any) => ({
         id: r.id, slug: r.slug, nameFr: r.nameFr, nameAr: r.nameAr, order: num(r.order)
       })),
-      sections: (sectionsRes || []).map((r: any) => ({
-        id: r.id, slug: r.slug, nameFr: r.nameFr, nameAr: r.nameAr
-      })),
+      // 2026-12-16 : dedoublonnage par slug (meme section dans deux classes).
+      sections: (sectionsRes || [])
+        .filter((r: any, i: number, arr: any[]) => arr.findIndex((x: any) => x.slug === r.slug) === i)
+        .map((r: any) => ({
+          id: r.id, slug: r.slug, nameFr: r.nameFr, nameAr: r.nameAr
+        })),
       teachers: (teachersRes || []).map((r: any) => ({
         id: r.id, firstName: r.firstName, lastName: r.lastName,
         firstNameAr: r.firstNameAr, lastNameAr: r.lastNameAr,
