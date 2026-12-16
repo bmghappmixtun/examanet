@@ -20,6 +20,8 @@ import {
 export interface ClassSectionData {
   id: string;
   slug: string;
+  /** Slug de la CLASSE parente (les slugs de section sont partages entre classes) */
+  classSlug: string;
   nameFr: string;
   nameAr?: string | null;
   emoji: string;
@@ -512,7 +514,11 @@ function SectionResourceView({
           )}
         </span>
         <Link
-          href={`/ressources?class=${section.slug}&section=${section.slug}`}
+          // 2026-12-16 : `class` doit etre le slug de la CLASSE, pas celui
+          // de la section (`maths` existe en 3AS et en 4AS). Avec
+          // `class=${section.slug}`, le filtre classe ne matchait aucune
+          // classe et la page /ressources s'affichait VIDE.
+          href={`/ressources?class=${section.classSlug}&section=${section.slug}`}
           className="inline-flex items-center gap-2 px-4 py-2 bg-slate-900 text-white text-sm font-bold rounded-lg hover:bg-slate-800 transition group/all"
         >
           Voir tous les fichiers

@@ -240,7 +240,14 @@ export default async function NiveauxPage() {
       nameFr: c.nameFr,
       nameAr: c.nameAr,
       _count: { resources: classCounts.get(c.id) || 0 },
-      sections: sectionsByClass.get(c.id) || [],
+      // 2026-12-16 : le slug de la classe est porte par chaque section.
+      // Le bouton "Voir tous les fichiers" doit viser /ressources?class=<classe>
+      // &section=<section> : sans ce slug, la classe prenait celui de la
+      // section et la page cible ne affichait AUCUN resultat.
+      sections: (sectionsByClass.get(c.id) || []).map((s: any) => ({
+        ...s,
+        classSlug: c.slug,
+      })),
     });
   }
 
@@ -476,6 +483,7 @@ export default async function NiveauxPage() {
                           return {
                             id: s.id,
                             slug: s.slug,
+                            classSlug: s.classSlug,
                             nameFr: getLocalizedName(s, locale),
                             nameAr: s.nameAr,
                             emoji: sStyle.emoji,
