@@ -49,6 +49,61 @@ function isSuppressedError(message: string | undefined | null): boolean {
   return SUPPRESSED_ERROR_PATTERNS.some((pattern) => lower.includes(pattern.toLowerCase()));
 }
 
+/**
+ * 2026-12-19 : "Script error." sans stack — 6e nuit de suite.
+ *
+ * Chrome masque le message ET la stack des erreurs venues d'un SCRIPT
+ * TIERCE (cross-origin). Or les navigateurs in-app (Instagram, Facebook,
+ * LINE, TikTok…) injectent leurs propres scripts dans la page : l'UA
+ * `PHX/22.2` (= le webview d'Instagram) est la source N°1 du bruit client
+ * du nightly (23 ev / 82 % du groupe).
+ *
+ * On ne SUPPRIME PAS le signal : les occurrences sont comptees et renvoyees
+ * en une seule ligne agrégée (severity INFO). Et le filtre est CIBLE :
+ *   - une stack presente => on garde (erreur applicative reelle) ;
+ *   - un navigateur normal (pas in-app) => on garde (le signal "RSC server
+ *     error synthétisée" reste visible) ;
+ *   - navigateur in-app + message exactement "Script error." + sans stack
+ *     => agrege en INFO.
+ */
+const IN_APP_UA_MARKERS: readonly string[] = [
+  'PHX/',
+  'FBAN',
+  'FBAV',
+  'Instagram',
+  'Line/',
+  'LinkedInApp',
+  'TikTok',
+  'Snapchat',
+  'Twitter for iPhone',
+  'GSA/',
+];
+
+const OPAQUE_SCRIPT_ERROR = 'script error.';
+/** Nombre d'occurrences avant d'envoyer une ligne agregée. */
+const OPAQUE_FLUSH_THRESHOLD = 5;
+
+let suppressedOpaqueCount = 0;
+
+function getUserAgent(): string {
+  try {
+    return (typeof navigator !== 'undefined' && navigator.userAgent) || '';
+  } catch {
+    return '';
+  }
+}
+
+function isInAppBrowser(ua: string): boolean {
+  if (!ua) return false;
+  return IN_APP_UA_MARKERS.some((marker) => ua.includes(marker));
+}
+
+/** Erreur opaque : message exactement "Script error." ET aucune stack. */
+function isOpaqueScriptError(message: string | undefined | null, stack: string | undefined): boolean {
+  if (stack) return false;
+  return String(message || '').trim().toLowerCase() === OPAQUE_SCRIPT_ERROR;
+}
+
 interface ClientErrorReport {
   message: string;
   stack?: string;
@@ -164,10 +219,36 @@ export function reportClientError(report: ClientErrorReport): void {
     return;
   }
 
+  const userAgent = getUserAgent();
+
+  // 2026-12-19 : "Script error." d'un navigateur in-app → agrege en INFO
+  // (voir isOpaqueScriptError). Le signal n'est pas perdu : on compte.
+  if (isOpaqueScriptError(report.message, report.stack) && isInAppBrowser(userAgent)) {
+    suppressedOpaqueCount++;
+    if (suppressedOpaqueCount >= OPAQUE_FLUSH_THRESHOLD) {
+      const count = suppressedOpaqueCount;
+      suppressedOpaqueCount = 0;
+      reportQueue.push({
+        severity: 'INFO',
+        message: `Script error. (${count} occurrences supprimees — navigateur in-app)`,
+        component: report.component || 'window.onerror',
+        action: report.action || 'opaque',
+        data: { count, userAgent },
+        breadcrumbs: getBreadcrumbs(),
+        url: report.url || window.location.href,
+      });
+      setTimeout(flushQueue, 0);
+    }
+    return;
+  }
+
   reportQueue.push({
     severity: 'ERROR',
     breadcrumbs: getBreadcrumbs(),
     ...report,
+    // 2026-12-19 : on joint l'UA → le triage serveur peut filtrer sans
+    // DevTools (utile pour "Script error." et les bots).
+    data: { ...(report.data || {}), userAgent },
     url: report.url || window.location.href,
   });
 

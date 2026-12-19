@@ -26,6 +26,48 @@ async function getD1() {
   return (ctx as any).env?.DB;
 }
 
+async function getKv() {
+  try {
+    const { getCloudflareContext } = await import('@opennextjs/cloudflare');
+    const ctx = await getCloudflareContext({ async: true });
+    return (ctx as any).env?.APP_CACHE || null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Budget de CANDIDATS examines par le suggest.
+ *
+ * 2026-12-19 : mesure CF (7 j) — `/api/search/suggest` est le 1er
+ * consommateur D1 du site : 247 executions / 2 341 481 lignes lues
+ * (≈ 9 477 lignes PAR appel, 20,8 s de CPU). Sur un terme rare, SQLite
+ * devait parcourir tout l'index `resource_views_idx` pour ne trouver
+ * RIEN (les 8 lignes les plus vues ne matchaient pas).
+ *
+ * Budget de 3 000 mesure sur la D1 de prod (8 termes) :
+ *   rows lues  ancien 24 825 → nouveau 9 326 (-62 %)
+ *   résultats identiques pour devoir / math / physique / serie / exercice
+ *   "controle" : 5 suggestions avant, 3 après (les 2 perdues sont des
+ *   documents peu vus, hors du top 3 000 par vues) — arbitrage assumé :
+ *   1 500 rendait 2 suggestions sur les termes fréquents, 5 000 ne
+ *   gagnait plus rien sur le cas pathologique (le scan s'arrêtait déjà
+ *   avant).
+ */
+const CANDIDATE_BUDGET = 3000;
+/** Cache KV des suggestions (cle = hash de la requete). */
+const SUGGEST_KV_PREFIX = 'suggest:v2:';
+const SUGGEST_KV_TTL = 60;
+
+function fnv1a(input: string): string {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < input.length; i++) {
+    h ^= input.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return (h >>> 0).toString(16);
+}
+
 async function searchResources(db: any, q: string, limit: number): Promise<SuggestResult[]> {
   const trimmed = q.trim();
   if (!trimmed) return [];
@@ -46,14 +88,25 @@ async function searchResources(db: any, q: string, limit: number): Promise<Sugge
   // faster, verified row-by-row against the live DB on 2026-11-18).
   const buildSql = (indexed: boolean) =>
     [
+      // 2026-12-19 : parcours BORNÉ (CANDIDATE_BUDGET). Le sous-requete lit
+      // l'index `resource_views_idx` (viewsCount DESC) et s'arrete après
+      // CANDIDATE_BUDGET lignes ; le filtre `instr()` est ensuite appliqué
+      // sur ce lot. SQLite peut donc s'arreter tot au lieu de parcourir les
+      // 15 422 lignes quand le terme est rare (9 477 lignes lues par appel
+      // avant, 1er consommateur D1 du site).
       'SELECT r.id, r.numericId, r.title, r.slug, r.type,',
       '       s.nameFr as subjectName, c.nameFr as className',
-      'FROM Resource r' + (indexed ? ' INDEXED BY resource_views_idx' : ''),
+      'FROM (',
+      '  SELECT id, numericId, title, slug, type, description, summary, tags, subjectId, classId, viewsCount',
+      '  FROM Resource' + (indexed ? ' INDEXED BY resource_views_idx' : ''),
+      "  WHERE status = 'PUBLISHED' AND isHidden = 0",
+      '  ORDER BY viewsCount DESC',
+      '  LIMIT ' + CANDIDATE_BUDGET,
+      ') r',
       'LEFT JOIN `Subject` s ON r.subjectId = s.id',
       'LEFT JOIN `Class` c ON r.classId = c.id',
-      "WHERE r.status = 'PUBLISHED' AND r.isHidden = 0",
       // 2026-12-04 : tags cherchables (l'auto-tagger les genere).
-      "  AND (instr(lower(r.title), lower(?)) > 0 OR instr(lower(r.description), lower(?)) > 0 OR instr(lower(r.summary), lower(?)) > 0 OR instr(lower(IFNULL(r.tags, '')), lower(?)) > 0)",
+      "WHERE (instr(lower(r.title), lower(?)) > 0 OR instr(lower(r.description), lower(?)) > 0 OR instr(lower(r.summary), lower(?)) > 0 OR instr(lower(IFNULL(r.tags, '')), lower(?)) > 0)",
       'ORDER BY r.viewsCount DESC',
       'LIMIT ?',
     ].join(' ');
@@ -147,6 +200,22 @@ export async function GET(req: NextRequest) {
       return NextResponse.json({ results: [] });
     }
     
+    // 2026-12-19 : cache KV des suggestions (60 s). La meme requete
+    // (memo/prefixe tape par plusieurs visiteurs, ou re-tape apres un
+    // retour arriere) ne rebouge plus D1.
+    const kv = await getKv();
+    const cacheKey = SUGGEST_KV_PREFIX + fnv1a(q.toLowerCase());
+    if (kv) {
+      try {
+        const hit = await kv.get(cacheKey, { type: 'json' });
+        if (hit && Array.isArray(hit.results)) {
+          return NextResponse.json({ results: hit.results, cached: true });
+        }
+      } catch (e: any) {
+        console.warn('[search/suggest] cache read failed:', e?.message);
+      }
+    }
+
     const db = await getD1();
     if (!db) {
       return NextResponse.json({ results: [], error: 'DB not available' }, { status: 503 });
@@ -158,9 +227,16 @@ export async function GET(req: NextRequest) {
       searchSubjects(db, q, 3),
     ]);
     
-    return NextResponse.json({
-      results: [...resources, ...teachers, ...subjects],
-    });
+    const results = [...resources, ...teachers, ...subjects];
+    if (kv) {
+      try {
+        await kv.put(cacheKey, JSON.stringify({ results }), { expirationTtl: SUGGEST_KV_TTL });
+      } catch (e: any) {
+        console.warn('[search/suggest] cache write failed:', e?.message);
+      }
+    }
+
+    return NextResponse.json({ results });
   } catch (e: any) {
     console.error('[search/suggest] error:', e?.message);
     logSearchRequest({

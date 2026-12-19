@@ -101,7 +101,7 @@ export async function getSearchMeta(opts: {
   params: any[];
   kv?: any;
   ttl?: number;
-}): Promise<{ total: number; facets: SearchFacets; cached: boolean }> {
+}): Promise<{ total: number; facets: SearchFacets; cached: boolean; degraded?: boolean }> {
   const { db, q, filters, countSql, facetsSql, params } = opts;
   const ttl = opts.ttl || SEARCH_META_TTL;
   const key = searchMetaCacheKey(q, filters);
@@ -111,17 +111,43 @@ export async function getSearchMeta(opts: {
     try {
       const hit = await kv.get(key, { type: 'json' });
       if (hit && typeof hit === 'object' && typeof hit.total === 'number') {
-        return { total: hit.total, facets: hit.facets, cached: true };
+        return {
+          total: hit.total,
+          facets: hit.facets || buildFacets([]),
+          cached: true,
+          degraded: hit.degraded === true,
+        };
       }
     } catch (e) {
       console.warn('[search-meta-cache] read failed for ' + key + ':', e?.message);
     }
   }
 
-  const [countResult, facetsResult] = await Promise.all([
-    db.prepare(countSql).bind(...params).first(),
-    db.prepare(facetsSql).bind(...params).all(),
-  ]);
+  let countResult: any;
+  let facetsResult: any;
+  try {
+    [countResult, facetsResult] = await Promise.all([
+      db.prepare(countSql).bind(...params).first(),
+      db.prepare(facetsSql).bind(...params).all(),
+    ]);
+  } catch (e: any) {
+    // 2026-12-19 : la saturation D1 ("D1 DB is overloaded") faisait ECHOIR
+    // la recherche entiere → 37 erreurs sur /fr/recherche en 7 j.
+    // Pire : l'echec n'etait PAS mis en cache → chaque requete rejouait la
+    // meme requete lourde (troupeau auto-alimente). On degrade (total=-1)
+    // et on ecrit un CACHE NEGATIF de 60 s : plus de troupeau.
+    console.warn('[search-meta-cache] meta query failed (degraded):', e?.message?.slice(0, 160));
+    if (kv) {
+      try {
+        await kv.put(key, JSON.stringify({ total: -1, facets: {}, degraded: true }), {
+          expirationTtl: 60,
+        });
+      } catch (e2: any) {
+        console.warn('[search-meta-cache] negative cache write failed:', e2?.message);
+      }
+    }
+    return { total: -1, facets: buildFacets([]), cached: false, degraded: true };
+  }
 
   const total = countResult?.total || 0;
   const facets = buildFacets(facetsResult?.results || []);

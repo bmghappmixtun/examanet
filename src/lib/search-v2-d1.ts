@@ -86,6 +86,8 @@ export interface SearchResponse {
     language: Record<string, number>;
     hasCorrection: number;
   };
+  /** true quand D1 était saturé : total approximatif (compte borné). */
+  degraded?: boolean;
 }
 
 // ============================================================================
@@ -346,7 +348,14 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
     // Les deux partagent le meme WHERE et ne dependent QUE de (q, filtres) :
     // ni la page, ni le tri. Le cache de reponse (60 s) ne suffisait pas
     // (les requetes revenaient ~toutes les minutes).
-    const countSql = 'SELECT COUNT(*) as total FROM Resource r WHERE ' + whereClause;
+    // 2026-12-19 : le COUNT est BORNÉ (budget de lignes). Aujourd'hui le
+    // corpus fait 15 422 lignes → le total reste EXACT ; demain, si le
+    // catalogue double, le scan est plafonne au lieu de lire 100 % de la
+    // table à chaquemiss de cache.
+    const countSql =
+      'SELECT COUNT(*) as total FROM (SELECT 1 FROM Resource r WHERE ' +
+      whereClause +
+      ' LIMIT 50000)';
 
     const facetsSql = [
       'SELECT type, subjectId, classId, sectionId, year, trimester, language, hasCorrection, COUNT(*) as cnt',
@@ -361,7 +370,14 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
       getSearchMeta({ db, q, filters, countSql, facetsSql, params }),
     ]);
 
-    const total = meta.total;
+    let total = meta.total;
+    let degraded = meta.degraded === true;
+    if (degraded) {
+      // D1 saturé : impossible de compter exactement. On fait un compte
+      // SURBOUNDÉ (200 lignes max) pour afficher un ordre de grandeur
+      // au lieu de renvoyer une page vide ET une erreur 500.
+      total = await boundedCount(db, whereClause, params);
+    }
     const resources = resourcesResult?.results || [];
     
     // 8. Format results
@@ -406,10 +422,31 @@ export async function searchV2(options: SearchOptions): Promise<SearchResponse> 
       filters,
       results,
       facets,
+      degraded,
     };
   } catch (e: any) {
     console.error('[search-v2-d1] error:', e?.message);
     return { ...emptyResponse({ q, page, limit, sort, filters, t0 }), durationMs: Date.now() - t0 };
+  }
+}
+
+/**
+ * Compte SURBOUNDÉ : au plus `budget` lignes sont lues.
+ * Sert de repli quand D1 est saturé (on ne peut pas faire le COUNT exact).
+ * 2026-12-19 : évite le 500 sur /fr/recherche pendant un incident D1.
+ */
+async function boundedCount(db: any, whereClause: string, params: any[], budget = 200): Promise<number> {
+  try {
+    const r = await db
+      .prepare(
+        `SELECT COUNT(*) as c FROM (SELECT 1 FROM Resource r WHERE ${whereClause} LIMIT ${budget})`,
+      )
+      .bind(...params)
+      .first();
+    return Number(r?.c || 0);
+  } catch (e: any) {
+    console.warn('[search-v2-d1] bounded count failed:', e?.message?.slice(0, 160));
+    return 0;
   }
 }
 

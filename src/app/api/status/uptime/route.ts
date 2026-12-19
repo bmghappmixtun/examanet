@@ -41,6 +41,20 @@ export const runtime = 'nodejs';
 
 const CACHE_KEY_PREFIX = 'uptime:status:v1';
 const CACHE_TTL_SECONDS = 60;
+/**
+ * 2026-12-19 : clé + intervalle du rendu à FROID.
+ *
+ * Le cache-buster (`?ci=<ts>`) force un rendu COMPLET de `/fr` : c'est
+ * utile (c'est le seul contrôle qui détecte une « page d'erreur servie en
+ * 200 »), mais à CHAQUE appel de cette route — cron toutes les 5 min +
+ * sondes externes. Chaque passage = 1 écriture du cache R2 + tout le rendu
+ * SSR de la home (D1). Les « cache R2 10001 » venaient de là.
+ *
+ * On limite donc le rendu à froid à UN toutes les 10 min : la détection
+ * reste opérationnelle (10 min de latence max) sans marteler l'edge.
+ */
+const COLD_CHECK_KEY = 'uptime:cold-check:v1';
+const COLD_CHECK_MIN_INTERVAL_MS = 10 * 60 * 1000;
 const FETCH_TIMEOUT_MS = 15_000;
 const UPTIMEROBOT_API = 'https://api.uptimerobot.com/v3/monitors';
 /** Octets de HTML lus pour détecter une page d'erreur servie en 200. */
@@ -75,8 +89,29 @@ function resolveSiteBase(requestOrigin?: string) {
   return ALLOWED_ORIGINS.includes(clean) ? clean : DEFAULT_ORIGIN;
 }
 
+/**
+ * Un rendu à FROID de la home est-il dû ?
+ * Lit le timestamp du dernier rendu à froid (KV) : si le dernier date de
+ * moins de COLD_CHECK_MIN_INTERVAL_MS, on rend le contrôle « cold ».
+ */
+async function shouldColdCheck(kv: any): Promise<boolean> {
+  if (!kv) return true;
+  try {
+    const last = await kv.get(COLD_CHECK_KEY);
+    const lastTs = Number(last || 0);
+    if (Number.isFinite(lastTs) && lastTs > 0 && Date.now() - lastTs < COLD_CHECK_MIN_INTERVAL_MS) {
+      return false;
+    }
+    await kv.put(COLD_CHECK_KEY, String(Date.now()), { expirationTtl: 3600 });
+    return true;
+  } catch (e: any) {
+    console.warn('[uptime] throttle du rendu à froid indisponible:', e?.message);
+    return true;
+  }
+}
+
 /** Cibles contrôlées en interne (vocation interne). */
-function buildTargets(siteBase: string) {
+function buildTargets(siteBase: string, coldCheck: boolean) {
   return [
     {
       name: 'homepage',
@@ -84,7 +119,7 @@ function buildTargets(siteBase: string) {
       method: 'GET',
       // lecture du début du HTML : détecte une page d'erreur servie en 200
       inspectBody: true,
-      cacheBust: true,
+      cacheBust: coldCheck,
     },
     {
       name: 'api-health',
@@ -343,7 +378,10 @@ export async function GET(req: NextRequest) {
     }
   }
 
-  const checks = await Promise.all(buildTargets(siteBase).map(checkTarget));
+  // 2026-12-19 : rendu à froid au plus une fois toutes les 10 min
+  // (voir COLD_CHECK_MIN_INTERVAL_MS).
+  const coldCheck = await shouldColdCheck(kv);
+  const checks = await Promise.all(buildTargets(siteBase, coldCheck).map(checkTarget));
 
   let uptimerobot = { configured: false };
   const apiKey = await getSecret('UPTIMEROBOT_API_KEY');
