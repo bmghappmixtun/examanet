@@ -400,6 +400,9 @@ export async function GET(req: NextRequest) {
     checkedAt: new Date().toISOString(),
     source: uptimerobot.configured ? 'worker+uptimerobot' : 'worker',
     siteBase,
+    // 2026-12-19 : true = la home a ete rendue a FROID (cache-buster),
+    // false = controle sur le HTML deja en cache (cf COLD_CHECK_MIN_INTERVAL_MS).
+    coldCheck,
     checks,
     uptimerobot,
     warnings: [
