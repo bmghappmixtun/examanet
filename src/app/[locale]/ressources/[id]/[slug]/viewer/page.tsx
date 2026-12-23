@@ -29,7 +29,8 @@ export default async function ResourceViewerPage({
   // 2026-09-18: ?fullscreen=1 — makes the PDF viewer auto-enter browser
   // fullscreen mode (used by the "Voir plein écran" button on the
   // resource page so the user lands directly in reading mode).
-  searchParams: Promise<{ fullscreen?: string }>;
+  // 2026-12-23: ?doc=correction — affiche le corrigé généré par IA à la place du sujet.
+  searchParams: Promise<{ fullscreen?: string; doc?: string }>;
 }) {
   const { id: rawId, slug: rawSlug } = await params;
   const sp = await searchParams;
@@ -50,6 +51,26 @@ export default async function ResourceViewerPage({
   ).bind(numericId).first();
   const resource = r ? { ...r, hasFile: !!(r.fileKey || r.r2Key) } : null;
   if (!resource || resource.status !== 'PUBLISHED') notFound();
+
+  // 2026-12-23: corrigé généré par IA (gpt-6-luna), s'il existe pour ce devoir.
+  // La table peut ne pas encore exister (migration non appliquée) : on dégrade
+  // silencieusement vers « pas de corrigé » plutôt que de casser le viewer.
+  let correction: any = null;
+  try {
+    const c: any = await db.prepare(
+      "SELECT r2Key, model, createdAt FROM ResourceCorrection WHERE numericId = ? AND status = 'READY' LIMIT 1"
+    ).bind(numericId).first();
+    if (c?.r2Key) correction = c;
+  } catch (e: any) {
+    console.warn('[viewer] ResourceCorrection indisponible:', e?.message);
+  }
+  const showCorrection = !!correction && sp.doc === 'correction';
+  const docUrl = showCorrection
+    ? `/api/file/${correction.r2Key}`
+    : `/api/resources/${resource.numericId}/download`;
+  const docName = showCorrection
+    ? `${resource.title} — corrigé.pdf`
+    : `${resource.title}.pdf`;
 
   // Increment view (use real IP, skip bots)
   const ip = getVisitorIp();
@@ -100,19 +121,41 @@ export default async function ResourceViewerPage({
             </Link>
             <div className="min-w-0">
               <h1 className="font-bold truncate">{resource.title}</h1>
-              <p className="text-xs text-slate-500">Mode lecture</p>
+              <p className="text-xs text-slate-500">
+                {showCorrection ? 'Mode lecture — corrigé généré par IA' : 'Mode lecture'}
+              </p>
             </div>
           </div>
-          <a href={`/api/resources/${resource.numericId}/download`} className="btn-primary text-sm">
-            <Download className="w-4 h-4" /> Télécharger
+          {correction && (
+            <div className="flex items-center rounded-lg border border-slate-200 p-0.5 text-sm">
+              <a
+                href={`/ressources/${numericId}/${encodeURIComponent(slug)}/viewer`}
+                className={`px-3 py-1.5 rounded-md transition ${
+                  showCorrection ? 'text-slate-600 hover:bg-slate-100' : 'bg-slate-900 text-white'
+                }`}
+              >
+                Sujet
+              </a>
+              <a
+                href={`/ressources/${numericId}/${encodeURIComponent(slug)}/viewer?doc=correction`}
+                className={`px-3 py-1.5 rounded-md transition ${
+                  showCorrection ? 'bg-emerald-700 text-white' : 'text-slate-600 hover:bg-slate-100'
+                }`}
+              >
+                Corrigé
+              </a>
+            </div>
+          )}
+          <a href={docUrl} className="btn-primary text-sm">
+            <Download className="w-4 h-4" /> {showCorrection ? 'Télécharger le corrigé' : 'Télécharger'}
           </a>
         </div>
       </div>
       <div className="flex-1 p-4">
         <div className="max-w-7xl mx-auto">
           <PDFViewer
-            url={`/api/resources/${resource.numericId}/download`}
-            fileName={`${resource.title}.pdf`}
+            url={docUrl}
+            fileName={docName}
             autoFullscreen={autoFullscreen}
           />
           <div className="mt-3 text-center text-xs text-slate-500">
