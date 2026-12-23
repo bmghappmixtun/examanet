@@ -89,6 +89,17 @@ export async function GET(
       'SELECT summary, model, language, generatedAt FROM ResourceSummary WHERE resourceId = ? LIMIT 1'
     ).bind(r.id).first();
     
+    // 2026-12-23 : corrigé généré par IA, s'il existe (PDF séparé du sujet).
+    // La table peut ne pas encore exister : on dégrade vers « pas de corrigé ».
+    let correction: any = null;
+    try {
+      correction = await db.prepare(
+        "SELECT pageCount, fileSize, model, createdAt FROM ResourceCorrection WHERE numericId = ? AND status = 'READY' LIMIT 1"
+      ).bind(numericId).first();
+    } catch (e: any) {
+      console.warn('[detail] ResourceCorrection indisponible:', e?.message);
+    }
+
     // Comments - simple
     const comments = await db.prepare(
       'SELECT c.id, c.content, c.createdAt FROM Comment c WHERE c.resourceId = ? AND c.isHidden = 0 ORDER BY c.createdAt DESC LIMIT 10'
@@ -129,6 +140,15 @@ export async function GET(
         // File info (needed for PDF viewer and download)
         fileKey: r.fileKey || null, fileUrl: r.fileUrl || null, r2Key: r.r2Key || null,
         fileSize: r.fileSize || null, pageCount: r.pageCount || null,
+        // Corrigé IA : PDF séparé, téléchargeable seul (voir /api/resources/[id]/correction/download)
+        correction: correction
+          ? {
+              pageCount: correction.pageCount ?? null,
+              fileSize: correction.fileSize ?? null,
+              model: correction.model || null,
+              downloadUrl: `/api/resources/${r.numericId}/correction/download`,
+            }
+          : null,
         subject: r.s_id ? { id: r.s_id, slug: r.s_slug, nameFr: r.s_nameFr, nameAr: r.s_nameAr, color: r.s_color } : null,
         // 2026-11-18: `level` est expose DANS `class` en plus du niveau racine.
         // Raison : ResourceDetailClient lit `resource.class.level?.slug` pour

@@ -399,8 +399,73 @@ export default function ResourceDetailClient({ numericId, slug: initialSlug }: {
                 </div>
               )}
 
+              {/* 2026-12-23 : carte « Corrigé disponible » — le corrigé IA est un PDF
+                  SÉPARÉ du sujet (ResourceCorrection), jamais un contenu intégré. */}
+              {resource.correction && (
+                <div className="rounded-2xl border-2 border-emerald-200 bg-gradient-to-b from-emerald-50 to-white p-5 mb-4 shadow-sm">
+                  <div className="flex items-start gap-3">
+                    <div className="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-600 text-white flex items-center justify-center">
+                      <CheckCircle2 className="w-6 h-6" />
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <h2 className="font-extrabold text-lg mb-1 text-slate-900">
+                        Corrigé détaillé disponible
+                      </h2>
+                      <p className="text-sm text-slate-600">
+                        Le corrigé est un <strong>document PDF séparé</strong> : il ne modifie pas le
+                        sujet et se télécharge seul.
+                      </p>
+
+                      <div className="mt-3 inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-lg border border-emerald-200 bg-white px-3 py-2 text-xs text-slate-600">
+                        <FileText className="w-3.5 h-3.5 text-emerald-700 flex-shrink-0" />
+                        <span className="font-medium text-slate-800 break-all">
+                          corrige-{resource.slug || initialSlug}.pdf
+                        </span>
+                        {resource.correction.pageCount ? (
+                          <>
+                            <span className="text-slate-300">·</span>
+                            <span>
+                              {resource.correction.pageCount} page
+                              {resource.correction.pageCount > 1 ? 's' : ''}
+                            </span>
+                          </>
+                        ) : null}
+                        {resource.correction.fileSize ? (
+                          <>
+                            <span className="text-slate-300">·</span>
+                            <span>{humanFileSize(resource.correction.fileSize)}</span>
+                          </>
+                        ) : null}
+                      </div>
+
+                      <div className="mt-3 flex flex-col sm:flex-row gap-2.5">
+                        <Link
+                          href={`/ressources/${resource.numericId}/${encodeURIComponent(
+                            resource.slug || initialSlug,
+                          )}/viewer?doc=correction`}
+                          className="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-4 py-2.5 transition"
+                        >
+                          <Eye className="w-4 h-4" /> Voir le corrigé
+                        </Link>
+                        <a
+                          href={resource.correction.downloadUrl}
+                          className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-emerald-200 bg-white hover:bg-emerald-50 text-emerald-800 font-bold text-sm px-4 py-2.5 transition"
+                        >
+                          <Download className="w-4 h-4" /> Télécharger le corrigé (PDF)
+                        </a>
+                      </div>
+
+                      <p className="mt-3 text-xs text-slate-500">
+                        Corrigé généré par IA à partir du sujet — à relire par un enseignant avant
+                        diffusion.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              )}
+
               {/* PROMINENT correction banner — students search corrected homeworks */}
-              {resource.hasCorrection && (
+              {!resource.correction && resource.hasCorrection && (
                 <div className="bg-gradient-to-r from-emerald-500 via-emerald-600 to-teal-600 text-white rounded-2xl p-5 mb-4 shadow-lg border-2 border-emerald-400/50">
                   <div className="flex items-start gap-3">
                     <div className="flex-shrink-0 w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">

@@ -68,6 +68,11 @@ export default async function ResourceViewerPage({
   const docUrl = showCorrection
     ? `/api/file/${correction.r2Key}`
     : `/api/resources/${resource.numericId}/download`;
+  // 2026-12-23 : le bouton de téléchargement doit servir une PIÈCE JOINTE.
+  // /api/file/... est en `inline` (affichage) → route dédiée pour le corrigé.
+  const downloadUrl = showCorrection
+    ? `/api/resources/${resource.numericId}/correction/download`
+    : docUrl;
   const docName = showCorrection
     ? `${resource.title} — corrigé.pdf`
     : `${resource.title}.pdf`;
@@ -146,11 +151,16 @@ export default async function ResourceViewerPage({
               </a>
             </div>
           )}
-          <a href={docUrl} className="btn-primary text-sm">
+          <a href={downloadUrl} className="btn-primary text-sm">
             <Download className="w-4 h-4" /> {showCorrection ? 'Télécharger le corrigé' : 'Télécharger'}
           </a>
         </div>
       </div>
+      {showCorrection && (
+        <div className="bg-amber-50 border-b border-amber-200 text-amber-900 text-xs px-4 py-2">
+          Corrigé généré par IA à partir du sujet — à relire par un enseignant avant diffusion.
+        </div>
+      )}
       <div className="flex-1 p-4">
         <div className="max-w-7xl mx-auto">
           <PDFViewer
