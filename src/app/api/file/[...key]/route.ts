@@ -12,6 +12,7 @@ const ALLOWED_PREFIXES = [
   'test-',
   'verification/',
   'text/',  // 2026-09-22: AI Search text bucket
+  'corrections/',  // 2026-12-23: corrigés générés par IA (ResourceCorrection)
 ];
 
 /**
