@@ -8,6 +8,18 @@ async function getD1() {
   const ctx = await getCloudflareContext({ async: true });
   return (ctx as any).env?.DB;
 }
+// 2026-12-28 (nightly): D1 saturé (« D1 DB is overloaded ») faisait rejeter les
+// requêtes ci-dessous => exception non rattrapée => RSC en 500 sur
+// /fr/niveaux/<level>. Même correctif gracieux que /fr/recherche : on dégrade.
+async function safeRows(db: any, sql: string, params: any[], label: string): Promise<any[]> {
+  try {
+    const r: any = await db.prepare(sql).bind(...params).all();
+    return r?.results || [];
+  } catch (e: any) {
+    console.error(`[niveaux/${label}] D1 indisponible:`, e?.message);
+    return [];
+  }
+}
 import { getUserFavorites, decorateWithFavorites } from '@/lib/resource-helpers';
 import { ChevronRight } from 'lucide-react';
 import { breadcrumbSchema } from '@/lib/structured-data';
@@ -24,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ level: st
   // referenced it, causing a ReferenceError → HTTP 500 on unknown slugs.
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://examanet.com';
   const db = await getD1();
-  const level: any = await db?.prepare("SELECT nameFr, nameAr, slug FROM Level WHERE slug = ?").bind(levelSlug).first();
+  const level: any = (await safeRows(db, "SELECT nameFr, nameAr, slug FROM Level WHERE slug = ?", [levelSlug], 'metadata'))[0] || null;
   if (!level) {
     return {
       title: 'Niveau non trouvé',
@@ -59,7 +71,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
       </div>
     );
   }
-  const level: any = await db.prepare("SELECT * FROM Level WHERE slug = ?").bind(levelSlug).first();
+  const level: any = (await safeRows(db, "SELECT * FROM Level WHERE slug = ?", [levelSlug], 'level'))[0] || null;
   if (!level)
     return (
       <div className="min-h-screen flex items-center justify-center">
@@ -69,16 +81,13 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
 
   // Get classes for this level with resource counts
   // (no ORDER BY in SQL — sort in JS to avoid "order" reserved word in D1 SQL)
-  const classesRes: any = await db.prepare(
-    "SELECT c.id, c.slug, c.nameFr, c.nameAr, c.numericId, c.[order] as ord, (SELECT COUNT(*) FROM Resource r WHERE r.classId = c.id AND r.status = 'PUBLISHED') as resourceCount FROM Class c WHERE c.levelId = ?"
-  ).bind(level.id).all();
-  const classes = ((classesRes?.results || []) as any[])
+  const classes = (await safeRows(db, "SELECT c.id, c.slug, c.nameFr, c.nameAr, c.numericId, c.[order] as ord, (SELECT COUNT(*) FROM Resource r WHERE r.classId = c.id AND r.status = 'PUBLISHED') as resourceCount FROM Class c WHERE c.levelId = ?", [level.id], 'classes'))
     .map((c: any) => ({ ...c, _count: { resources: c.resourceCount || 0 } }))
     .sort((a: any, b: any) => (a.ord || 0) - (b.ord || 0));
 
 
   // Get recent resources for this level (via Class join)
-  const recentRes: any = await db.prepare([
+  const recentRes: any = await safeRows(db, [
     "SELECT r.id, r.numericId, r.slug, r.title, r.type, r.year, r.hasCorrection,",
     "r.viewsCount, r.downloadsCount, r.avgRating, r.ratingsCount, r.publishedAt,",
     "r.thumbnailUrl, r.thumbnailKey, r.subjectId, r.classId, r.teacherId,",
@@ -92,9 +101,9 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
     "LEFT JOIN `User` t ON r.teacherId = t.id",
     "WHERE c.levelId = ? AND r.status = 'PUBLISHED'",
     "ORDER BY r.publishedAt DESC LIMIT 8",
-  ].join(' ')).bind(level.id).all();
+  ].join(' '), [level.id], 'recent');
   
-  const recentResources = (recentRes?.results || []).map((r: any) => ({
+  const recentResources = (recentRes || []).map((r: any) => ({
     id: r.id,
     numericId: r.numericId,
     slug: r.slug,
