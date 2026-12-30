@@ -46,9 +46,17 @@ export default async function ResourceViewerPage({
   }
   const db = await getD1();
   if (!db) notFound();
-  const r: any = await db.prepare(
-    "SELECT id, numericId, title, fileUrl, fileKey, r2Key, status FROM Resource WHERE numericId = ? LIMIT 1"
-  ).bind(numericId).first();
+  // 2026-12-30: D1 peut saturer (D1_ERROR: D1 DB is overloaded) -> la lecture
+  // du Resource ne doit pas faire tomber la page en 500. On degrade en
+  // « ressource introuvable » (404), comme une resource absente.
+  let r: any = null;
+  try {
+    r = await db.prepare(
+      "SELECT id, numericId, title, fileUrl, fileKey, r2Key, status FROM Resource WHERE numericId = ? LIMIT 1"
+    ).bind(numericId).first();
+  } catch (e: any) {
+    console.error('[viewer] resource query failed:', e?.message?.substring(0, 150));
+  }
   const resource = r ? { ...r, hasFile: !!(r.fileKey || r.r2Key) } : null;
   if (!resource || resource.status !== 'PUBLISHED') notFound();
 
