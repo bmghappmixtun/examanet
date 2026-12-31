@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1344,
+  "total": 1348,
   "documents": [
     {
       "id": "3388511552",
@@ -13662,6 +13662,48 @@
       "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2012-2013) - Mongi Oueslati",
       "notions": "Intégrales, similitudes, logarithme, suites de racines, hyperbole, ellipse, aires",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9823111952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823111952/9823111952.pdf?t=1798702322",
+      "source_sha256": "e3a20e90158ceaf21f8f39833efac200d0ae9abfa4a9cb454004b38620eeb567",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Nombres complexes III - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Affixes, équations complexes, lieux géométriques, médiatrices, polynômes, tangentes, formes exponentielles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9823112252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823112252/9823112252.pdf?t=1798702334",
+      "source_sha256": "0d75b93dad5891d30c557ab0b9b34a212744f79e9a790c9ed55e405d55f90cb8",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Géométrie dans l’espace - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Produit vectoriel, plans, droites, tétraèdres, volumes, sphères, tangence, projection orthogonale, distance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9431981452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9431981452/9431981452.pdf?t=1798702348",
+      "source_sha256": "7ef49b98981e8e71d1f9bf8c598e87af353fa9c030eb13d7ede266a9c6b2060a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Logarithme - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Équations, inéquations, domaines, limites, dérivées, racine unique, variations et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9431982552",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9431979752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9431979752/9431979752.pdf?t=1798702363",
+      "source_sha256": "26a320e60a68eda387c2a91fe5bf71e8e0cf85cc766cbf32b5dce082fc55c4b9",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Fonction exponentielle - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, limites, asymptotes, dérivées, symétrie, suites, minimum, tangentes et positions relatives",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
