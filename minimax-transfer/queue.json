@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1351,
+  "total": 1355,
   "documents": [
     {
       "id": "3388511552",
@@ -13738,6 +13738,54 @@
       "titre": "Série de révision avec correction et errata - Probabilités - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
       "notions": "Probabilités, arbres, tirages, variables aléatoires, loi binomiale et exponentielle, indépendance, géométrie de l’espace (approfondissement)",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9371379052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9371379052/9371379052.pdf?t=1798702552",
+      "source_sha256": "1d828b727729a028cb28feb6554bd2167d9fbfd142dbfae4250e978d4d74c8eb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Exponentielle - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Équations et inéquations exponentielles, dérivées, imparité, asymptotes, variations, tangente passant par l’origine, intégration, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9792454252",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9414753252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414753252/9414753252.pdf?t=1798702563",
+      "source_sha256": "4a8034ea8d5ee8f431ddf651e1ae50911c9bb4a87a40b070d845c40ad91dd524",
+      "correction_partielle": false,
+      "titre": "Cours et exercices corrigés - Raisonnement par récurrence - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Initialisation, hérédité, inégalités, suites affines, divisibilité et somme par récurrence",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9414735252",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9823121352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823121352/9823121352.pdf?t=1798702577",
+      "source_sha256": "cbc81edbe1738eb3fa0c7bb51a8cf752bbc7983688d4ea231ba1d59cb8cbe70a",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Nombres complexes III - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Complexes, losanges et carrés, médiatrices, cercles, racines, trigonométrie et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9823118452",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9823115952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823115952/9823115952.pdf?t=1798702585",
+      "source_sha256": "acba56d346bcd0f558cb7a1181048adb37cd53dfce9d206d1d5a45372c409ea2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Suites numériques - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Suites homographiques, récurrence, suites auxiliaires, monotonie, convergence, point fixe, accroissements finis, suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9823115452",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
     }
   ]
 }
