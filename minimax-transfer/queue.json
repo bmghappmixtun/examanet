@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1370,
+  "total": 1373,
   "documents": [
     {
       "id": "3388511552",
@@ -13946,6 +13946,36 @@
       "titre": "Devoir de Synthèse N°2 avec correction et errata - Math - Bac Mathématiques (2012-2013) - Raoudha Abdesslem",
       "notions": "Géométrie dans l’espace, similitudes directes et indirectes, ellipse, volumes, logarithme, suites, intégrales",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9823112352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823112352/9823112352.pdf?t=1798703504",
+      "source_sha256": "0d131507c8cfcbc40be1417ba2bf49f1cae0b1092c6e70dc1925f4fa4746760e",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Géométrie dans l’espace II - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Produit scalaire et vectoriel, plans et droites, projections, distances, tétraèdres, sphères, sections et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9626959552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9626959552/9626959552.pdf?t=1798703541",
+      "source_sha256": "05a1a5cc8509088db4cdeb9bb9e21ac754751bb896e8708c1dce489530d44e47",
+      "correction_partielle": false,
+      "titre": "Bac blanc 2015 avec correction - Math - Bac Économie-Gestion (2014-2015) - Hamda Abbes",
+      "notions": "QCM, primitives, limites, régression affine et exponentielle, suites, probabilités conditionnelles, dénombrement",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10856297452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10856297452/10856297452.pdf?t=1798703555",
+      "source_sha256": "f8fd31440dd33cce1dfce7e4ddb8f202a75d90a83548f8cdb4a9162088b66954",
+      "correction_partielle": false,
+      "titre": "Bac blanc 2015 avec correction - Math - Bac Économie-Gestion (2014-2015) - Ben Essid A.",
+      "notions": "Graphes, chaînes eulériennes, probabilités conditionnelles, régression logarithmique, courbe, intégrale et bénéfice",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
