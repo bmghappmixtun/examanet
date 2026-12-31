@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1356,
+  "total": 1361,
   "documents": [
     {
       "id": "3388511552",
@@ -13796,6 +13796,62 @@
       "titre": "Série de révision avec correction et errata - Math - Exponentielle et logarithme - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
       "notions": "Exponentielle, logarithme, limites, dérivées, variations, tangentes, suites d’intégrales et calcul d’aires",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "6510871352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510871352/6510871352.pdf?t=1798703103",
+      "source_sha256": "81e280a46fd784820bb179f810db4b78fc670b8266a11d3439f9bfab71b051c6",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2012-2013) - Mabrouk Hamdi et Fathi Hizi",
+      "notions": "Plans, sphère, parabole, tangentes, logarithme, intégrales, limites et volumes de révolution",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510871752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510871752/6510871752.pdf?t=1798703113",
+      "source_sha256": "2da9ed3412bef5c17cdeaac4e6e50c7c2dff2ffa18bb64df525207172bfd3c11",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2011-2012) - Béchir Bouazizi",
+      "notions": "Logarithme, exponentielle, intégrales, sommes de Riemann, similitudes, carrés, parabole et hyperbole",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9873214452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9873214452/9873214452.pdf?t=1798703152",
+      "source_sha256": "16bc8fb5e0a9a817daf315cdc724449124046e6a8aa3e4c52590cc2979355456",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Calcul intégral - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégration par parties, fractions rationnelles, suites intégrales, somme alternée, encadrement, intégrales de Wallis",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9873217052",
+      "matching_note": "Même sujet et corrigé vérifiés, éviter le double traitement Examanet."
+    },
+    {
+      "id": "9431983052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9431983052/9431983052.pdf?t=1798703164",
+      "source_sha256": "7ef49b98981e8e71d1f9bf8c598e87af353fa9c030eb13d7ede266a9c6b2060a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Logarithme - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Équations, inéquations, domaines, limites, dérivées, racine unique, variations et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9431982552",
+      "matching_note": "Même sujet et corrigé vérifiés, éviter le double traitement Examanet."
+    },
+    {
+      "id": "9673996952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9673996952/9673996952.pdf?t=1798703177",
+      "source_sha256": "9fa25407f57bebfbbbeba4203971fc36134f49bd667f6845fc2e974f5a1a7492",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Math - Probabilités - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, arbres pondérés, tirages avec et sans remise, loi binomiale, loi exponentielle",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/",
+      "existing_duplicate_devoirat_id": "9673997452",
+      "matching_note": "Même sujet et corrigé vérifiés, éviter le double traitement Examanet."
     }
   ]
 }
