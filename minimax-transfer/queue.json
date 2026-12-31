@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1373,
+  "total": 1376,
   "documents": [
     {
       "id": "3388511552",
@@ -13976,6 +13976,36 @@
       "titre": "Bac blanc 2015 avec correction - Math - Bac Économie-Gestion (2014-2015) - Ben Essid A.",
       "notions": "Graphes, chaînes eulériennes, probabilités conditionnelles, régression logarithmique, courbe, intégrale et bénéfice",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9859972752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859972752/9859972752.pdf?t=1798703670",
+      "source_sha256": "05d192df25f488a7f0b61088ef643a6693d751d04514cfb239578f6b23bfa42c",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Math - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, arbres, loi binomiale, loi exponentielle, tirages, indépendance et section plane du cube",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9674395452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674395452/9674395452.pdf?t=1798703680",
+      "source_sha256": "4b2101efd91e31c009f3c88d693f6b0a59f7b0686237d563ecbe8640b6360d5c",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Calcul intégral - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégrales, aires, intégration par parties, fractions rationnelles, suites et encadrement par rectangles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9613870852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9613870852/9613870852.pdf?t=1798703705",
+      "source_sha256": "9a0774cd9c4dd89607aab0de8e69597169b29a84ba73f0da58e3283b2e30948e",
+      "correction_partielle": false,
+      "titre": "Série de révision corrigée, document incomplet - Géométrie de l’espace - Bac Sciences techniques (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Plans, orthogonalité, tétraèdre, volume, aire, angle et distance ; document source de cinq pages sur six",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
     }
   ]
 }
