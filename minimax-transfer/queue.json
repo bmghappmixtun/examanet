@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1348,
+  "total": 1350,
   "documents": [
     {
       "id": "3388511552",
@@ -13704,6 +13704,30 @@
       "titre": "Série d’exercices avec correction partielle - Fonction exponentielle - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
       "notions": "Exponentielle, limites, asymptotes, dérivées, symétrie, suites, minimum, tangentes et positions relatives",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9617812852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617812852/9617812852.pdf?t=1798702416",
+      "source_sha256": "0cafde0d3afbd6470013dee429160ee2d801ea9f3d0828be9377fee0d6870ad2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Suites, fonctions et lecture graphique - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, suite géométrique et arithmétique, fonction rationnelle, asymptote, tangentes et lecture graphique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9617812652",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9823120552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823120552/9823120552.pdf?t=1798702427",
+      "source_sha256": "192322b7037ca58b858d7876b9e9b1ce74df28b33e9197cc1f975b60c89fd7bc",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Nombres complexes II - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Équations complexes, exponentielles, racines, rectangles, losanges, triangles et lieux géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9823116052",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
     }
   ]
 }
