@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1312,
+  "total": 1314,
   "documents": [
     {
       "id": "3388511552",
@@ -13300,6 +13300,30 @@
       "titre": "Série d’exercices avec correction - Étude de fonctions - Bac Mathématiques (2015-2016) - Aymen Oueslati",
       "notions": "Logarithme, tangente, symétrie, variations, asymptotes, réciproque, intégrales, aire",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9859975252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859975252/9859975252.pdf?t=1798701628",
+      "source_sha256": "f7ad6caa7d0722b230fc88065b96ce10e5e5027992fc639862832a386fb62e9b",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°3 avec correction - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, arbres, loi binomiale, loi exponentielle, durée de vie, loi normale et fluctuation (approfondissements)",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9859975152",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9617811952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617811952/9617811952.pdf?t=1798701636",
+      "source_sha256": "457188699d0613aa17bc9bd7f8f42decfa761f7cd3e22e6e1b7fb9dfe1ec160a",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle - Fonctions, probabilités et suites - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, asymptotes, probabilités conditionnelles, loi binomiale et exponentielle, sommes harmoniques, continuité et dérivation",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9617811852",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
     }
   ]
 }
