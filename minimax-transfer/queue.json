@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1317,
+  "total": 1323,
   "documents": [
     {
       "id": "3388511552",
@@ -13355,6 +13355,74 @@
       "notions": "Coniques, similitudes, congruences, Bézout, logarithme, primitive intégrale, asymptotes et variations",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/",
       "existing_duplicate_devoirat_id": "6510870752",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9423724452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423724452/9423724452.pdf?t=1798701739",
+      "source_sha256": "5db6a00a51b0624ecd367eb643b715fb1c2100b80b9edf56d1ce14e77967212a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Fonctions logarithme et exponentielle - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Domaines et dérivées, limites, équations et inéquations, fonctions par morceaux, asymptotes, bijection et réciproque",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9423724552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423724552/9423724552.pdf?t=1798701749",
+      "source_sha256": "740fe8f4d4bc34ea6961812bf6ab54453786706f06c0b422d3023c2f236fa6ac",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Fonctions logarithme et exponentielle (2) - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Exponentielle, logarithme, fonctions par morceaux, asymptotes, bijections, réciproques et suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9414765052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414765052/9414765052.pdf?t=1798701762",
+      "source_sha256": "853dfafcc502019871de21813ced3158d25824a70b123061090c124f52b662ef",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Fonction logarithme - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Logarithme, réciproque, variations, fonctions auxiliaires, parité, somme harmonique, primitives et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9414742452",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9423726052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423726052/9423726052.pdf?t=1798701772",
+      "source_sha256": "5db6a00a51b0624ecd367eb643b715fb1c2100b80b9edf56d1ce14e77967212a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Fonctions ln et exp - Bac toutes sections (2013–2014) - Anis Bouzouraa",
+      "notions": "Logarithme, exponentielle, domaines et dérivées, limites, équations, fonctions par morceaux, réciproque, asymptotes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9423724452",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9417452752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9417452752/9417452752.pdf?t=1798701785",
+      "source_sha256": "93d0f08983757c13bcb6eb94f1143c0180a938af1e83dc3b00995686c3c60439",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Logarithme et exponentielle - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Logarithme, exponentielle, symétrie, variations, réciproques, intégration par parties, suites intégrales et aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9417445552",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9423715252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423715252/9423715252.pdf?t=1798701793",
+      "source_sha256": "5db6a00a51b0624ecd367eb643b715fb1c2100b80b9edf56d1ce14e77967212a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Fonctions logarithme et exponentielle - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Domaines et dérivées, limites, équations et inéquations, fonctions par morceaux, asymptotes, bijection et réciproque",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9423724452",
       "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
     }
   ]
