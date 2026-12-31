@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1338,
+  "total": 1340,
   "documents": [
     {
       "id": "3388511552",
@@ -13595,6 +13595,30 @@
       "notions": "Exponentielle, logarithme, intégrales, suites, probabilités, complexes, espace ; équations différentielles hors référentiel Tech",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
       "existing_duplicate_devoirat_id": "9792455852",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9855478952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9855478952/9855478952.pdf?t=1798702127",
+      "source_sha256": "77ff97e8c5498378a254f8ef09dd85758b5d64a303ebe51b0b10709643f07e79",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Logarithme népérien - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Logarithmes, équations, inéquations, domaines, limites, dérivées, variations, asymptotes, fonction auxiliaire, théorème des valeurs intermédiaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9855478752",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9357310452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9357310452/9357310452.pdf?t=1798702135",
+      "source_sha256": "e6b80d0fea7871b473e9c3093b9139d0edeae0558ae3af0cbf1829eb5f9794a8",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Fonction logarithme - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Limites, logarithmes, variations, asymptotes, primitives, réciproques, inflexion et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9357319252",
       "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
     }
   ]
