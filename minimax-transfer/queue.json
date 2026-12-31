@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1323,
+  "total": 1331,
   "documents": [
     {
       "id": "3388511552",
@@ -13424,6 +13424,96 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
       "existing_duplicate_devoirat_id": "9423724452",
       "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9614239452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9614239452/9614239452.pdf?t=1798701848",
+      "source_sha256": "6cf9018e1adc9c71c8a7bd8fd4936da389328a36ac26a2a63f0cd33fefa9b037",
+      "correction_partielle": false,
+      "titre": "Devoir à la maison N°2 avec correction - Math - Bac Sciences techniques (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Lecture graphique, primitives, logarithme népérien, variations, plans médiateurs et sphère circonscrite",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9792454852",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9626442252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9626442252/9626442252.pdf?t=1798701859",
+      "source_sha256": "fa974982ce2646be008abee98c843874561a0a3769d3f6aa00c901c125fdb148",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Math - Bac Sciences techniques (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Statistique à deux variables, régression affine, suites homographiques, exponentielle, tangentes, intégration par parties et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9792455652",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9626443752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9626443752/9626443752.pdf?t=1798701874",
+      "source_sha256": "c10423f8b134ea3ee91ac63a3c0c39eb58ce62239e35885eb339b1478c49b76b",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Probabilités et variables aléatoires - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, indépendance, loi binomiale, loi exponentielle, espérance, tirages avec ou sans remise",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "existing_duplicate_devoirat_id": "9792455752",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9430353252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9430353252/9430353252.pdf?t=1798701888",
+      "source_sha256": "3f3a202afcd5e3f18c11e3228e7550bced61fbe92a0983dcbf678221fe3e82ca",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Suites réelles - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Suites géométriques, récurrence, point fixe, contraction, précision, sommes, encadrement et décroissance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9430353852",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9423726452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423726452/9423726452.pdf?t=1798701898",
+      "source_sha256": "740fe8f4d4bc34ea6961812bf6ab54453786706f06c0b422d3023c2f236fa6ac",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Fonctions logarithme et exponentielle (2) - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Exponentielle, logarithme, fonctions par morceaux, asymptotes, bijections, réciproques et suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9423724552",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "6510870952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510870952/6510870952.pdf?t=1798701918",
+      "source_sha256": "250f5e4f0a8d27c0e3b28d2befa9be4c9e0e750f3be832fd6c76f53fb3b292bc",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2011-2012) - Mohamed Loukil et A. Zayoud",
+      "notions": "Probabilités, dés et urnes, similitudes, arithmétique, congruences, logarithme, exponentielle, intégrales et sommes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9751526352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9751526352/9751526352.pdf?t=1798701931",
+      "source_sha256": "d0524543f444fafa765c33f6e5b899bf2f018e052becd12f44e7b13b7c07fd01",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle - Math - Bac Mathématiques (2015-2016) - Aymen Oueslati",
+      "notions": "Similitudes directes et indirectes, équations différentielles, ellipse, probabilités, loi binomiale, sphère, homothétie",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9662277052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9662277052/9662277052.pdf?t=1798701940",
+      "source_sha256": "b76fabd3253f965e7e969a33459dd8c28d1d6c40447894bf6486641537127ec6",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Suites - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Suites récurrentes, adjacence, suite géométrique, invariants, majoration, limite, seuil, fonctions itérées",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
     }
   ]
 }
