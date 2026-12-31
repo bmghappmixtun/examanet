@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1331,
+  "total": 1333,
   "documents": [
     {
       "id": "3388511552",
@@ -13513,6 +13513,28 @@
       "correction_partielle": false,
       "titre": "Série d’exercices avec correction - Suites - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
       "notions": "Suites récurrentes, adjacence, suite géométrique, invariants, majoration, limite, seuil, fonctions itérées",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9823048052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823048052/9823048052.pdf?t=1798701981",
+      "source_sha256": "acba56d346bcd0f558cb7a1181048adb37cd53dfce9d206d1d5a45372c409ea2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Suites numériques - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Suites homographiques, récurrence, suites auxiliaires, monotonie, convergence, point fixe, accroissements finis, suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/",
+      "existing_duplicate_devoirat_id": "9823115452",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9823111652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823111652/9823111652.pdf?t=1798701990",
+      "source_sha256": "83df6a1b98397b94def86cb15cdb765b47580ced60bf850e048d4464abf3ac05",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Nombres complexes II - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Complexes, discriminant, racines carrées, équations bicarrées, formes exponentielles, rectangles, cercle, extrema de distances",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
     }
   ]
