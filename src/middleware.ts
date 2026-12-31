@@ -28,6 +28,29 @@ const intlMiddleware = createMiddleware(routing);
 const LOCALE_PREFIXES = routing.locales.map((l) => `/${l}/`);
 
 export default async function middleware(request: NextRequest) {
+  // 2026-12-31 : garde-fou "path mal encode" (/%c0, /%ff, /%e0%80, /%c3%28,
+  // /foo%bar) qui renvoyaient 500.
+  //
+  // Symptome : HTTP 500 sur toute route dynamique. Deux points de rupture,
+  // tous deux dans le decode du pathname :
+  //   1) next-intl (createMiddleware) decode le pathname ;
+  //   2) sinon le route matching de Next decode le param [locale] ->
+  //      DecodeError -> renderError(null) -> statut reecrit a 500.
+  // Le middleware s'execute bien (la redirection canonique www -> apex a lieu),
+  // mais l'erreur remonte ensuite en 500.
+  //
+  // Correctif : on normalise ICI. Si le pathname n'est pas decodable, on
+  // renvoie 400 (requete malformee) au lieu de laisser remonter une 500.
+  // 400 et non 404 : l'URL est invalide, pas la ressource.
+  try {
+    decodeURIComponent(request.nextUrl.pathname);
+  } catch {
+    return new NextResponse('Malformed URL', {
+      status: 400,
+      headers: { 'content-type': 'text/plain; charset=utf-8' },
+    });
+  }
+
   // 2026-12-06 : www.examanet.com -> examanet.com (hote canonique).
   //
   // Le site est servi sur les deux hotes (meme worker, meme contenu). Or le
