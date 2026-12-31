@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1361,
+  "total": 1367,
   "documents": [
     {
       "id": "3388511552",
@@ -13852,6 +13852,66 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/",
       "existing_duplicate_devoirat_id": "9673997452",
       "matching_note": "Même sujet et corrigé vérifiés, éviter le double traitement Examanet."
+    },
+    {
+      "id": "3673316052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3673316052/3673316052.pdf?t=1798703303",
+      "source_sha256": "da31972b305a4b61622c5ab7f2de2cd39cc851ddaee5c2872e319ceacdb71c50",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction et errata - Math - Bac Économie-Gestion (2010-2011) - Moncef Kayel",
+      "notions": "QCM, graphes, chaîne eulérienne, régression, logarithme, intégrales, matrices, système et étude de fonction",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "3673316252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3673316252/3673316252.pdf?t=1798703312",
+      "source_sha256": "337e141e68727a300b8a3f374661e43d4f96897b117c50515cd11f609aaadeba",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Économie-Gestion (2010-2011) - Abdallah Othmani",
+      "notions": "Vrai-faux, graphes orientés, chaîne eulérienne, logarithme, tangente, intégrales, aire et ajustement exponentiel",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9598881752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9598881752/9598881752.pdf?t=1798703279",
+      "source_sha256": "5eaba71c969892d6a21c85824d05b53796056870b862b988404ab33e460723c1",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Mathématiques (2014-2015) - Salhi Noureddine",
+      "notions": "Composition, limites, continuité, suite définie par équation, arguments, lieux géométriques, suite complexe",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9604868352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9604868352/9604868352.pdf?t=1798703289",
+      "source_sha256": "197e0539af4cc44443c244720eb3c8417e7fd329d05a6176894522e76a4eb136",
+      "correction_partielle": true,
+      "titre": "Devoir de Maison N°1 avec correction partielle - Math - Bac Mathématiques (2014-2015) - Saidani Moez",
+      "notions": "Fonction réciproque, dérivabilité, variations, contraction, suites, isométries, rotations, équations complexes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10528584052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10528584052/10528584052.pdf?t=1798703324",
+      "source_sha256": "90cdef866c9f58f1412c856b1197b7103c25c656faf0c641056525bd13f66379",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Technique (2017-2018) - Bouzid Mallek",
+      "notions": "Nombres complexes, dérivation, convexité, fonctions réciproques, limites, plans et distances dans l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
+    },
+    {
+      "id": "10528584952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10528584952/10528584952.pdf?t=1798703333",
+      "source_sha256": "d34faa1ba99a0a251aa6382686f702ea27db4764571c921f01abc5041e8ddc8e",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences et Technique (2017-2018) - Loukil Mohamed",
+      "notions": "Produit vectoriel, tétraèdre, distances, suites, logarithme, dérivation, asymptotes et primitives",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
     }
   ]
 }
