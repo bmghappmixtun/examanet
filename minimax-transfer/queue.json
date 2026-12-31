@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1367,
+  "total": 1370,
   "documents": [
     {
       "id": "3388511552",
@@ -13912,6 +13912,40 @@
       "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences et Technique (2017-2018) - Loukil Mohamed",
       "notions": "Produit vectoriel, tétraèdre, distances, suites, logarithme, dérivation, asymptotes et primitives",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
+    },
+    {
+      "id": "6510870652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510870652/6510870652.pdf?t=1798703404",
+      "source_sha256": "fe15a3295e6c7273c7554584efef6c9420f59478c7dcc70c0d262d2625ccbb6e",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction et errata - Math - Bac Mathématiques (2011-2012) - Hafsi Salem",
+      "notions": "Coniques, similitudes, congruences, Bézout, logarithme, primitive intégrale, limites et variations",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/",
+      "existing_duplicate_devoirat_id": "6510870752",
+      "matching_note": "Même sujet vérifié ; éviter le double traitement Examanet."
+    },
+    {
+      "id": "6510870852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510870852/6510870852.pdf?t=1798703413",
+      "source_sha256": "0ab13619032e80c9c43173ad087837e08500e46c70a172a5908cf437bfbb0b58",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction et errata - Math - Bac Mathématiques (2011-2012) - Hafsi Salem",
+      "notions": "Coniques, similitudes, congruences, Bézout, logarithme, primitive intégrale, limites et variations",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/",
+      "existing_duplicate_devoirat_id": "6510870752",
+      "matching_note": "Même sujet vérifié ; éviter le double traitement Examanet."
+    },
+    {
+      "id": "6510871152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510871152/6510871152.pdf?t=1798703422",
+      "source_sha256": "7888c54f0b41b4bb48f7d8d880c39b1d3069ef75d84bb94dd388a3c44cc991a7",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction et errata - Math - Bac Mathématiques (2012-2013) - Raoudha Abdesslem",
+      "notions": "Géométrie dans l’espace, similitudes directes et indirectes, ellipse, volumes, logarithme, suites, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
     }
   ]
 }
