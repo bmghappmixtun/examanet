@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1355,
+  "total": 1356,
   "documents": [
     {
       "id": "3388511552",
@@ -13786,6 +13786,16 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
       "existing_duplicate_devoirat_id": "9823115452",
       "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9914295052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9914295052/9914295052.pdf?t=1798702648",
+      "source_sha256": "dc835e1dd184048ad9f222cea6ac883eb07d3faabd0f64ca6e1783382c5334fc",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Math - Exponentielle et logarithme - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, logarithme, limites, dérivées, variations, tangentes, suites d’intégrales et calcul d’aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
