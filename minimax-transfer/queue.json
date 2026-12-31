@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1314,
+  "total": 1317,
   "documents": [
     {
       "id": "3388511552",
@@ -13323,6 +13323,38 @@
       "notions": "Exponentielle, asymptotes, probabilités conditionnelles, loi binomiale et exponentielle, sommes harmoniques, continuité et dérivation",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
       "existing_duplicate_devoirat_id": "9617811852",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "6510868152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510868152/6510868152.pdf?t=1798701676",
+      "source_sha256": "ac2a62e7709b80d0f82721d425c02c5e5094858be8b56e6e449db02a46077ff7",
+      "correction_partielle": false,
+      "titre": "Sujet de révision avec correction - Math - Bac Mathématiques et Sciences (2010-2011) - Youssef Boulila",
+      "notions": "Géométrie de l’espace, sphère, tangence, exponentielle, étude de fonctions, intégrales, aires et volumes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510870752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510870752/6510870752.pdf?t=1798701683",
+      "source_sha256": "925f54c0494c36eead990cce4ea55a4d5fd59370558859fb9e04d7ea3852519e",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2011-2012) - Hafsi Salem",
+      "notions": "Coniques, similitudes, congruences, Bézout, logarithme, primitive intégrale, asymptotes et variations",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510871052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510871052/6510871052.pdf?t=1798701691",
+      "source_sha256": "4868852515f16bc711501f418893ebf4606dc1e18ba85129d8b3c977f9ae8eb3",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2011-2012) - Hafsi Salem",
+      "notions": "Coniques, similitudes, congruences, Bézout, logarithme, primitive intégrale, asymptotes et variations",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/",
+      "existing_duplicate_devoirat_id": "6510870752",
       "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
     }
   ]
