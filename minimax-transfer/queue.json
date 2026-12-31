@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1350,
+  "total": 1351,
   "documents": [
     {
       "id": "3388511552",
@@ -13728,6 +13728,16 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
       "existing_duplicate_devoirat_id": "9823116052",
       "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9823120952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823120952/9823120952.pdf?t=1798702470",
+      "source_sha256": "6ebd4e9041d985d8296c0d06ce970806233a4b7727d6491fbf2a37e264e9f1b1",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Probabilités - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Probabilités, arbres, tirages, variables aléatoires, loi binomiale et exponentielle, indépendance, géométrie de l’espace (approfondissement)",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
