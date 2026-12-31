@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "total": 1340,
+  "total": 1344,
   "documents": [
     {
       "id": "3388511552",
@@ -13620,6 +13620,48 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
       "existing_duplicate_devoirat_id": "9357319252",
       "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9662277652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9662277652/9662277652.canonical.pdf?t=1798702256",
+      "source_sha256": "4327e8fa7ff3aa698f551a428d24da8cc900988fad75e3d397710dad71a7e5bb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Math - Suites - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, suites adjacentes, limites, récurrence, points fixes, suites auxiliaires et seuils",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/",
+      "existing_duplicate_devoirat_id": "9662277052",
+      "matching_note": "Même sujet vérifié. Vérifier un seul homologue Examanet et éviter deux traitements du même contenu."
+    },
+    {
+      "id": "9727976752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9727976752/9727976752.pdf?t=1798702267",
+      "source_sha256": "8778b1851519dac5c5a1d90734292105b1637dfcd37530b6afa780bfa6235633",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Math - Fonction logarithme - Bac Informatique (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Logarithme, dérivation, suites adjacentes, limites, asymptotes, tangentes, intégration et calcul d’aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "6510870452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510870452/6510870452.pdf?t=1798702281",
+      "source_sha256": "28f5625753258dadcf3aa4c63d74c21066ccfe1030c161053163e4fcb6d95fa3",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Mathématiques (2012-2013) - Nebti Khaled",
+      "notions": "Arithmétique, Bézout, similitudes planes, exponentielle, réciproque, intégrales, suites de racines",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510871252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510871252/6510871252.pdf?t=1798702290",
+      "source_sha256": "d98d2219d24a2e6a04f8cf54f546ee857765358cdd576c722e24533296df2f8a",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2012-2013) - Mongi Oueslati",
+      "notions": "Intégrales, similitudes, logarithme, suites de racines, hyperbole, ellipse, aires",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
     }
   ]
 }
