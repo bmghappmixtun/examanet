@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:26:47.497Z",
-  "total": 1758,
+  "date": "2027-01-01T07:28:09.474Z",
+  "total": 1760,
   "documents": [
     {
       "id": "3388511552",
@@ -17858,6 +17858,26 @@
       "titre": "Série d’exercices N°2 avec correction - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
       "notions": "Probabilités conditionnelles, indépendance, arbres, tirages sans remise, loi binomiale, seuils et espérance",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "11329410052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410052/11329410052.pdf?t=1798788450",
+      "source_sha256": "2e004ab6472a262c28857f3134a509b15acbf154365632e5463ad497d5e50f97",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et précisions - Math - Nombres complexes - Bac Technique (2024-2025) - Fatnassi Bechir",
+      "notions": "Nombres complexes, forme trigonométrique, losange, arguments, transformation et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329410152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410152/11329410152.pdf?t=1798788457",
+      "source_sha256": "6303edfdaca4ec49ff6da70028c3087a88fad7adbe8fcdd7129a9b405afab18d",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et errata - Math - Continuité, dérivabilité et bijections - Bac Technique (2024-2025) - Fatnassi Bechir",
+      "notions": "Continuité, dérivabilité latérale, demi-tangentes, variations, bijections et fonctions réciproques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
     }
   ]
 }
