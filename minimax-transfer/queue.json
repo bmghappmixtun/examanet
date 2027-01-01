@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T06:53:01.126Z",
-  "total": 1709,
+  "date": "2027-01-01T06:55:40.059Z",
+  "total": 1712,
   "documents": [
     {
       "id": "3388511552",
@@ -17368,6 +17368,36 @@
       "titre": "Série d’exercices N°7 avec correction et errata - Math - Probabilités - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
       "notions": "Dénombrement, tirages simultanés, loi discrète, espérance, variance, écart type, seuil de probabilité.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "10574287352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574287352/10574287352.pdf?t=1798786418",
+      "source_sha256": "2d0e5b2a9279af9f10884144e8eac3e8bca80d3e270cd3ed997d9ad1499ddfa3",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°4 avec correction et errata - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Divisibilité, Bézout, congruences, Fermat, logarithme, dérivation, fonction réciproque, intégrales, suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10382289252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10382289252/10382289252.pdf?t=1798786435",
+      "source_sha256": "dfce03f340f38c329f5752b4bb8b3aa7296174dfc171093428c7f7cccafda859",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Dérivation - Bac Sciences (2017-2018) - Oueslati Aymen",
+      "notions": "Continuité, dérivabilité, tangentes, variations, théorème des valeurs intermédiaires, bijections, racines et signes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10547300752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10547300752/10547300752.pdf?t=1798786447",
+      "source_sha256": "638f9d27d3107e12659f388596bb6d335ea7d1ace8fc9fa7b3efee6031724690",
+      "correction_partielle": true,
+      "titre": "Série d’exercices n°2 avec correction partielle - Intégration - Bac Sciences (2017-2018) - Oueslati Aymen",
+      "notions": "Intégrales à borne variable, accroissements finis, intégration par parties, suites intégrales, encadrement et limite",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
