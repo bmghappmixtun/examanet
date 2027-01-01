@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:30:00.041Z",
-  "total": 1762,
+  "date": "2027-01-01T07:31:09.753Z",
+  "total": 1763,
   "documents": [
     {
       "id": "3388511552",
@@ -17898,6 +17898,16 @@
       "titre": "Série d’exercices n°10 corrigée - Arithmétique - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
       "notions": "Congruences, systèmes de congruences, divisibilité, équations diophantiennes, récurrence et derniers chiffres d’une suite.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "9708408552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9708408552/9708408552.pdf?t=1798788638",
+      "source_sha256": "9c868038e2be130882507aeed1b86f172ac419278ae0d1f37ef2aa43449cb000",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Statistiques et ajustements - Bac (2015-2016) - Hafedh Elhouichet",
+      "notions": "Statistiques à deux variables, nuages de points, corrélation, régression, ajustements affine et exponentiel, prévisions et moyennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
