@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:43:09.516Z",
-  "total": 1527,
+  "date": "2027-01-01T04:51:32.885Z",
+  "total": 1533,
   "documents": [
     {
       "id": "3388511552",
@@ -15538,6 +15538,74 @@
       "titre": "Série d’exercices N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Oueslati Aymen",
       "notions": "Nombres complexes, formes algébriques, lieux géométriques, cercles, puissances, arguments et fractions complexes",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9859964552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859964552/9859964552.pdf?t=1798778858",
+      "source_sha256": "1101b24e7cf5c6f4aa490d22c5fa39370278e23d63d479c7c71cbb8411985d80",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Probabilités - Bac Toutes Sections (2016-2017) - Khaled Bechir",
+      "notions": "Dénombrement, probabilités conditionnelles, loi binomiale, loi exponentielle, espérance et variance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/",
+      "existing_duplicate_devoirat_id": "9859966452",
+      "matching_note": "Homologue exact déjà présent sur Devoirat ; vérifier correspondance Examanet sans créer de doublon."
+    },
+    {
+      "id": "10607426852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10607426852/10607426852.pdf?t=1798778874",
+      "source_sha256": "f54d96baf280f16b3aa0483e235d4d649e6d195a66dcd4099bf723f35489a903",
+      "correction_partielle": false,
+      "titre": "Fiche de révision avec correction - Nombres complexes - Bac Toutes Sections (2017-2018) - Hani Sayhi",
+      "notions": "Formes algébrique, trigonométrique, exponentielle, arguments, vecteurs, racines carrées et n-ièmes, équations du second degré",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/",
+      "existing_duplicate_devoirat_id": "10607396752",
+      "matching_note": "Homologue exact déjà présent sur Devoirat ; vérifier correspondance Examanet sans créer de doublon."
+    },
+    {
+      "id": "11329259352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329259352/11329259352.pdf?t=1798779027",
+      "source_sha256": "b98230e78c14c32e0361c6477f29eed0c2f4296cf7bd11e26cfae963922ef983",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction de l’enseignant et errata - Graphes - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Graphes, degrés, chaînes eulériennes, coloration, matrice d’adjacence, diamètre, algorithme de Dijkstra",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329259452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329259452/11329259452.pdf?t=1798779036",
+      "source_sha256": "b98230e78c14c32e0361c6477f29eed0c2f4296cf7bd11e26cfae963922ef983",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction de l’enseignant et errata - Graphes - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Graphes, degrés, chaînes eulériennes, coloration, matrice d’adjacence, diamètre, algorithme de Dijkstra",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "11329259352",
+      "matching_note": "Homologue exact déjà présent sur Devoirat ; vérifier correspondance Examanet sans créer de doublon."
+    },
+    {
+      "id": "11329259752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329259752/11329259752.pdf?t=1798779047",
+      "source_sha256": "14ee4b3b31e58dedaa2aa0d6c9e763a4905708afd2895bff863005e9dc089b81",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction de l’enseignant et errata - Probabilités - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Tirages sans remise, probabilités conditionnelles, loi de probabilité, espérance, variance, écart type",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329260452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329260452/11329260452.pdf?t=1798779055",
+      "source_sha256": "964a8d8435e53ee4f372fdc2873739fcd6e9284c30cc26c0db10d3d777d5d6e2",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction de l’enseignant et errata - Matrices - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Opérations matricielles, déterminants, inverses, identité matricielle",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "11329259652",
+      "matching_note": "Homologue exact déjà présent sur Devoirat ; vérifier correspondance Examanet sans créer de doublon."
     }
   ]
 }
