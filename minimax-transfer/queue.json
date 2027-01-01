@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:13:11.340Z",
-  "total": 1566,
+  "date": "2027-01-01T05:13:53.479Z",
+  "total": 1568,
   "documents": [
     {
       "id": "3388511552",
@@ -15936,6 +15936,26 @@
       "titre": "Bac blanc avec correction - Math - Bac Sciences expérimentales (2019-2020) - Afli Ezzeddine",
       "notions": "Nombres complexes, géométrie, probabilités conditionnelles, fonction exponentielle, statistiques et régression",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9667041152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9667041152/9667041152.pdf?t=1798780299",
+      "source_sha256": "c99bfc7033db3935b20f07e75534d762a6e1b0411288b058349cb547886b4862",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Dérivation - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Dérivation, produit, quotient, racines, variations, extrema, lecture graphique, tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9674396352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674396352/9674396352.pdf?t=1798780310",
+      "source_sha256": "6ac54de0ea470b6a73a835d574834daf8fcef782a6d7b35df7a84adbed821a33",
+      "correction_partielle": false,
+      "titre": "Série corrigée de révision - Lois de probabilités continues, avec errata - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Lois uniforme et exponentielle, durée de vie, conditionnement, densité, espérance et loi binomiale",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
