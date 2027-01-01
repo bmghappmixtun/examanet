@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:19:02.904Z",
-  "total": 1831,
+  "date": "2027-01-01T08:20:57.584Z",
+  "total": 1836,
   "documents": [
     {
       "id": "3388511552",
@@ -18588,6 +18588,56 @@
       "titre": "Série d’exercices n°1 avec correction et errata - Théorème des valeurs intermédiaires - Bac Technique (2024-2025) - Bechir Fatnassi",
       "notions": "Continuité, dérivabilité, variations, théorème des valeurs intermédiaires, racine unique, signes et encadrement.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9609086052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9609086052/9609086052.pdf?t=1798791574",
+      "source_sha256": "4666e4f651658b445aea6749c72086fb08074799a08f19d26b4a4fdc80a08b3a",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle - Géométrie dans l’espace - Bac Sciences (2014-2015) - Ali Belhajamara",
+      "notions": "Géométrie dans l’espace, plans, droites, sphères, sections planes, produit vectoriel, produit mixte, volumes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "11329412252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329412252/11329412252.pdf?t=1798791596",
+      "source_sha256": "0bb18ac697e0690d4b20ef37efef36949f3305aafc27cb22ab7990d1fb4baf6f",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction et errata - Bijections et réciproques - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Bijection, domaine de définition, fonctions réciproques, dérivabilité latérale, variations et tangentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329412152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329412152/11329412152.pdf?t=1798791607",
+      "source_sha256": "a3b82ef0eb3cb9adf416c1c238a0130beacefcf2988f7b0fe3a79dbd8a6f0113",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction et errata - Nombres complexes - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Équations complexes, formes trigonométriques, produits, triangle rectangle, cercle, paramètre et parallélogramme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "10903176852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10903176852/10903176852.pdf?t=1798791630",
+      "source_sha256": "4abff5336a27f0b03cf46bde5995420665ffb3fcbaded8d49961143f74c408c7",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction et errata - Bac Sciences expérimentales (2019-2020) - A. E. Maayoufi",
+      "notions": "Limites, suites, continuité, TVI, nombres complexes, tangence, équations complexes et sommes géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10903224652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10903224652/10903224652.pdf?t=1798791638",
+      "source_sha256": "2ffc44b0d3e2388db2bebaf678a7772bf42ad2b1041d5eb20d6a7bde7965cd09",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle et errata - Bac Sciences expérimentales (2019-2020) - Maayoufi",
+      "notions": "Équations complexes, triangle rectangle, suite complexe, continuité, branche infinie, TVI, polynôme et somme de suite",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
