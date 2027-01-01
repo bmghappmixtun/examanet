@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:13:53.479Z",
-  "total": 1568,
+  "date": "2027-01-01T05:16:18.181Z",
+  "total": 1572,
   "documents": [
     {
       "id": "3388511552",
@@ -15956,6 +15956,46 @@
       "titre": "Série corrigée de révision - Lois de probabilités continues, avec errata - Bac (2015-2016) - Chaouki Bouzouraa",
       "notions": "Lois uniforme et exponentielle, durée de vie, conditionnement, densité, espérance et loi binomiale",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "11278128652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11278128652/11278128652.pdf?t=1798780492",
+      "source_sha256": "64a1ccee3233f8d834f73f753e28e4e7c9f198b0a01fc930fdc80c90ee9e6d7b",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Sciences expérimentales (2022-2023) - Douma Ali, Gari Habib et collectif",
+      "notions": "Probabilités, lois binomiale et exponentielle, régression exponentielle, logarithme, intégrales, étude des fonctions et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11281527852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11281527852/11281527852.pdf?t=1798780500",
+      "source_sha256": "785d5e6e3753722f2627b587c4a0155ffa076bea5cca44d33237ad7739d5f955",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Sciences expérimentales (2023-2024) - Gari Habib, Debbabi Mohamed et Douma Ali",
+      "notions": "Équations différentielles, probabilités conditionnelles, modèles statistiques, logarithme, intégrales et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11358291652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358291652/11358291652.pdf?t=1798780532",
+      "source_sha256": "0ca5ca427189901dcc9ae84971910632fcfda258f18705a9f551f106a64796f7",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Sciences expérimentales (2025-2026) - Ouerghi Chokri",
+      "notions": "Régression, probabilités, loi exponentielle, équations différentielles, fonctions réciproques, intégrales, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11358374952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358374952/11358374952.pdf?t=1798780553",
+      "source_sha256": "510ebb32f86b9f96fb0fc6ea1cf749ce6dd4e7d1d70c8f934757bec80f9dbce4",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°1 avec correction partielle et réserves - Intégrales - Bac Sciences expérimentales (2026-2027) - Arayssi Mohamed Ali",
+      "notions": "Primitives, intégration par parties, fonctions définies par intégrales, suites intégrales, aires et volumes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
     }
   ]
 }
