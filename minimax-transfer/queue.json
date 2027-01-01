@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:08:31.326Z",
-  "total": 1811,
+  "date": "2027-01-01T08:13:05.977Z",
+  "total": 1819,
   "documents": [
     {
       "id": "3388511552",
@@ -18388,6 +18388,86 @@
       "titre": "Série d’exercices avec correction et compléments - Isométries : déplacements et antidéplacements - Bac Mathématiques (2009-2010) - A. Laataoui",
       "notions": "Rotations, symétries, compositions, symétrie glissante, barycentre, constructions géométriques",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "3588226952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3588226952/3588226952.pdf?t=1798790990",
+      "source_sha256": "1ca2c8ced380c8ba8883911ce64e2646e50c809ad1a64edda40e1d8924481cdb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Fonctions réciproques - Bac Sciences (2010-2011) - Lotfi",
+      "notions": "Fonctions réciproques, bijections, composition, dérivées, asymptotes, symétrie et cotangente",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10529387952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10529387952/10529387952.pdf?t=1798790999",
+      "source_sha256": "8f743757fee7716982862c85b77aea6df973b71f29a1fb14e3a0eb40d66df93a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Probabilités - Bac Toutes Sections (2014-2015) - Youssef Boulila",
+      "notions": "Probabilités conditionnelles, indépendance, arbres, variables aléatoires, lois binomiales, espérance et variance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10564708852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10564708852/10564708852.pdf?t=1798791006",
+      "source_sha256": "a6d6815eb009b9ac641fcfab15a3c6e4b56a8ecc01e232684383d83bd12ef43f",
+      "correction_partielle": false,
+      "titre": "Série de 150 QCM avec correction - Logarithme, exponentielle, probabilités - Bac Toutes Sections (2014-2015) - Y. Boulila",
+      "notions": "Logarithme, exponentielle, dérivées, limites, équations, dénombrement, probabilités conditionnelles, loi binomiale, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9572536052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572536052/9572536052.pdf?t=1798791036",
+      "source_sha256": "fec09b92d606c8d9ae64c54d69d91cb668671d9b0b259c6cb7f63e9f54018359",
+      "correction_partielle": true,
+      "titre": "Corrigé enseignant avec errata et réserves - Synthèse n°2 - Bac Sciences expérimentales (2011-2012) - Abderrazek Mhamdi",
+      "notions": "Logarithme, dérivation, asymptotes, intégration par parties, plans et sphère ; sujet original absent.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10851043052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10851043052/10851043052.pdf?t=1798791052",
+      "source_sha256": "be211e697aac443095dbfd5318014c576276a2ba9f89ad048115a5a8f7de8a39",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°3 avec correction - Bac Sciences expérimentales (2017-2018) - Tarek Meddeb",
+      "notions": "Logarithme, exponentielle, équations différentielles, réciproque, intégrales, statistiques, loi exponentielle, loi binomiale",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10647215252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10647215252/10647215252.pdf?t=1798791137",
+      "source_sha256": "7244c210d67fd68f569254514b5e8efa60083ee8b8b298b657208ececfc924bd",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Ahmed Tlich",
+      "notions": "Nombres complexes, carré, triangle équilatéral, suites adjacentes, continuité, TVI, lecture graphique, suite rationnelle et somme géométrique",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11329410752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410752/11329410752.pdf?t=1798791157",
+      "source_sha256": "16246f2d2d646a378a8e9fdef86151fcf45480ee24b78877a93d573952dffe38",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Équations et inéquations logarithmiques - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Logarithmes, domaines de définition, équations, inéquations, valeur absolue, factorisation et substitution.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329410852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410852/11329410852.pdf?t=1798791163",
+      "source_sha256": "ec0f7094c4bedf54ac29b1e094f42980d4dffdb296a979e88c0d7eafbdc1eb82",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et compléments - Probabilités - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Combinaisons, urnes, probabilités conditionnelles, arbre pondéré, loi binomiale, espérance, variance et premier succès.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
     }
   ]
 }
