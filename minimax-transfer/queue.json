@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:27:06.997Z",
-  "total": 1498,
+  "date": "2027-01-01T04:30:50.246Z",
+  "total": 1502,
   "documents": [
     {
       "id": "3388511552",
@@ -15248,6 +15248,46 @@
       "titre": "Série avec correction - Étude de fonctions - Bac Économie-Gestion (2013-2014) - Khammour Khalil",
       "notions": "Lecture graphique, asymptotes, variations, bijections, fonctions réciproques, symétrie, tangente, primitives",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9414726652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414726652/9414726652.pdf?t=1798777759",
+      "source_sha256": "4a8034ea8d5ee8f431ddf651e1ae50911c9bb4a87a40b070d845c40ad91dd524",
+      "correction_partielle": false,
+      "titre": "Cours et exercices corrigés - Raisonnement par récurrence - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Initialisation, hérédité, inégalités, suites affines, divisibilité et somme par récurrence",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9423715452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423715452/9423715452.pdf?t=1798777776",
+      "source_sha256": "740fe8f4d4bc34ea6961812bf6ab54453786706f06c0b422d3023c2f236fa6ac",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Fonctions logarithme et exponentielle (2) - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Exponentielle, logarithme, fonctions par morceaux, asymptotes, bijections, réciproques et suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9823126652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823126652/9823126652.pdf?t=1798777786",
+      "source_sha256": "0d75b93dad5891d30c557ab0b9b34a212744f79e9a790c9ed55e405d55f90cb8",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Géométrie dans l’espace - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Produit vectoriel, plans, droites, tétraèdres, volumes, sphères, tangence, projection orthogonale, distance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9823127752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823127752/9823127752.pdf?t=1798777796",
+      "source_sha256": "0d131507c8cfcbc40be1417ba2bf49f1cae0b1092c6e70dc1925f4fa4746760e",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Géométrie dans l’espace II - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Produit scalaire et vectoriel, plans et droites, projections, distances, tétraèdres, sphères, sections et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
     }
   ]
 }
