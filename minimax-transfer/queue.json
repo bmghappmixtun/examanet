@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:51:32.885Z",
-  "total": 1533,
+  "date": "2027-01-01T04:57:59.990Z",
+  "total": 1543,
   "documents": [
     {
       "id": "3388511552",
@@ -15606,6 +15606,106 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
       "existing_duplicate_devoirat_id": "11329259652",
       "matching_note": "Homologue exact déjà présent sur Devoirat ; vérifier correspondance Examanet sans créer de doublon."
+    },
+    {
+      "id": "10574108552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574108552/10574108552.pdf?t=1798779150",
+      "source_sha256": "adba23fb0d8096377d453f623dbca6d15c1cbee142c5b7d594ed27e5245d6d92",
+      "correction_partielle": false,
+      "titre": "Série de révision N°7 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Probabilités, nombres complexes, sphères et plans, logarithmes, intégrales et calcul d’aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9966536652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9966536652/9966536652.pdf?t=1798779223",
+      "source_sha256": "7d7577d670f8af47350a1e292f1ad37cffa0efe3cb3bad1180d1ce9bc1cbbc2d",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Arfaoui Khaled",
+      "notions": "Probabilités, loi binomiale et exponentielle, équations différentielles, régression, fonction exponentielle, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9966537052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9966537052/9966537052.pdf?t=1798779223",
+      "source_sha256": "c365c05b81a2d88fe1e7cd02fc26773a38c97de74835a6a55fc6975f20398598",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Tlili M. B.",
+      "notions": "Vrai-faux, sphère, plan, probabilités conditionnelles, lois binomiale et exponentielle, fonctions, aire et volume de révolution",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9966537252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9966537252/9966537252.pdf?t=1798779249",
+      "source_sha256": "0a01fa676f666834ee206ac397e1c1256b51919e2bc900c25e32f1d85f838da8",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 Lycée pilote avec correction - Math - Bac Sciences expérimentales (2016-2017) - Rezgui Adel",
+      "notions": "Suites intégrales, fonction réciproque, aires, probabilités, loi exponentielle, régression linéaire, équations différentielles",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11270554452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11270554452/11270554452.pdf?t=1798779306",
+      "source_sha256": "32cff66cd0c48338e3536516a42db030b617fe0fe8ed3bad9b7ae16668bf41f3",
+      "correction_partielle": false,
+      "titre": "Exercice N°9 avec correction et complément - Math - Suites - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Suite récurrente, raisonnement par récurrence, monotonie, point fixe, convergence et logarithme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11270554552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11270554552/11270554552.pdf?t=1798779315",
+      "source_sha256": "5006ffc298c2be9778da9a47d399ba9b8731ed9aee167fbd9bec84377a2ed5bc",
+      "correction_partielle": false,
+      "titre": "Exercice N°13′ avec correction et errata - Math - Sphère - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Droite et plans perpendiculaires, sections de sphère, centre, rayon, projections orthogonales, équation cartésienne.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11270554752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11270554752/11270554752.pdf?t=1798779323",
+      "source_sha256": "904a85d9c3199d8d92d12af9001ef3be525a17da313ad9a3b1b3a03efb2b91bc",
+      "correction_partielle": false,
+      "titre": "Exercice N°13 avec correction et errata - Math - Sphère et plans - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Sphère de diamètre, tangence, plans perpendiculaires, distance, projection orthogonale et intersection sphère-plan.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11274207152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11274207152/11274207152.pdf?t=1798779332",
+      "source_sha256": "4df2bb63e704a6bc760057300540786bfa94d6c205657bb10e84a01641f112b3",
+      "correction_partielle": true,
+      "titre": "Exercice N°6 avec correction partielle et errata - Math - Loi exponentielle - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Loi exponentielle, durée de vie, absence de mémoire, loi binomiale, événements complémentaires et seuil probabiliste.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "9356796852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9356796852/9356796852.pdf?t=1798779371",
+      "source_sha256": "810c9ed798dc78b302442e1ef67b7680b31af2d970d81213d12764afb1457883",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2013-2014) - Ben Hmidene Tarak",
+      "notions": "Limites, fonction réciproque, similitudes, hyperbole, logarithme, variations et courbes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10314457552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10314457552/10314457552.pdf?t=1798779425",
+      "source_sha256": "a903b1d7973ec85bd0cdee492b311895e541385e298a2f1bb139be01e2a980d4",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°2 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Oueslati Aymen",
+      "notions": "Nombres complexes, équations, racines carrées, formes exponentielles, lieux géométriques et triangles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
