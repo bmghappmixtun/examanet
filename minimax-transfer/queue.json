@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:14:25.781Z",
-  "total": 1822,
+  "date": "2027-01-01T08:19:02.904Z",
+  "total": 1831,
   "documents": [
     {
       "id": "3388511552",
@@ -18498,6 +18498,96 @@
       "titre": "Série d’exercices n°4 avec correction partielle - Géométrie dans l’espace - Bac Sciences (2015-2016) - Salah Mabrouki",
       "notions": "Géométrie dans l’espace, droites, plans, sphères, sections planes, produit vectoriel, produit mixte, volumes",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9708408052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9708408052/9708408052.pdf?t=1798791370",
+      "source_sha256": "85f7b75bba340b1a8c11b4cfe84d7dd312bb65fcac99d8bf1d848030af485bed",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Statistiques et ajustements - Bac (2015-2016) - Hafedh Elhouichet",
+      "notions": "Statistiques à deux variables, nuages de points, corrélation, régression, ajustements affine et exponentiel, prévisions et moyennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "11329410952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410952/11329410952.pdf?t=1798791395",
+      "source_sha256": "95387453c0fefbc7a2cc21a0ba1e65ef7c0b4a6e20b25929dc5b72b6839d4952",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Sphères - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Sphère, sections planes, équation cartésienne, tangence, plans perpendiculaires et projection orthogonale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329412552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329412552/11329412552.pdf?t=1798791403",
+      "source_sha256": "de751bb83b95680cf12ef2e66d8084540733ac9b946df288cf5ab3f8c3848077",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Statistiques - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Nuages de points, moyenne, variance, covariance, corrélation, moindres carrés, régression inverse et méthode de Mayer.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "10899686452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10899686452/10899686452.pdf?t=1798791429",
+      "source_sha256": "caedb43bc627c21419691c452ef73f71b2672f62aef806c8b6c1c66eea57faba",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Bac Sciences expérimentales (2019-2020) - Nader El Fekih",
+      "notions": "Suite complexe, construction au compas, Pythagore, transformation z→−4/z, continuité, asymptote, TVI, lecture graphique",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10903176952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10903176952/10903176952.pdf?t=1798791438",
+      "source_sha256": "9c73ed83d20027092ec4f6e4c601b391eedfc85ce5810cf3de486eeeff35bb16",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction et errata - Bac Sciences expérimentales (2019-2020) - Bechir Barhoumi",
+      "notions": "Limites, asymptote, dérivabilité, fonction radicale, médiatrice, arguments complexes, parallélogramme, losange et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "3401948452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401948452/3401948452.pdf?t=1798791473",
+      "source_sha256": "ec2cae2bec46b1017687d1d1f695ead734de4ef64c4ad86c0afea74090f9141c",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et compléments - Suites réelles (1) - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Suites récurrentes, suites géométriques, monotones et adjacentes, limites, contre-exemples, somme géométrique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "3401948652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401948652/3401948652.pdf?t=1798791482",
+      "source_sha256": "f723e5ee812bebd6691a01f8d6311b78ae6242b05c1abcdfad5ddb1d0ac17271",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et compléments - Suites réelles (2) - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Suites récurrentes et adjacentes, encadrement, récurrence, sommes télescopiques, factorielles, somme trigonométrique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "11329412452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329412452/11329412452.pdf?t=1798791508",
+      "source_sha256": "935ab97c9cf7113e93beb12bc9db70e4e4ed6d66cab075893d04faba47fb9efb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Suites - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Suites récurrentes, monotonie, convergence, point fixe, suites auxiliaires géométriques et arithmétiques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329412352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329412352/11329412352.pdf?t=1798791517",
+      "source_sha256": "5bdbfa7fe8e7b9dd4ecfa27afbf11ae6e5deed7adabdb318561bcac80ca248d4",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Théorème des valeurs intermédiaires - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Continuité, dérivabilité, variations, théorème des valeurs intermédiaires, racine unique, signes et encadrement.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
     }
   ]
 }
