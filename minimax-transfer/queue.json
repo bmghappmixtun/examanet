@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:38:01.973Z",
-  "total": 1517,
+  "date": "2027-01-01T04:43:09.516Z",
+  "total": 1527,
   "documents": [
     {
       "id": "3388511552",
@@ -15438,6 +15438,106 @@
       "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2016-2017) - Kaddour Abdelhamid",
       "notions": "Intégrales, limites, parabole, tangente, logarithme, suites, congruences, équations diophantiennes, similitudes directes et indirectes",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9914288952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9914288952/9914288952.pdf?t=1798778338",
+      "source_sha256": "dc835e1dd184048ad9f222cea6ac883eb07d3faabd0f64ca6e1783382c5334fc",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Math - Exponentielle et logarithme - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, logarithme, limites, dérivées, variations, tangentes, suites d’intégrales et calcul d’aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9788819352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9788819352/9788819352.pdf?t=1798778346",
+      "source_sha256": "e0a5ade8dc2da05a09613707e63e88a65ccdf850dbace2a3b38440177acb5115",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°6 avec correction - Étude de fonctions - Bac Toutes Sections (2016-2017) - Med Migha",
+      "notions": "Continuité, dérivabilité au raccord, asymptotes, variations, maximum, limites et convergence de suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9617226052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617226052/9617226052.pdf?t=1798778353",
+      "source_sha256": "1d88687f3a866be1d7389d2842ede17b7678bf8c26ac88659cb9d399837b2963",
+      "correction_partielle": true,
+      "titre": "Série de révision N°18 avec correction partielle - Suites et géométrie de l’espace - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, méthode de Héron, convergence, géométrie de l’espace, losange, plan tangent à une sphère, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "11329259152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329259152/11329259152.pdf?t=1798778390",
+      "source_sha256": "ba4fb0540b68a3881cc53d99d3d8675eb89c846d4d6d4079a8dbc26fbcb7ba50",
+      "correction_partielle": false,
+      "titre": "Série avec correction de l’enseignant et errata - Bijections et fonctions réciproques - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Bijections, fonctions réciproques, dérivation, domaine, tangentes, symétrie graphique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329259652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329259652/11329259652.pdf?t=1798778399",
+      "source_sha256": "964a8d8435e53ee4f372fdc2873739fcd6e9284c30cc26c0db10d3d777d5d6e2",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction de l’enseignant et errata - Matrices - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Opérations matricielles, déterminants, inverses, identité matricielle",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329259952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329259952/11329259952.pdf?t=1798778409",
+      "source_sha256": "b8cbccf3fc011876acdc575fc8c354283893e5f5e64bc1b78e7aa5494836fb51",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction de l’enseignant et errata - Théorème des valeurs intermédiaires - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Continuité, théorème des valeurs intermédiaires, étude de fonctions, dérivation, demi-tangente",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10574108052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574108052/10574108052.pdf?t=1798778437",
+      "source_sha256": "351e1f6bcff27d1c60897acbe26401f96d6f38de855c2d3d3929cba7936c6fa3",
+      "correction_partielle": true,
+      "titre": "Série de révision N°5 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Nombres complexes, suites récurrentes, sphères et plans, logarithmes, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574108352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574108352/10574108352.pdf?t=1798778446",
+      "source_sha256": "ead012aede996c0edf55d276fc46abc7734ce69b1fd1ad0d46184904c3de46f7",
+      "correction_partielle": false,
+      "titre": "Série de révision N°6 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Nombres complexes, géométrie plane, probabilités conditionnelles, ajustements statistiques, fonction logistique, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10578274452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10578274452/10578274452.pdf?t=1798778508",
+      "source_sha256": "8af6da8454dadfb956c67f16e84b41fd4d2c41cce531bdc68edec1ccf7837b06",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Salem Zitoun",
+      "notions": "Arithmétique, tétraèdres, sphères, binomiale, exponentielle, régression, équations différentielles, intégrales et suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10314455952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10314455952/10314455952.pdf?t=1798778558",
+      "source_sha256": "a2f16aa09738f70d6b783799c0b6d8234fe1a05652125b4ff2033aa5bd916cfc",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Oueslati Aymen",
+      "notions": "Nombres complexes, formes algébriques, lieux géométriques, cercles, puissances, arguments et fractions complexes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
