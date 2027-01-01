@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:04:28.029Z",
-  "total": 1721,
+  "date": "2027-01-01T07:06:20.698Z",
+  "total": 1725,
   "documents": [
     {
       "id": "3388511552",
@@ -17487,6 +17487,46 @@
       "correction_partielle": false,
       "titre": "Série d’exercices N°4 avec correction et errata - Math - Logarithme et exponentielle - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
       "notions": "Fonction par morceaux, demi-tangentes, variations, asymptotes, réciproque, primitives et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "10607426652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10607426652/10607426652.pdf?t=1798787112",
+      "source_sha256": "f54d96baf280f16b3aa0483e235d4d649e6d195a66dcd4099bf723f35489a903",
+      "correction_partielle": false,
+      "titre": "Fiche de révision avec correction - Nombres complexes - Bac Toutes Sections (2017-2018) - Hani Sayhi",
+      "notions": "Formes algébrique, trigonométrique, exponentielle, arguments, vecteurs, racines carrées et n-ièmes, équations du second degré",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9859963452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859963452/9859963452.pdf?t=1798787121",
+      "source_sha256": "1101b24e7cf5c6f4aa490d22c5fa39370278e23d63d479c7c71cbb8411985d80",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Probabilités - Bac Toutes Sections (2016-2017) - Khaled Bechir",
+      "notions": "Dénombrement, probabilités conditionnelles, loi binomiale, loi exponentielle, espérance et variance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "11301974852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974852/11301974852.pdf?t=1798787138",
+      "source_sha256": "0ea3b5cc616fb39bb359a68856b38518711d69d3a4547c3fad0524309f80dad7",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et errata - Math - Intégrales et suites - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Calcul intégral, suites monotones et positives, encadrement, intégration par parties, récurrence, théorème des gendarmes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301975452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301975452/11301975452.pdf?t=1798787144",
+      "source_sha256": "ed46b6dc90736ae455847fdb949795120e00f122c986d104c5ff2edbad5e9b1a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°4 avec correction et errata - Math - Calcul intégral - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Primitives, intégration par parties simple et double, trigonométrie, exponentielle, logarithme, intégrales liées.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
     }
   ]
