@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1392,
+  "total": 1405,
   "documents": [
     {
       "id": "3388511552",
@@ -14168,6 +14168,136 @@
       "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Technique (2019-2020) - Slimen Lazher",
       "notions": "Nombres complexes, cercle et couronne, bijection, accroissements finis, lecture graphique et composition",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
+    },
+    {
+      "id": "9791905452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9791905452/9791905452.pdf?t=1798768783",
+      "source_sha256": "4e24ca7cd55b32567057a86fd373758ce3d70f416544cfeb53466061c84ef307",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Mathématiques (2016-2017) - Kayel Moncef",
+      "notions": "Limites graphiques, asymptotes, continuité, suites définies implicitement, lieux géométriques et équations complexes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9793108252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9793108252/9793108252.pdf?t=1798768792",
+      "source_sha256": "71770258c7e9b6ae034537de94f187c17f4c1b40b669b0917b9c1e2b12d333f2",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Mathématiques (2016-2017) - Lahbib Mohamed",
+      "notions": "Nombres complexes, alignement, lieux et constructions géométriques, racines cubiques, suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9675877352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675877352/9675877352.pdf?t=1798768825",
+      "source_sha256": "5720b5ec2c32f602c89f8c7de969fbdebb2e81e590bf4c354469f4908fc467b2",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Mathématiques (2015-2016) - Nobbigh Dhaou",
+      "notions": "Nombres complexes, conjugaison, lieux géométriques, continuité, limites, lecture graphique, suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10528522852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10528522852/10528522852.pdf?t=1798768832",
+      "source_sha256": "e5a3a01872ad75a86761bb897342ca26ecb5a45d7a2aac0c051db6dac25029fc",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Mathématiques (2015-2016) - Elabidi Zahi",
+      "notions": "Limites, continuité, asymptotes, suites récurrentes, sommes, nombres complexes, transformation et construction géométrique",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10801122952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10801122952/10801122952.pdf?t=1798768868",
+      "source_sha256": "c5f4bfb2142038d52ad86c9c360da3282a135b6b2f23c2f467bfa562df8c82cc",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°3 avec correction partielle - Math - Bac Économie-Gestion (2018-2019) - Fehri Bechir",
+      "notions": "Probabilités conditionnelles, suites récurrentes et géométriques, logarithme, primitives, intégrales et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329262052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329262052/11329262052.pdf?t=1798768882",
+      "source_sha256": "2a776d86ec3aaa270f582373488137625e4e68c7fb589421c5037549ba06218a",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 avec correction et errata - Math - Bac Économie-Gestion (2016-2017) - Fatnassi Bechir",
+      "notions": "Probabilités conditionnelles, logarithme, intégration par parties, variable aléatoire, graphe orienté, circuit eulérien, diamètre",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329262152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329262152/11329262152.pdf?t=1798768892",
+      "source_sha256": "93e3ea591d7a95e640b3543fbe6e85e4484705b4c19d484326fe4d42886c216e",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 avec correction - Math - Bac Économie-Gestion (2017-2018) - Fatnassi Bechir",
+      "notions": "Probabilités conditionnelles, logarithme, tangente, inflexion, intégration, méthode de Mayer, ajustement exponentiel, graphe, variance",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9796110252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9796110252/9796110252.pdf?t=1798768921",
+      "source_sha256": "015794fb490f938ec4a70875db17d153f894f5898f3a3a87d409e720adfe89e6",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Baazouzi Zouhaier",
+      "notions": "Nombres complexes, géométrie du plan, suites récurrentes, continuité, limites et asymptotes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9798031652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9798031652/9798031652.pdf?t=1798768930",
+      "source_sha256": "3abc654346fb64d6afecf74ade30ee1af1604db73242dd7d1208bbefc746f178",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Talbi Rachid",
+      "notions": "Lecture graphique, dérivation, continuité, théorème des valeurs intermédiaires, suites récurrentes et nombres complexes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9817616152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9817616152/9817616152.pdf?t=1798768940",
+      "source_sha256": "39a5a879d5e940eccefa931467d7ce5713f259771e6d7893d87a08df15d87a14",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Dahem Ali (D. Ali)",
+      "notions": "Continuité, dérivation, fonction réciproque, suites, nombres complexes, géométrie, racines sixièmes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9817617452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9817617452/9817617452.pdf?t=1798768946",
+      "source_sha256": "baa762a875f53f384a2a7ef336c36c7045d5bb9066284b7327f4ea694ca46d41",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Nombres complexes, racines cubiques, lieux géométriques, limites, continuité, trigonométrie, suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10319855252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10319855252/10319855252.pdf?t=1798768968",
+      "source_sha256": "cbb07e063a659038dd21b8168b8aaa38be05c7928afd03b390344a0996dd5750",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Ben Mansour Raouf",
+      "notions": "Lecture graphique, limites composées, continuité, nombres complexes, trapèze, transformation complexe",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10470127652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10470127652/10470127652.pdf?t=1798768974",
+      "source_sha256": "a2b47616e41afab6dc5daf67000dc8320c54465ffde8f82a5e9bfe308f08967d",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Bellassoued Mohamed",
+      "notions": "Asymptotes, domaines et composées, polynômes complexes, formes exponentielles, inversion complexe et géométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
