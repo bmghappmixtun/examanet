@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:11:35.607Z",
-  "total": 1733,
+  "date": "2027-01-01T07:16:33.330Z",
+  "total": 1735,
   "documents": [
     {
       "id": "3388511552",
@@ -17608,6 +17608,26 @@
       "titre": "Série n°12 avec correction et errata - Sphères - Bac Sciences expérimentales (2023-2024) - Fatnassi Béchir",
       "notions": "Sections parallèles, sphère de diamètre, plan tangent, projection orthogonale, équations de plans et de sphères.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "10707734952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707734952/10707734952.pdf?t=1798787557",
+      "source_sha256": "280ce949f03d23ae191a0cf5ceb5406cfc73ef5a8454ed1a315011f8701ad0cd",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes et exponentielles - Bac Mathématiques (2018-2019) - Béchir Fehri",
+      "notions": "Logarithmes, exponentielles, fonctions réciproques, dérivation, asymptotes, suites, intégration et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "9914295452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9914295452/9914295452.pdf?t=1798787576",
+      "source_sha256": "dc835e1dd184048ad9f222cea6ac883eb07d3faabd0f64ca6e1783382c5334fc",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Exponentielle et logarithme - Bac Mathématiques (2016-2017) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, logarithme, limites, dérivées, variations, tangentes, suites d’intégrales et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
     }
   ]
 }
