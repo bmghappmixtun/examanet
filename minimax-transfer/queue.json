@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:53:02.393Z",
-  "total": 1874,
+  "date": "2027-01-01T08:58:20.819Z",
+  "total": 1884,
   "documents": [
     {
       "id": "3388511552",
@@ -19018,6 +19018,106 @@
       "titre": "Devoir de synthèse n°1 avec correction et errata - Bac Sciences expérimentales (2018-2019) - Nasr Elassidi",
       "notions": "Limites, dérivation, accroissements finis, produit vectoriel, sphère et plan, tétraèdre, logarithme, tangente.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11358291852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358291852/11358291852.pdf?t=1798793618",
+      "source_sha256": "203715e95a1326977899cc4b6c8aa480ac5a597fb431d0041c351065b5f97133",
+      "correction_partielle": false,
+      "titre": "Série de révision n°1 avec correction - Bac Technique (2025-2026) - Slimen Lazher",
+      "notions": "Nombres complexes, aire de trapèze, plan, droite normale, sphère et section, logarithmes, variations, direction asymptotique et intégrale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11358291952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358291952/11358291952.pdf?t=1798793627",
+      "source_sha256": "d5813147f985aac249f960ee23a515bf3442dcb6b71db3501085da4fe37c2297",
+      "correction_partielle": false,
+      "titre": "Série de révision n°2 avec correction - Bac Technique (2025-2026) - Slimen Lazher",
+      "notions": "Nombres complexes, carré, aire, probabilités conditionnelles, seuil strict, exponentielles, variations et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9559344152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9559344152/9559344152.pdf?t=1798793656",
+      "source_sha256": "efb6299539c0d1951f7a220523d6eb748ccb4d223926d0b94678b1ad4a6db8e0",
+      "correction_partielle": true,
+      "titre": "Examen Bac blanc avec correction partielle - Bac Mathématiques (2013-2014) - Makrem Hajji",
+      "notions": "Probabilités, loi exponentielle, géométrie dans l’espace, sphères, homothéties, équations différentielles, logarithme et exponentielle.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9579407052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9579407052/9579407052.pdf?t=1798793663",
+      "source_sha256": "7854ce036594f36503b881ed3851e7f92254a833ae6d105815bcc26945a4eb3b",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°3 avec correction partielle - Bac Mathématiques (2013-2014) - Tarak Ben Hmidene",
+      "notions": "Arithmétique, équations différentielles, volume, probabilités, loi exponentielle, fonctions réciproques, intégrales et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9661429152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661429152/9661429152.pdf?t=1798793698",
+      "source_sha256": "5e42418f5da2dced1d1a9080c0049556943a413d104e8e004b5bc751bf92dc19",
+      "correction_partielle": true,
+      "titre": "Série d’exercices n°5 avec correction partielle - Suites réelles - Bac Mathématiques (2015-2016) - Khalil Khammour",
+      "notions": "Suites adjacentes, encadrements, sommes, suites géométriques, moyennes arithmétique et harmonique, récurrence, nombre d’or.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "10571969552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10571969552/10571969552.pdf?t=1798793728",
+      "source_sha256": "753af4f76fcacdf5dc721a1b707ad22de4b4c6f9c46672f6907b8ac7404bc1c8",
+      "correction_partielle": false,
+      "titre": "Série avec correction et errata - Intégration, logarithme et exponentielle - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Exponentielle, logarithme, dérivation, tangentes, intégrales, aires finies, suites d’intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10469563852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469563852/10469563852.pdf?t=1798793736",
+      "source_sha256": "c1cc5cf5c7227c777ce8c7a7d529a1d96c4e23219a9c215885d006fa90e7e313",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Suites réelles - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Suites réelles, récurrence, monotonie, convergence, suites géométriques et adjacentes, limites, encadrements",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11079655252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11079655252/11079655252.pdf?t=1798793799",
+      "source_sha256": "d1a5fd342ea92b7be1da147b1f090906c5206ba4716184fb9ece8c84ec0dde87",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°7 avec correction - Lecture graphique - Bac Informatique (2019-2020) - Kamel Bel Asri",
+      "notions": "Lecture graphique, asymptotes, fonction rationnelle, paramètres, dérivée, extrema et tableau de variations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "11009248752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11009248752/11009248752.pdf?t=1798793850",
+      "source_sha256": "d409cce5d325b24d970c91745f63edb8dba30c0f7eaf77555257c7d3f41fda10",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction - Probabilités conditionnelles - Bac Sciences (2019-2020) - Mourad Ben Elhaj Aissa",
+      "notions": "Probabilités conditionnelles, indépendance, arbre pondéré, probabilités totales, réunion d’événements et tableaux d’effectifs.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10550307652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10550307652/10550307652.pdf?t=1798793874",
+      "source_sha256": "c636e687008313e113fc3869dc1ecdcfd76929b804a031b66c92a57693e1dbd8",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Analyse, intégrales, suites, logarithme et exponentielle - Bac Sciences (2017-2018) - Aymen Oueslati",
+      "notions": "Bijection, intégrales à borne variable, logarithme, exponentielle, suites intégrales et hyperbole (complément).",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
