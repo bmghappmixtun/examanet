@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:28:09.474Z",
-  "total": 1760,
+  "date": "2027-01-01T07:30:00.041Z",
+  "total": 1762,
   "documents": [
     {
       "id": "3388511552",
@@ -17878,6 +17878,26 @@
       "titre": "Série d’exercices N°1 avec correction et errata - Math - Continuité, dérivabilité et bijections - Bac Technique (2024-2025) - Fatnassi Bechir",
       "notions": "Continuité, dérivabilité latérale, demi-tangentes, variations, bijections et fonctions réciproques.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9873216752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9873216752/9873216752.pdf?t=1798788556",
+      "source_sha256": "16bc8fb5e0a9a817daf315cdc724449124046e6a8aa3e4c52590cc2979355456",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Calcul intégral - Bac Mathématiques (2016-2017) - Chaouki Bouzouraa",
+      "notions": "Primitives, intégration par parties, fractions rationnelles, suites intégrales, somme alternée, encadrement, intégrales de Wallis",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11043898052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11043898052/11043898052.pdf?t=1798788569",
+      "source_sha256": "8d1fac107e74541eddbb0926f41186d9c26b390638969605cafd6f68efb466d4",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°10 corrigée - Arithmétique - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Congruences, systèmes de congruences, divisibilité, équations diophantiennes, récurrence et derniers chiffres d’une suite.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
     }
   ]
 }
