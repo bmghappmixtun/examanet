@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1405,
+  "total": 1411,
   "documents": [
     {
       "id": "3388511552",
@@ -14298,6 +14298,66 @@
       "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Bellassoued Mohamed",
       "notions": "Asymptotes, domaines et composées, polynômes complexes, formes exponentielles, inversion complexe et géométrie",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11300107252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11300107252/11300107252.pdf?t=1798769759",
+      "source_sha256": "ed3c0bb562e32a59dfd295e5c9da68395212a87c8cada61a546aa32da5a9f61b",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Technique (2017-2018) - Fatnassi Béchir",
+      "notions": "Limites, dérivation, tangente, réciproque, suites récurrentes, accroissements finis, équations complexes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
+    },
+    {
+      "id": "11079777152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11079777152/11079777152.pdf?t=1798769770",
+      "source_sha256": "17876c6729f60885fb6fa432d891a9cc0bdf0d20d08e99f8acf89e424790ebf4",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Technique (2020-2021) - Noureddine Khlifi",
+      "notions": "Nombres complexes, losange, carré, étude de fonctions, inflexion, bijection et lecture graphique",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
+    },
+    {
+      "id": "10557963452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10557963452/10557963452.pdf?t=1798769783",
+      "source_sha256": "803781478decb1eaea36a9c8dc66aa9712177500e0b3885d8848c693e394221a",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°3 avec correction - Math - Bac Mathématiques (2017-2018) - M. Karmous",
+      "notions": "Congruences, parabole, tangente et normale, exponentielle, limites, intégrales et sommes de Riemann",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10798058752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10798058752/10798058752.pdf?t=1798769790",
+      "source_sha256": "ee5061b5358b73924a5504e5c02362e02c4295d50c92d2d6b8fc9e371686bcf4",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°3 avec correction partielle - Math - Bac Mathématiques (2018-2019) - Loukil Mohamed",
+      "notions": "Régression affine et exponentielle, lois de probabilité, sphère et plans, homothétie, congruences et codage",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9617227052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617227052/9617227052.pdf?t=1798769829",
+      "source_sha256": "04d27c492af49bfe5b60f0cd78166054b692b497b42c0809c82179e819338823",
+      "correction_partielle": true,
+      "titre": "Série de Révision N°18 avec correction partielle - Math - Bac Toutes Sections (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, limites, intégrales, logarithme, méthode de Héron, géométrie dans l’espace (complément scientifique)",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9617808952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617808952/9617808952.pdf?t=1798769841",
+      "source_sha256": "3c17b0b5aa1da5c42736a6d15fa26208b7fafb52cbe9737e53d1e534e5dc3e0f",
+      "correction_partielle": false,
+      "titre": "Série de Révision avec correction et errata - Math - Bac Toutes Sections (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, asymptotes, tangente, probabilités conditionnelles, loi binomiale, loi exponentielle, suites et intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
