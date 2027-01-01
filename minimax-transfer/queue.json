@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:26:42.051Z",
-  "total": 1583,
+  "date": "2027-01-01T05:29:10.508Z",
+  "total": 1591,
   "documents": [
     {
       "id": "3388511552",
@@ -16106,6 +16106,86 @@
       "titre": "Série d’exercices N°1 corrigée avec errata – Math – Suites – Bac Économie et Gestion (2024-2025) – Fatnassi Bechir",
       "notions": "Suites récurrentes, monotonie, convergence, suites auxiliaires arithmétiques et géométriques, limites.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10851040952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10851040952/10851040952.pdf?t=1798781251",
+      "source_sha256": "591c808848d8fefcc39a73d8d884afd97b18aab95f8faddd10571cf082908e45",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Meddeb Tarek",
+      "notions": "Nombres complexes, équations polynomiales, lieu géométrique, constructions, limites et continuité",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10628253552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10628253552/10628253552.pdf?t=1798781258",
+      "source_sha256": "cef9dd4e238168d5c2c212dde2ee07cda31c8a7cb29bbdd931fe12c9dd974050",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle - Math - Bac Sciences expérimentales (2018-2019) - Bourbia Jaouhar",
+      "notions": "Limites, continuité, asymptotes, fonctions par morceaux, forme exponentielle, nombres complexes et lieux géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10628253752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10628253752/10628253752.pdf?t=1798781265",
+      "source_sha256": "c8b26b89d3ca4952311215a29d70db83c6ccfcc9fc85cc1d76592bd4b30aeb6d",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Bourbia Jaouhar",
+      "notions": "Variations, dérivées et tangentes, nombres complexes, limites, continuité, composition et factorisation de polynômes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10630000352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10630000352/10630000352.pdf?t=1798781273",
+      "source_sha256": "04a8597237fcb08b2f40d26640b5fe884209e0963d82539afcb5faf4de960f3a",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Jelassi Adel",
+      "notions": "Continuité, limites composées, nombres complexes, bissectrice, lieux géométriques, suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10630000652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10630000652/10630000652.pdf?t=1798781280",
+      "source_sha256": "c5288404215a693f56b0cb86ba3ced4b88adc4259b08d5d3204f74cce7633955",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Maayoufi",
+      "notions": "Limites, continuité, équations, nombres complexes, suites récurrentes, théorème des valeurs intermédiaires.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11164506752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506752/11164506752.pdf?t=1798781300",
+      "source_sha256": "771e8f3e29160f96008bb83635e6ad49e6d0c8d3139e5ab27f494edf358edb65",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - D. Ali et G. Ali",
+      "notions": "Nombres complexes, géométrie de l’espace, asymptotes, symétrie centrale, bijection réciproque, suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164506852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506852/11164506852.pdf?t=1798781310",
+      "source_sha256": "aa83f4a038fb00bfc3896906d88bc50379c1414eca1fd8c0fc50421b06ca9220",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Maayoufi",
+      "notions": "Nombres complexes, lieux géométriques, plans, projections orthogonales, suites, réciproques, variations et asymptotes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164506952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506952/11164506952.pdf?t=1798781317",
+      "source_sha256": "154490495b0e61eec6bd188391ccb3fcd97bd3f68f79e206266cf3d461fce6c6",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Soltani Mohsen",
+      "notions": "Nombres complexes, triangle équilatéral, sphère et plan, tangence, volume, intégrales, suites intégrales et réciproques.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
     }
   ]
 }
