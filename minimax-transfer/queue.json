@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:06:20.698Z",
-  "total": 1725,
+  "date": "2027-01-01T07:09:27.990Z",
+  "total": 1731,
   "documents": [
     {
       "id": "3388511552",
@@ -17528,6 +17528,66 @@
       "titre": "Série d’exercices N°4 avec correction et errata - Math - Calcul intégral - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
       "notions": "Primitives, intégration par parties simple et double, trigonométrie, exponentielle, logarithme, intégrales liées.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301988552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301988552/11301988552.pdf?t=1798787237",
+      "source_sha256": "1738949d6722c94e26aaf90885cc10678b2f4f2b9a513ce510feb52b72a82b6c",
+      "correction_partielle": false,
+      "titre": "Série n°11 avec correction et errata - Géométrie dans l’espace - Bac Technique (2023-2024) - Fatnassi Béchir",
+      "notions": "Produit vectoriel, aire, plans médiateurs, droites sécantes, plans perpendiculaires, projection et distances.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301988652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301988652/11301988652.pdf?t=1798787248",
+      "source_sha256": "92a4eb1577818eb530980e55942693a8dc212f2a568e34d79e476d0851e9de8a",
+      "correction_partielle": false,
+      "titre": "Série n°12 avec correction et errata - Sphères - Bac Technique (2023-2024) - Fatnassi Béchir",
+      "notions": "Sections parallèles, sphère de diamètre, plan tangent, projection orthogonale, équations de plans et de sphères.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "10707749252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707749252/10707749252.pdf?t=1798787265",
+      "source_sha256": "11ae650dd1aca60a0952300b79fde5e1aef60552369e3cfe3b631e042a1405dd",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Logarithme et exponentielle - Bac Mathématiques (2018-2019) - Béchir Fehri",
+      "notions": "Logarithmes, exponentielles, dérivation, asymptotes, fonctions réciproques, points fixes, suites, intégration et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11021334952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11021334952/11021334952.pdf?t=1798787277",
+      "source_sha256": "c42b6bd77ad0e9a88fa58704fd8a6840eb8d67be2e33b61ff26435e14b78e0fe",
+      "correction_partielle": true,
+      "titre": "Série de révision 1 avec correction partielle - Math - Bac Mathématiques (2019-2020) - Béchir Fehri",
+      "notions": "Fonctions, logarithme, exponentielle, réciproques, intégrales, volumes, équations différentielles, complexes, espace, probabilités, suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "9674397352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674397352/9674397352.pdf?t=1798787302",
+      "source_sha256": "541964aef53f36959b4e154305e53234ab020671433916da2729d85598a9b61c",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Logarithmes et exponentielles - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, exponentielles, puissances, équations, dérivées, primitives, limites et probabilités ; ED hors programme Info.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "10707735352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707735352/10707735352.pdf?t=1798787323",
+      "source_sha256": "e13cc12f3689b9cac3a646318044f22a55930709519cd9bb8e124b6d12d39f5a",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes et exponentielles - Bac (2018-2019) - Bechir Fehri",
+      "notions": "Logarithmes, exponentielles, fonctions réciproques, dérivation, asymptotes, suites, intégration et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
