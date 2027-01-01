@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:44:54.150Z",
-  "total": 1867,
+  "date": "2027-01-01T08:47:50.619Z",
+  "total": 1868,
   "documents": [
     {
       "id": "3388511552",
@@ -18948,6 +18948,16 @@
       "titre": "Sujet de révision n°1 avec correction et errata - Bac Mathématiques (2009-2010) - Abdelbasset Laataoui",
       "notions": "Nombres complexes, hyperbole, arithmétique, similitudes, logarithme, exponentielle, suites, intégrale",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "6510597952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510597952/6510597952.pdf?t=1798793238",
+      "source_sha256": "4c7891c62cf2dac6fedcb41563a5b7e6f544a3dfcb8fb8d1469a552ff05e83d8",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°1 avec correction partielle et errata - Bac Mathématiques (2013-2014) - Mongi et Abderrazek Mhamdi",
+      "notions": "Sommes alternées, racines complexes, cercle tangent, dérivation, asymptotes, suite récurrente, rotations et symétries glissantes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-synth%C3%A8se-1/"
     }
   ]
 }
