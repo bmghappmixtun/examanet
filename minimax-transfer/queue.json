@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:34:01.755Z",
-  "total": 1513,
+  "date": "2027-01-01T04:36:28.213Z",
+  "total": 1515,
   "documents": [
     {
       "id": "3388511552",
@@ -15398,6 +15398,26 @@
       "titre": "Série avec correction partielle - Intégration - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
       "notions": "Intégration par parties, primitives, suites d’intégrales, sommes alternées, encadrements, intégrales trigonométriques",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9756676952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9756676952/9756676952.pdf?t=1798778163",
+      "source_sha256": "00aab7959d6037aa634db1cfc6f03a5133acd4460c1444735da0cf913d24d016",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Mathématiques (2015-2016) - Bahloul Ridha",
+      "notions": "Ellipse, congruences, arithmétique, cube, homothétie, sphère, exponentielle, fonctions réciproques, suites, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9963966052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9963966052/9963966052.pdf?t=1798778168",
+      "source_sha256": "ce5f59ce80ace6459a6abfabb4e133dc7a6a98cd32f663664348239c03677935",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2016-2017) - Haouati, Chikhaoui et Chouchaine",
+      "notions": "Statistiques, régression linéaire, loi exponentielle, probabilités, ellipse, équation différentielle, logarithme, dérivation",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
     }
   ]
 }
