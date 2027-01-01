@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:57:59.990Z",
-  "total": 1543,
+  "date": "2027-01-01T05:01:26.040Z",
+  "total": 1551,
   "documents": [
     {
       "id": "3388511552",
@@ -15706,6 +15706,86 @@
       "titre": "Série d’exercices N°2 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Oueslati Aymen",
       "notions": "Nombres complexes, équations, racines carrées, formes exponentielles, lieux géométriques et triangles",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9761631252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9761631252/9761631252.pdf?t=1798779541",
+      "source_sha256": "0cca059ce0657991cb841bb10fc9041aaa041a9bfd0ab292f11dbaaf3e7ba97e",
+      "correction_partielle": false,
+      "titre": "Baccalauréat 2010 – Session de contrôle avec correction de l’enseignant et errata - Bac Mathématiques - Hjaij Faouzi",
+      "notions": "Isométries, similitudes, étude de fonction, tangente, primitive, aire, sphère inscrite, congruences et binôme",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
+    },
+    {
+      "id": "9630470152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9630470152/9630470152.pdf?t=1798779550",
+      "source_sha256": "7178002a2f4f2c4b32cdb931daf2425272f933f677714e483f493c8678bc2d97",
+      "correction_partielle": false,
+      "titre": "Baccalauréat 2015 — Session principale — Correction enseignant et complément - Math - Bac Mathématiques - Ezeddine Abda",
+      "notions": "Nombres complexes, rotations, similitudes, congruences, arithmétique, dérivation, trigonométrie, intégrales et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
+    },
+    {
+      "id": "9630471052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9630471052/9630471052.pdf?t=1798779559",
+      "source_sha256": "b0f22c00be9caef5875c7157a350bd209d1cc2d15ded75d3a814832192cb8390",
+      "correction_partielle": false,
+      "titre": "Baccalauréat 2015 — Session principale — Correction enseignant et complément - Math - Bac Mathématiques - Ameur Bouhouch",
+      "notions": "Nombres complexes, rotations, similitudes, congruences, arithmétique, dérivation, trigonométrie, intégrales et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
+    },
+    {
+      "id": "9630471352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9630471352/9630471352.pdf?t=1798779568",
+      "source_sha256": "5ed090a2b58839d35cd9bad1fe38f121170821be441faf4817ab819126621aa0",
+      "correction_partielle": false,
+      "titre": "Baccalauréat 2015 — Session principale — Correction enseignant et complément - Math - Bac Mathématiques - Salah Hannachi",
+      "notions": "Nombres complexes, rotations, similitudes, congruences, arithmétique, dérivation, trigonométrie, intégrales et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
+    },
+    {
+      "id": "9630471552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9630471552/9630471552.pdf?t=1798779578",
+      "source_sha256": "83a80272a40058416f4ab1f925234460a89e3f60d48bb2d868ed882f43e02a4a",
+      "correction_partielle": false,
+      "titre": "Corrigé du Bac 2015, session principale, avec errata - Mathématiques - Bac Sciences techniques - Hannachi Salah",
+      "notions": "Géométrie dans l’espace, nombres complexes, suites récurrentes, logarithmes, intégration par parties, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
+    },
+    {
+      "id": "9630472252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9630472252/9630472252.pdf?t=1798779599",
+      "source_sha256": "014fae98b8468a7772eb54f513c197efb4a74f394f0da3346d94226410a83604",
+      "correction_partielle": false,
+      "titre": "Corrigé du Bac 2015, session principale, avec errata - Mathématiques - Bac Sciences techniques - Ridha Taoufik",
+      "notions": "Géométrie dans l’espace, nombres complexes, suites récurrentes, logarithmes, intégration par parties, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
+    },
+    {
+      "id": "9762886652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9762886652/9762886652.pdf?t=1798779609",
+      "source_sha256": "10263bd3e04a22778056bd18a7b565f7d6902fc5c37f5b28a7ba2d39e64f7cb3",
+      "correction_partielle": false,
+      "titre": "Baccalauréat 2016, session principale - Corrigé de l’enseignant et errata - Bac Sciences techniques - Khemiri Fawzi",
+      "notions": "Produit vectoriel, sphère, volume, nombres complexes, orthocentre, exponentielle, intégrale, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
+    },
+    {
+      "id": "10594824652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10594824652/10594824652.pdf?t=1798779664",
+      "source_sha256": "440746b1571187fc0208c8b02c232863d02f7f09a697ddf9c7d315477968c248",
+      "correction_partielle": false,
+      "titre": "Baccalauréat 2018 — Sessions principale et contrôle — Correction enseignant et errata - Math - Bac Mathématiques - Salah Hannachi",
+      "notions": "Similitudes, complexes, logarithme, intégrales, suites, arithmétique, probabilités, ellipse, étude de fonctions",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
     }
   ]
 }
