@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:40:53.896Z",
-  "total": 1767,
+  "date": "2027-01-01T07:49:16.782Z",
+  "total": 1780,
   "documents": [
     {
       "id": "3388511552",
@@ -17948,6 +17948,136 @@
       "titre": "Série corrigée - Logarithme népérien - Bac Économie-Gestion (2013-2014) - Khalil Khammour",
       "notions": "Limites, logarithmes, dérivation, tableaux de variations, tangentes, asymptotes, primitives, coût, recette et bénéfice.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "6510894452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510894452/6510894452.pdf?t=1798789608",
+      "source_sha256": "90bc8b642fbb752d68f47cdbc8d9471106ab16e291a356780193d7e177384552",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°3 corrigé - Bac Mathématiques (2012-2013) - Ghaleb & Mohamed Lahbib",
+      "notions": "Probabilités conditionnelles, loi uniforme, parabole, homothétie, sphères, tétraèdres, équations différentielles et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9665740352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9665740352/9665740352.pdf?t=1798789608",
+      "source_sha256": "e0c7b06674f5d374448353ebb56bb5956e8871452f932654584d58d555e78999",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°3 avec correction partielle - Math - Bac Mathématiques (2012-2013) - Smairy Jounaidi",
+      "notions": "Probabilités, équations différentielles, arithmétique, dénombrement, similitudes, paraboles, logarithmes, intégrales et volumes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9557818852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9557818852/9557818852.pdf?t=1798789608",
+      "source_sha256": "e52f9a0084ae522fa5a8ac81be725e8a34577cbee7c6e7624962ce25137615f6",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°3 avec correction partielle - Math - Bac Mathématiques (2013-2014) - Afli Ahmed",
+      "notions": "Congruences, régressions affine et exponentielle, suites de fonctions, sommes de Riemann, réciproques, équations différentielles, probabilités.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9557818952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9557818952/9557818952.pdf?t=1798789608",
+      "source_sha256": "c93956e20344b9ca62fc29cfacdfdd43d78c34abc202afa3b89fe804bd9481dc",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°3 avec correction partielle - Math - Bac Mathématiques (2013-2014) - Saïdani Moëz",
+      "notions": "Arithmétique, nombres de Fermat, régressions, prix d’équilibre, probabilités, loi exponentielle, intégrales, fonction réciproque.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11153121252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11153121252/11153121252.pdf?t=1798789551",
+      "source_sha256": "c5181ccfb2e4ac9118e2dd367cff1964df3c27519c4eca7f3ae2452fe56c68c1",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°2 avec correction partielle - Bac Mathématiques (2021-2022) - Mahmoudi Mahmoud",
+      "notions": "Intégrales, fonctions réciproques, logarithmes, valeurs moyennes, similitudes directes et indirectes, congruences.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10021709152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10021709152/10021709152.pdf?t=1798789608",
+      "source_sha256": "252ea031c4b497af510c8350017616f34c87b6b44922ddac2584267ff62dab25",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°3 corrigé - Bac Mathématiques (2016-2017) - A. Saidi & T. Meddeb",
+      "notions": "Régressions, loi exponentielle, probabilités, fonctions réciproques, suites d’intégrales, congruences et équations diophantiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164507452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507452/11164507452.pdf?t=1798789636",
+      "source_sha256": "88ad4d6a5cab2bf091c2578823b5ec0f0bd571da7e163584f2a3328d0eea85d8",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Meddeb Tarek",
+      "notions": "Produit vectoriel, projections, fonctions réciproques, asymptotes, variations et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164507552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507552/11164507552.pdf?t=1798789644",
+      "source_sha256": "e9da704e0858d64165fa487105bb787628e7b0b8c8a0b17001bee4a5c98868a6",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction et errata - Math - Bac Sciences expérimentales (2017-2018) - Kaddour Abdelhamid",
+      "notions": "Équations complexes, trigonométrie, aires, théorème des accroissements finis, suites, fonctions réciproques.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164507752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507752/11164507752.pdf?t=1798789656",
+      "source_sha256": "e98efe863c6cb08b22baa820e6a792d8959d7f9f69dee543d19e85c7207f05fc",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Kaddour Abdelhamid",
+      "notions": "Nombres complexes, étude de fonction, réciproque, géométrie dans l’espace, suites adjacentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164507852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507852/11164507852.pdf?t=1798789664",
+      "source_sha256": "b9904e5208678b161aa72e994ed23163f0350557a16d48849cdc5e54ca8c2e03",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction et errata - Math - Bac Sciences expérimentales (2018-2019) - Bechir Fehri",
+      "notions": "Limites et continuité, équations et polynômes complexes, arguments, géométrie plane et construction.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "10688029152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10688029152/10688029152.pdf?t=1798789683",
+      "source_sha256": "3f2742c90e300de392a85becff34c94358baee4da18a33a65e1b428c4d98853e",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction et errata - Math - Bac Sciences (2018-2019) - Abderrahmen Azzouz",
+      "notions": "Limites et prolongement, théorème des valeurs intermédiaires, formes complexes, racines cubiques, géométrie et suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10851041152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10851041152/10851041152.pdf?t=1798789692",
+      "source_sha256": "6fc7225aa89680c9967b8f2377e78304c85c0ce5ae88a69daeed2b8cb584b0f2",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle - Math - Bac Sciences (2018-2019) - Tarek Meddeb",
+      "notions": "Nombres complexes, minimum géométrique, suites adjacentes, encadrements, limites et prolongement par continuité",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10899686252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10899686252/10899686252.pdf?t=1798789700",
+      "source_sha256": "c93558d1867833f0a0b1a3b49953480f4068fe54b84da3cf9c82d278ec235124",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences (2018-2019) - El Fekih Nader",
+      "notions": "Limites composées, prolongement, théorème des valeurs intermédiaires, nombres complexes, formes trigonométriques et géométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
