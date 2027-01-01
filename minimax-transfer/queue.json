@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:41:24.486Z",
-  "total": 1604,
+  "date": "2027-01-01T05:45:03.158Z",
+  "total": 1617,
   "documents": [
     {
       "id": "3388511552",
@@ -16316,6 +16316,138 @@
       "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Mathématiques (2010-2011) - Mourad Rakrouki",
       "notions": "Limites, similitudes, sphères, homothétie, suites, intégrales, exponentielle, fonction intégrale",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9823114852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823114852/9823114852.pdf?t=1798782116",
+      "source_sha256": "192322b7037ca58b858d7876b9e9b1ce74df28b33e9197cc1f975b60c89fd7bc",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Nombres complexes II - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Équations complexes, exponentielles, racines, rectangles, losanges, triangles et lieux géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9673629552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9673629552/9673629552.pdf?t=1798782124",
+      "source_sha256": "13940d78a8c8378dd48255b52b629627614d62fd2e2c4fd206fea577edde378a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°4 avec correction - Math - Probabilités - Bac Toutes Sections (2015-2016) - Anis Bouzouraa",
+      "notions": "Probabilités totales, indépendance, conditionnement, loi binomiale, suite géométrique de probabilités",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9617811552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617811552/9617811552.pdf?t=1798782132",
+      "source_sha256": "457188699d0613aa17bc9bd7f8f42decfa761f7cd3e22e6e1b7fb9dfe1ec160a",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle - Fonctions, probabilités et suites - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, asymptotes, probabilités conditionnelles, loi binomiale et exponentielle, sommes harmoniques, continuité et dérivation",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9626443852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9626443852/9626443852.pdf?t=1798782145",
+      "source_sha256": "c10423f8b134ea3ee91ac63a3c0c39eb58ce62239e35885eb339b1478c49b76b",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Probabilités et variables aléatoires - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, indépendance, loi binomiale, loi exponentielle, espérance, tirages avec ou sans remise",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9674395252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674395252/9674395252.pdf?t=1798782154",
+      "source_sha256": "04e5570a17d3b9acf0608fd7f9751556c98f719ed606b887aa4cd9e1206eea25",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Calcul intégral - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégrales, aires, intégration par parties, fractions rationnelles, suites et encadrement par rectangles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9371351252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9371351252/9371351252.pdf?t=1798782177",
+      "source_sha256": "1d828b727729a028cb28feb6554bd2167d9fbfd142dbfae4250e978d4d74c8eb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Exponentielle - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Équations et inéquations exponentielles, dérivées, imparité, asymptotes, variations, tangente passant par l’origine, intégration, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9357320152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9357320152/9357320152.pdf?t=1798782186",
+      "source_sha256": "4058da1a92a18c34ccef332ee6acfca22a97da3a91d011f61a432f5f0cbd97d7",
+      "correction_partielle": false,
+      "titre": "Série n°1 avec correction complète et errata - Exponentielle - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, limites, tangentes, variations, parité, équations, suites, minimum et point fixe",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9674395452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674395452/9674395452.pdf?t=1798782193",
+      "source_sha256": "04e5570a17d3b9acf0608fd7f9751556c98f719ed606b887aa4cd9e1206eea25",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Calcul intégral - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégrales, aires, intégration par parties, fractions rationnelles, suites et encadrement par rectangles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/",
+      "matching_note": "Version rectifiée ; remplace la version antérieure du même devoir (erratum calcul intégral Ex8)."
+    },
+    {
+      "id": "9674394652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674394652/9674394652.pdf?t=1798782212",
+      "source_sha256": "04e5570a17d3b9acf0608fd7f9751556c98f719ed606b887aa4cd9e1206eea25",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Calcul intégral - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégrales, aires, intégration par parties, fractions rationnelles, suites et encadrement par rectangles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/",
+      "matching_note": "Version rectifiée ; remplace la version antérieure du même devoir (erratum calcul intégral Ex8)."
+    },
+    {
+      "id": "9674395352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674395352/9674395352.pdf?t=1798782231",
+      "source_sha256": "04e5570a17d3b9acf0608fd7f9751556c98f719ed606b887aa4cd9e1206eea25",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Calcul intégral - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégrales, aires, intégration par parties, fractions rationnelles, suites et encadrement par rectangles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9859968752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859968752/9859968752.pdf?t=1798782241",
+      "source_sha256": "f329a359142fc049982e9fd4fde87c83394a7e324d9ae831c6509a2d4fcb49ba",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Math - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités, arbres, tirages, variables aléatoires, lois binomiale et exponentielle, indépendance et géométrie de l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9667041352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9667041352/9667041352.pdf?t=1798782254",
+      "source_sha256": "b71bea2c885a65016fc7f1dab7bcad5756c7f3fe4873c7b3226024f67c2473cb",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Dérivation - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Dérivation, produit, quotient, racines, variations, extrema, lecture graphique, tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9675896452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675896452/9675896452.pdf?t=1798782264",
+      "source_sha256": "469ee2a378cf18dad4dd0f3c673cb0eef20739853fe4a2a81eb8b0542f22f4c5",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Probabilités II - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités totales et conditionnelles, loi binomiale, événements indépendants, espérance, arbres pondérés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
