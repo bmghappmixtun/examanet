@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:23:08.959Z",
-  "total": 1753,
+  "date": "2027-01-01T07:26:47.497Z",
+  "total": 1758,
   "documents": [
     {
       "id": "3388511552",
@@ -17807,6 +17807,56 @@
       "correction_partielle": false,
       "titre": "Série de révision avec correction et errata - Math - Exponentielle et logarithme - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
       "notions": "Exponentielle, logarithme, limites, dérivées, variations, tangentes, suites d’intégrales et calcul d’aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "11301988852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301988852/11301988852.pdf?t=1798788321",
+      "source_sha256": "75beb2c932ab29bbbcc164030a00082ac78dccd16a37711d827a8e0e8729a0f5",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°13 avec correction et errata - Math - Sphères et géométrie dans l’espace - Bac Technique (2023-2024) - Fatnassi Bechir",
+      "notions": "Sphères, sections planes, triangle équilatéral inscrit, produit vectoriel, projection, plans tangents et distances.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329409952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329409952/11329409952.pdf?t=1798788329",
+      "source_sha256": "a3ed81076475712c005c518784bcb398625ff6387a99becc07f51db4b067590e",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et errata - Math - Bijections - Bac Technique (2024-2025) - Fatnassi Bechir",
+      "notions": "Bijections, fonctions réciproques, dérivabilité aux bornes, trigonométrie, tangentes verticales et courbes symétriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9414757052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414757052/9414757052.pdf?t=1798788345",
+      "source_sha256": "b0b688f99700422729e5ef47cbb14e48849471f7dfff6753be80cf2f8b86d50c",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Logarithmes, suites et intégrales - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, limites, suites, primitives, intégration, fonctions réciproques et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9855477852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9855477852/9855477852.pdf?t=1798788372",
+      "source_sha256": "77ff97e8c5498378a254f8ef09dd85758b5d64a303ebe51b0b10709643f07e79",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Logarithme népérien - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Logarithmes, équations, inéquations, domaines, limites, dérivées, variations, asymptotes, fonction auxiliaire, théorème des valeurs intermédiaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9859960452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859960452/9859960452.pdf?t=1798788380",
+      "source_sha256": "eefdf80fc6f616ffb0fa3417bbc03c2a53b6207d63005501bf6a53fac81052b3",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, indépendance, arbres, tirages sans remise, loi binomiale, seuils et espérance",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
