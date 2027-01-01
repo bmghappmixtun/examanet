@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:20:57.584Z",
-  "total": 1836,
+  "date": "2027-01-01T08:24:00.439Z",
+  "total": 1838,
   "documents": [
     {
       "id": "3388511552",
@@ -18638,6 +18638,26 @@
       "titre": "Devoir de contrôle n°1 avec correction partielle et errata - Bac Sciences expérimentales (2019-2020) - Maayoufi",
       "notions": "Équations complexes, triangle rectangle, suite complexe, continuité, branche infinie, TVI, polynôme et somme de suite",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "3401948852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401948852/3401948852.pdf?t=1798791774",
+      "source_sha256": "926980b1095d41b4bd03bb6e961639076658d7d2d1055cdfd5d7c992aa2a8c1b",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et compléments - Transformations complexes - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Nombres complexes, rotations, homothéties, équations, lieux géométriques, cercles, triangle rectangle",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "3634255352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634255352/3634255352.pdf?t=1798791815",
+      "source_sha256": "685648f8deb85f3184bf45643a8829a027b5f0c0106d8fa6debda561335775ce",
+      "correction_partielle": false,
+      "titre": "Corrigé du manuel CNP avec errata - Géométrie dans l’espace - Bac Mathématiques (2008-2009) - Abdessattar El-Faleh",
+      "notions": "Géométrie dans l’espace, plans, produits scalaire et vectoriel, volumes, tangence, section, homothéties",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
     }
   ]
 }
