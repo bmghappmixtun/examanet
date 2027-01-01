@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:20:47.829Z",
-  "total": 1748,
+  "date": "2027-01-01T07:23:08.959Z",
+  "total": 1753,
   "documents": [
     {
       "id": "3388511552",
@@ -17758,6 +17758,56 @@
       "titre": "Série de révision avec correction - Logarithme et exponentielle - Bac Informatique (2015-2016) - Chaouki Bouzouraa",
       "notions": "Logarithme, exponentielle, limites, dérivation, racines, asymptotes, tangentes, suites, intégrales et aires",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9414733052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414733052/9414733052.pdf?t=1798788091",
+      "source_sha256": "1ff88af7697a0f8d32cdc37d580200fd857e41fa32419b5ec684d967cb9fe790",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Logarithmes, suites et intégrales - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, limites, suites, primitives, intégration, fonctions réciproques et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9414754152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414754152/9414754152.pdf?t=1798788109",
+      "source_sha256": "8268c802d0be5d2e9d16a2f90f1b7f19913012a8a82be7a03a91127bd1383274",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithme - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, équations et inéquations, exponentielle, domaines, limites, dérivation, variations et asymptotes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10707740752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707740752/10707740752.pdf?t=1798788119",
+      "source_sha256": "369ddac5e2e66e6aaa3045f0d344ce515ae10e56d9a2c4832e7c0e80721e3754",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Logarithme et exponentielle - Bac (2018-2019) - Bechir Fehri",
+      "notions": "Logarithmes, exponentielles, dérivation, asymptotes, fonctions réciproques, points fixes, suites, intégration et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11021335052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11021335052/11021335052.pdf?t=1798788137",
+      "source_sha256": "3b5d41e86715af82a4b7d4f9a15f770b5590ec153e95e74cf12b304011951e40",
+      "correction_partielle": true,
+      "titre": "Série de révision 1 avec correction partielle - Math - Bac Sciences (2019-2020) - Béchir Fehri",
+      "notions": "Fonctions, bijections, logarithme, exponentielle, intégrales, volumes, suites, probabilités, complexes, espace, équations différentielles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "9914295252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9914295252/9914295252.pdf?t=1798788162",
+      "source_sha256": "dc835e1dd184048ad9f222cea6ac883eb07d3faabd0f64ca6e1783382c5334fc",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Math - Exponentielle et logarithme - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, logarithme, limites, dérivées, variations, tangentes, suites d’intégrales et calcul d’aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
