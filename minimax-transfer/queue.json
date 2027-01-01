@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:07:24.384Z",
-  "total": 1556,
+  "date": "2027-01-01T05:13:11.340Z",
+  "total": 1566,
   "documents": [
     {
       "id": "3388511552",
@@ -15836,6 +15836,106 @@
       "titre": "Exercice N°3 avec correction et errata - Math - Inéquations logarithmiques - Bac Technique (2022-2023) - Fatnassi Béchir",
       "notions": "Domaines du logarithme, équations et inéquations, trinôme, quotient, logarithme composé et intervalles de solutions.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "9966536852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9966536852/9966536852.pdf?t=1798780209",
+      "source_sha256": "5bf38b62e62f89965ffb6384f377c1c81e052bc38eef6e354e17db63540bc120",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Afli Ahmed et Abroug Fethi",
+      "notions": "Équations différentielles, fonctions exponentielles, intégrales, volume de révolution, probabilités et statistiques",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9969193452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9969193452/9969193452.pdf?t=1798780186",
+      "source_sha256": "b45172f893e77a8418fa90c10b9243b88463b8d18ecfeea2367740766e91017a",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Soltani Mohsen",
+      "notions": "Équations différentielles, régressions, probabilités, lois uniforme et exponentielle, intégrales et suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9970069852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9970069852/9970069852.pdf?t=1798780208",
+      "source_sha256": "cb7b869901439f0030a7b8b9477d85d7ef5b5f968660537df978ad0126d34039",
+      "correction_partielle": false,
+      "titre": "Bac blanc avec correction - Math - Bac Sciences expérimentales (2016-2017) - G. Hamza et Taeib",
+      "notions": "Ajustement exponentiel, probabilités, loi exponentielle, équations différentielles, fonctions réciproques, intégrales, aires",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9981953352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9981953352/9981953352.pdf?t=1798780186",
+      "source_sha256": "224a2b1195055f4948a76224ac5be135916e709e964fe9b8f7f7325a24c999ae",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Ali Hamdi",
+      "notions": "Probabilités conditionnelles, nombres complexes, géométrie de l’espace, sphères, volumes de révolution, étude de fonctions",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10798048852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10798048852/10798048852.pdf?t=1798780272",
+      "source_sha256": "bb0173812ee167d453ebd65fecef94a87b3892ed353077f31f50794a0859d783",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Probabilités - Bac Toutes Sections (2018-2019) - Hajji Makrem",
+      "notions": "Probabilités conditionnelles, lois uniforme, exponentielle et binomiale, fonction de répartition, espérance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11076468652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11076468652/11076468652.pdf?t=1798780282",
+      "source_sha256": "4814e0897bd3b0c09dd8eb1de76e927ffe3a585fbac9bd3ec14ae4d72ad5ccb9",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction et errata - Fonctions réciproques - Bac Mathématiques (2020-2021) - Mersani Imed",
+      "notions": "Fonctions réciproques, dérivation, trigonométrie, bijections, isométries, suites, point fixe, limites, somme télescopique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "9759333252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9759333252/9759333252.pdf?t=1798780340",
+      "source_sha256": "b94bcb9583c42632f1c10ab5a29f105ec6a80d1a874433c36ce539056e6cb7fd",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec correction partielle - Math - Bac Sciences expérimentales (2015-2016) - Bahri Tmim et Bouhani Allala",
+      "notions": "Statistiques, régression logarithmique, fonctions, aires, suites, réciproques, équations différentielles, probabilités.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10816748052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10816748052/10816748052.pdf?t=1798780349",
+      "source_sha256": "ecbe07b5824dbfa6066f0be07e23909bafe1ffb8f8344c4ae2aa5af875062124",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Tlich Ahmed",
+      "notions": "Lois exponentielle et binomiale, équations différentielles, produit vectoriel, sphère, étude de fonction, aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10851043152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10851043152/10851043152.pdf?t=1798780359",
+      "source_sha256": "b2413c180c0e50046d268b5d5ea8f39bcd64b8151bb343ac22f1672ece56cfd8",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Sciences expérimentales (2018-2019) - Meddeb Tarek",
+      "notions": "Probabilités conditionnelles, loi exponentielle, équations différentielles, logarithmes, intégrales, ajustement exponentiel",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11056459852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11056459852/11056459852.pdf?t=1798780367",
+      "source_sha256": "e3c9dc2c6403c3ba571f6979d0e87f7c2ab8842d8a74bbb4336e9bc825b6db47",
+      "correction_partielle": false,
+      "titre": "Bac blanc avec correction - Math - Bac Sciences expérimentales (2019-2020) - Afli Ezzeddine",
+      "notions": "Nombres complexes, géométrie, probabilités conditionnelles, fonction exponentielle, statistiques et régression",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
     }
   ]
 }
