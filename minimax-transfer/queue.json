@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1443,
+  "total": 1444,
   "documents": [
     {
       "id": "3388511552",
@@ -14690,6 +14690,18 @@
       "titre": "Série de révision N°1 avec correction partielle - Math - Bac Toutes Sections (2012-2013) - Farhati Hichem",
       "notions": "Lecture graphique et logarithme, fonction exponentielle, variations, point fixe, inégalité des accroissements finis, suite récurrente",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "9662277652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9662277652/9662277652.pdf?t=1798770736",
+      "source_sha256": "ff04178d4cb0e553f69e1a82d62b0ff55154cf4c1fa2e682aaff3441bcceb5a5",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Suites - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, suites adjacentes, limites, récurrence, points fixes, suites auxiliaires et seuils",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/",
+      "existing_duplicate_devoirat_id": "9662277452",
+      "matching_note": "Version corrigée : glyphes racine cubique et réserve rang zéro, même sujet. Remplace la version précédente de cet ID."
     }
   ]
 }
