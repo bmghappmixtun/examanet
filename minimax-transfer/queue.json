@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1431,
+  "total": 1435,
   "documents": [
     {
       "id": "3388511552",
@@ -14562,6 +14562,50 @@
       "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2014-2015) - Ziadi Mourad",
       "notions": "Fonctions réciproques, nombres complexes, losange, accroissements finis, suites récurrentes, trigonométrie",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164943352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943352/11164943352.pdf?t=1798770412",
+      "source_sha256": "fc109a7617d48a281491af71a15790c58bc10c25e19c61af87d32e95ff105385",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Technique (2011-2012) - Makram Amara",
+      "notions": "Exponentielle, intégrale, plans et sphère, fonction auxiliaire, lecture graphique, logarithme et asymptotes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164943452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943452/11164943452.pdf?t=1798770420",
+      "source_sha256": "bfc9acfd98d1bfbf5642ce39782fe9dbe50cb5ac404eea3578a34b0fdde98a4e",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Technique (2012-2013) - Bouzouraa Chaouki",
+      "notions": "Produit vectoriel, plan tangent, sphère circonscrite, étude de fonctions rationnelle et logarithmique",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9662277452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9662277452/9662277452.pdf?t=1798770437",
+      "source_sha256": "ff04178d4cb0e553f69e1a82d62b0ff55154cf4c1fa2e682aaff3441bcceb5a5",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Suites - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, suites adjacentes, limites, récurrence, points fixes, suites auxiliaires et seuils",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9662277652",
+      "matching_note": "Sujet identique au canonique, corrigé avec errata supplémentaires ; ne pas créer de doublon Examanet."
+    },
+    {
+      "id": "9673997352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9673997352/9673997352.pdf?t=1798770447",
+      "source_sha256": "2bb8d35a19cc7139c9ec35a85828f2cfdc17e32d90449d11e278d5aebd5b44ae",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Math - Probabilités - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, arbres pondérés, tirages avec et sans remise, loi binomiale, loi exponentielle",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9673997552",
+      "matching_note": "Sujet identique au canonique, note de programme Eco adaptée ; ne pas créer de doublon."
     }
   ]
 }
