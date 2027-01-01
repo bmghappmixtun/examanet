@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:00:55.788Z",
-  "total": 1799,
+  "date": "2027-01-01T08:03:51.385Z",
+  "total": 1800,
   "documents": [
     {
       "id": "3388511552",
@@ -18268,6 +18268,16 @@
       "titre": "Série d’exercices n°1 avec correction et errata - Exponentielles - Bac Technique (2024-2025) - Bechir Fatnassi",
       "notions": "Exponentielles, asymptotes, fonction réciproque, point fixe, suites, encadrement, intégration par parties et aire.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9675877752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675877752/9675877752.pdf?t=1798790601",
+      "source_sha256": "a63e0db482be5688e39ba5a7a099247810aa20c3c685019e01a516e20a438496",
+      "correction_partielle": true,
+      "titre": "Série n°2 avec correction partielle - Logarithme et exponentielle - Bac Économie-Gestion (2015-2016) - Fahmi Rommani",
+      "notions": "Logarithme, exponentielle, primitives, limites, lecture graphique, tangente, variations et calcul d’aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
