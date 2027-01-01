@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:47:04.355Z",
-  "total": 1621,
+  "date": "2027-01-01T05:56:31.967Z",
+  "total": 1625,
   "documents": [
     {
       "id": "3388511552",
@@ -16488,6 +16488,46 @@
       "titre": "Série d’exercices N°8 avec correction et errata - Math - Probabilités - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
       "notions": "Lois uniforme et exponentielle, densité, espérance, conditionnement, absence de mémoire.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301843452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301843452/11301843452.pdf?t=1798782709",
+      "source_sha256": "563ef779ebf0406b2ac053d4031abf5006812cc6e7ebe62de74dc6b9174fd864",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle et errata - Fonction exponentielle - Bac Mathématiques (2021-2022) - L’Ahbibi Mohamed",
+      "notions": "Suites et logarithme, exponentielle, fonctions réciproques, intégrales, asymptotes, équation x ln x=n",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301843952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301843952/11301843952.pdf?t=1798782946",
+      "source_sha256": "27f042c227c5cae0cef63ace426d9f791c262287adaefd9ee446f4771338d2d3",
+      "correction_partielle": true,
+      "titre": "Série de révision N°2 avec correction partielle et errata - Exponentielle, logarithme et intégrales - Bac Mathématiques (2018-2019) - Oueslati Aymen",
+      "notions": "Exponentielle et logarithme, limites, parité, dérivabilité, fonctions réciproques, intégrations par parties, aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11301843652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301843652/11301843652.pdf?t=1798782946",
+      "source_sha256": "8df5ce95d8efe4a57638ac0a6b95b3c98808a0da948a52812f3875321a2b4880",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction - Math - Suites réelles - Bac Mathématiques (2018-2019) - Mersani Imed",
+      "notions": "Suites récurrentes, monotonie, convergence, encadrements, sommes télescopiques, suites adjacentes et limites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11301844152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301844152/11301844152.pdf?t=1798782946",
+      "source_sha256": "f3583fe72a0bd6a692a638ec92d71f338208a2d682edb1c76b6d75f7aca468ee",
+      "correction_partielle": false,
+      "titre": "Sujet de révision N°10 avec correction et errata - Math - Bac Mathématiques (2019-2020) - Maayoufi",
+      "notions": "Similitudes, limites, dérivation, intégrales, valeur moyenne, logarithme, variations, aires et suites intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
     }
   ]
 }
