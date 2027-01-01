@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:36:28.213Z",
-  "total": 1515,
+  "date": "2027-01-01T04:38:01.973Z",
+  "total": 1517,
   "documents": [
     {
       "id": "3388511552",
@@ -15417,6 +15417,26 @@
       "correction_partielle": false,
       "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2016-2017) - Haouati, Chikhaoui et Chouchaine",
       "notions": "Statistiques, régression linéaire, loi exponentielle, probabilités, ellipse, équation différentielle, logarithme, dérivation",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10319852952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10319852952/10319852952.pdf?t=1798778229",
+      "source_sha256": "2ceb940212a4d8eedc81849d8dc639f93000bd02c96e4b90e75199944dc2c609",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2016-2017) - Mechmeche Imed",
+      "notions": "Probabilités, lois binomiale et exponentielle, sphère, homothétie, congruences, équations différentielles, réciproques, statistiques",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10552407652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10552407652/10552407652.pdf?t=1798778237",
+      "source_sha256": "476f0f16a26eb0a274e853e5d698a911029a645d9566c355b92af8c4d798e287",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2016-2017) - Kaddour Abdelhamid",
+      "notions": "Intégrales, limites, parabole, tangente, logarithme, suites, congruences, équations diophantiennes, similitudes directes et indirectes",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
     }
   ]
