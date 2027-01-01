@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-31",
-  "total": 1376,
+  "date": "2027-01-01",
+  "total": 1383,
   "documents": [
     {
       "id": "3388511552",
@@ -14006,6 +14006,76 @@
       "titre": "Série de révision corrigée, document incomplet - Géométrie de l’espace - Bac Sciences techniques (2014-2015) - Bouzouraa Chaouki",
       "notions": "Plans, orthogonalité, tétraèdre, volume, aire, angle et distance ; document source de cinq pages sur six",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9661232352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661232352/9661232352.pdf?t=1798768300",
+      "source_sha256": "feb16bb260f648059f2471e56f35d854352f5a13973cfcc9040966cdd79a5507",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Mathématiques (2015-2016) - Hamda Abbes",
+      "notions": "Trigonométrie, TVI, partie entière, suites récurrentes, sommes, racines de l’unité, pentagone régulier",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9662278352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9662278352/9662278352.pdf?t=1798768307",
+      "source_sha256": "7cae1be5b8e3b0da546b95a0ef41211766d15f14b363dc134c442e42192951bd",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Mathématiques (2015-2016) - Baazouzi Zouhaier",
+      "notions": "Isométries, équations complexes, triangle équilatéral, suites récurrentes, limites, asymptotes, composition",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9662278552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9662278552/9662278552.pdf?t=1798768314",
+      "source_sha256": "d5cdf0671550ddb83cd591f67f3e3d57e55405c8ea28be2e89e9558c3f2519d5",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Mathématiques (2015-2016) - Salhi Noureddine",
+      "notions": "Nombres complexes, cercle, suites récurrentes, continuité, asymptotes, composition et TVI",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9663167252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9663167252/9663167252.pdf?t=1798768321",
+      "source_sha256": "67e81f08e24c00d194d7c9385477b4fbf31661ec321433cac39dddaf5475422f",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Mathématiques (2015-2016) - Afli Ahmed",
+      "notions": "Nombres complexes, suites récurrentes, télescopage, transformation complexe, tangente, TVI et limites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9751676752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9751676752/9751676752.pdf?t=1798768354",
+      "source_sha256": "0b66abf2515d20c16ecbc004cc75a4debcc2499106045f4437e37b13c3536121",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Économie-Gestion (2015-2016) - Lassaad Mezrigui",
+      "notions": "Exponentielle, limites, dérivées, primitives, suites récurrentes, graphes probabilistes et état stable",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9754928452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9754928452/9754928452.pdf?t=1798768361",
+      "source_sha256": "b49e63582d7dd1f9ac2220748223ae01c92031aa24232ad58cb9133a4fb9331d",
+      "correction_partielle": false,
+      "titre": "Bac blanc 2016 avec correction et errata - Math - Bac Économie-Gestion (2015-2016) - Mohamed Hedi Ghorbeli",
+      "notions": "QCM, graphes orientés, chaîne eulérienne, régression exponentielle, dérivées, asymptote oblique et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10529403152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10529403152/10529403152.pdf?t=1798768388",
+      "source_sha256": "8c684337028d76021266f988c72d409c7da495106df2ce863dcd4ba6ca8c28c5",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Technique (2017-2018) - Slimen Lazher",
+      "notions": "Primitives, dérivation, asymptotes, bijection, fonctions réciproques, droites et plans de l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
     }
   ]
 }
