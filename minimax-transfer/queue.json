@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T06:29:16.970Z",
-  "total": 1693,
+  "date": "2027-01-01T06:50:05.728Z",
+  "total": 1703,
   "documents": [
     {
       "id": "3388511552",
@@ -17208,6 +17208,106 @@
       "titre": "Série d’exercices avec correction partielle - Primitives et intégrales - Bac Sciences (2014-2015) - Belhaj Salah",
       "notions": "Primitives, domaines de définition, dérivation composée, intégration par parties, intégrales définies",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "11301983852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983852/11301983852.pdf?t=1798785972",
+      "source_sha256": "0ef6674785b3c699f3ca3613f65f734872b013942ae865786da50d78c6ab7ac4",
+      "correction_partielle": false,
+      "titre": "Exercice N°10 avec correction et complément - Math - Probabilités - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Tirages sans remise, probabilité conditionnelle, variable aléatoire, espérance, variance et fonction de répartition.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301983952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983952/11301983952.pdf?t=1798785980",
+      "source_sha256": "f534b28fa5869d5263ae8cfc48e451ba9175fde1536d13fb1bd259b66e090286",
+      "correction_partielle": false,
+      "titre": "Exercice n°13 avec correction et errata - Sphère - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Sphère, diamètre, plans tangents, plans perpendiculaires, distance et cercle de section.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301974252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974252/11301974252.pdf?t=1798785995",
+      "source_sha256": "9a60f7e01d9f88812b8b802c22f2d1c36467528e907e4625b788d5e52e2e3666",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°13 avec correction et errata - Math - Sphère - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Sphère de diamètre donné, plans tangents, perpendicularité de plans, projection orthogonale, cercle d’intersection.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301974552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974552/11301974552.pdf?t=1798786003",
+      "source_sha256": "94e69b3cb8b3f1d0f4a49fd899f8a837ff0b7189733126f9174934d5c14ebe2b",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°13′ avec correction partielle - Math - Sphère - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Droite paramétrique, plans parallèles, sections circulaires, centre et rayon d’une sphère, équation cartésienne.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301975352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301975352/11301975352.pdf?t=1798786011",
+      "source_sha256": "65e75520c65941dd057a62e14b86e2871e41b727b3a9067ce7ea46fb1a3ce5f1",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°3 avec correction et errata - Math - Logarithme - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Inéquations logarithmiques, domaine de définition, trinôme, comparaison, quotient et logarithme composé.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301975552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301975552/11301975552.pdf?t=1798786018",
+      "source_sha256": "fbad25bc24eb797aa7b0f5116265ff7a8d20326bd4c666b32108ad799f985966",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction et errata - Math - Équations différentielles - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Équations différentielles du second ordre, solutions sinusoïdales, conditions initiales, amplitude et phase.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "10552413452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10552413452/10552413452.pdf?t=1798786035",
+      "source_sha256": "3ea2824d81b191beefecb085c0db370c3942ce9833b2d67c025da84770f9ce5e",
+      "correction_partielle": false,
+      "titre": "Série Corrigée de Révision - Math - intégration+logarithme+exponentielle - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Intégrales, aire du disque, intégration par parties, récurrence, logarithme, exponentielle, bijection réciproque, primitives.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10556068452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10556068452/10556068452.pdf?t=1798786052",
+      "source_sha256": "d8489b59195b6bd1676656da96430f4ffa23ac768355c727b91dc67b85fe52ec",
+      "correction_partielle": false,
+      "titre": "Série Corrigée de Révision - Math - Arithmétique exos corrigés - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Congruences, algorithme d’Euclide, Bézout, Gauss, petit théorème de Fermat, équations diophantiennes, parité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9823120452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823120452/9823120452.pdf?t=1798786074",
+      "source_sha256": "4f1b170b37f52cc7e2281941bfe54d22d27de324bffcf060e17a9f33bb99d995",
+      "correction_partielle": false,
+      "titre": "Série corrigée - Complexes III - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Complexes, affixes, équations, lieux géométriques, trigonométrie ; complément historique non exigible en Économie-Gestion par défaut",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9414732152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414732152/9414732152.pdf?t=1798786137",
+      "source_sha256": "4f4edd6a1659a8b8f50d92f40a8ab81ed96d616e309f6d6f02c99b14c92a2af4",
+      "correction_partielle": true,
+      "titre": "Série corrigée partiellement avec errata - Logarithme - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, équations et inéquations, exponentielle, domaines, limites, dérivation, variations et asymptotes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
