@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:24:00.439Z",
-  "total": 1838,
+  "date": "2027-01-01T08:26:05.397Z",
+  "total": 1839,
   "documents": [
     {
       "id": "3388511552",
@@ -18658,6 +18658,16 @@
       "titre": "Corrigé du manuel CNP avec errata - Géométrie dans l’espace - Bac Mathématiques (2008-2009) - Abdessattar El-Faleh",
       "notions": "Géométrie dans l’espace, plans, produits scalaire et vectoriel, volumes, tangence, section, homothéties",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "9677543352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9677543352/9677543352.pdf?t=1798791925",
+      "source_sha256": "599e2ef532025276f2e671a78c810133251b343546733cfe6168c615315f13fc",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
