@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:30:50.246Z",
-  "total": 1502,
+  "date": "2027-01-01T04:34:01.755Z",
+  "total": 1513,
   "documents": [
     {
       "id": "3388511552",
@@ -15288,6 +15288,116 @@
       "titre": "Série de révision avec correction - Géométrie dans l’espace II - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
       "notions": "Produit scalaire et vectoriel, plans et droites, projections, distances, tétraèdres, sphères, sections et tangentes",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9674394652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674394652/9674394652.pdf?t=1798777894",
+      "source_sha256": "4b2101efd91e31c009f3c88d693f6b0a59f7b0686237d563ecbe8640b6360d5c",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Calcul intégral - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégrales, aires, intégration par parties, fractions rationnelles, suites et encadrement par rectangles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9859974052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859974052/9859974052.pdf?t=1798777907",
+      "source_sha256": "681803ac62b2b5fa559a25ce202d136d1fbba204b9845f6ea60fe4d6e36f8c79",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Math - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités, arbres, tirages, variables aléatoires, lois binomiale et exponentielle, indépendance et géométrie de l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "10547299752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10547299752/10547299752.pdf?t=1798777920",
+      "source_sha256": "6fddf5fd6697639d32650daedbe8aac7e094265b4fd64366617003f73813fc72",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°3 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Oueslati Aymen",
+      "notions": "Intégrales à borne variable, accroissements finis, intégration par parties, récurrences, encadrement et limites de suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10382291752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10382291752/10382291752.pdf?t=1798777927",
+      "source_sha256": "8acd9e4d1e27f7d7811ad07045ea63a90d5e298f6f28e33480c8372293258ea2",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Math - Bac Mathématiques (2017-2018) - Karmous Abdelhamid",
+      "notions": "Rolle, accroissements finis, continuité, dérivées, variations, asymptotes, équations, suites récurrentes et tracés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11164506652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506652/11164506652.pdf?t=1798777938",
+      "source_sha256": "e7b6802cddadf815534348d291420c8598b0ddc4317e6fecc7d25287ade600a0",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2015-2016) - Afli Ahmed",
+      "notions": "Lecture graphique, limites, réciproque, géométrie dans l’espace, nombres complexes, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "10574107752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574107752/10574107752.pdf?t=1798777951",
+      "source_sha256": "a84ffa010705c5ecf789c8dc374653310ab97e124d2ed508ff5471a1d2b7e497",
+      "correction_partielle": false,
+      "titre": "Série de révision N°4 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mab / Salah",
+      "notions": "Nombres complexes, triangle équilatéral, géométrie de l’espace, suites adjacentes, exponentielle, intégrales, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574106552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574106552/10574106552.pdf?t=1798777959",
+      "source_sha256": "aafc24a0fb8a86b1e57e87c1fccbfdd4455c67c3f8863744c449546c50a22cff",
+      "correction_partielle": true,
+      "titre": "Série de révision N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Probabilités conditionnelles, loi binomiale et exponentielle, nombres complexes, suites récurrentes, primitives, intégrales et aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574107352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574107352/10574107352.pdf?t=1798777966",
+      "source_sha256": "acda90fa105ca566859de2e3cb15a37aa8b5f4186f0fa8572e8ad4fd45be0828",
+      "correction_partielle": true,
+      "titre": "Série de révision N°3 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Nombres complexes, probabilités, loi binomiale et exponentielle, suites récurrentes, étude de fonctions, tangente et intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9823123452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823123452/9823123452.pdf?t=1798777983",
+      "source_sha256": "e9fa61a23b35544ab2a0dc057885a8ad38723c36712c7a8a26783bc9defa1494",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et compléments - Probabilités - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, arbres, tirages, loi binomiale, indépendance, loi exponentielle et géométrie (approfondissement)",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9859971552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859971552/9859971552.pdf?t=1798777991",
+      "source_sha256": "16278f9331db94f7074ba09a4393718a135f18111b0c1acf77c35264b27fd687",
+      "correction_partielle": false,
+      "titre": "Série avec correction et compléments - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, loi binomiale, indépendance, production, loi exponentielle, loi normale et fluctuation (compléments)",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9873216952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9873216952/9873216952.pdf?t=1798777998",
+      "source_sha256": "42ff7d8ab45c464fd2c97c16f1dabaaa8105beffa263be2d35794a170291fd33",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Intégration - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Intégration par parties, primitives, suites d’intégrales, sommes alternées, encadrements, intégrales trigonométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
