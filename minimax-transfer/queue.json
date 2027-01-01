@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:13:05.977Z",
-  "total": 1819,
+  "date": "2027-01-01T08:14:25.781Z",
+  "total": 1822,
   "documents": [
     {
       "id": "3388511552",
@@ -18468,6 +18468,36 @@
       "titre": "Série d’exercices n°1 avec correction et compléments - Probabilités - Bac Technique (2024-2025) - Bechir Fatnassi",
       "notions": "Combinaisons, urnes, probabilités conditionnelles, arbre pondéré, loi binomiale, espérance, variance et premier succès.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "3401948052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401948052/3401948052.pdf?t=1798791213",
+      "source_sha256": "b2c75b56df1cdf2e1a5dce671cb2bd07a881eedb1195b01848029bafef30d0df",
+      "correction_partielle": false,
+      "titre": "Série corrigée et complétée - Limites, continuité et dérivabilité - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Limites, encadrements, continuité, bijections, dérivation, TVI, accroissements finis, suites contractantes et sommes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "3401948252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401948252/3401948252.pdf?t=1798791219",
+      "source_sha256": "2a969ab3be1d4b820e6d66247d8cffe9f805dde66b2dd57c784f38a532f6d545",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Similitudes du plan - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Similitudes directes et indirectes, affixes, axes et centres, compositions, angles inscrits, constructions et alignement.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "9671107052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9671107052/9671107052.pdf?t=1798791241",
+      "source_sha256": "dec998c59dee566f91bf3fc11dc65e15882899dd45998895574ee849354ce710",
+      "correction_partielle": true,
+      "titre": "Série d’exercices n°4 avec correction partielle - Géométrie dans l’espace - Bac Sciences (2015-2016) - Salah Mabrouki",
+      "notions": "Géométrie dans l’espace, droites, plans, sphères, sections planes, produit vectoriel, produit mixte, volumes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
