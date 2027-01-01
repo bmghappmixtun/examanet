@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1425,
+  "total": 1431,
   "documents": [
     {
       "id": "3388511552",
@@ -14502,6 +14502,66 @@
       "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Technique (2009-2010) - 03/03 - Maatallah",
       "notions": "Logarithme, probabilités conditionnelles, géométrie de l’espace, sphère, étude de fonction exponentielle",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10470129852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10470129852/10470129852.pdf?t=1798770292",
+      "source_sha256": "974815c0386be591520b23279131550373955e94b84ec0400af4e290c057ad27",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Taieb",
+      "notions": "Nombres complexes, lieux géométriques, asymptotes, fonctions composées, continuité, suites récurrentes et sommes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10489840452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10489840452/10489840452.pdf?t=1798770302",
+      "source_sha256": "756a5046df44abafcd9bbd74aff6e8a5aca86c593c4736cb1b1f69802be2e3d2",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Ksaier Mohamed Salah",
+      "notions": "Continuité, limites, théorème des valeurs intermédiaires, équations complexes, parallélogramme et lieux géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11164504952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164504952/11164504952.pdf?t=1798770314",
+      "source_sha256": "488edf4b02753c4ccf7be5a2ab15e1410e9e1ba08f7270619813e5938796398d",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2014-2015) - Fersi Lotfi",
+      "notions": "Nombres complexes, équations, géométrie, limites graphiques, dérivation, asymptotes, symétrie",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164505052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505052/11164505052.pdf?t=1798770322",
+      "source_sha256": "dad18820294fff8be3a99fcbe644e64de3ffcebc51a74d98c8a10acc7daf6754",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2014-2015) - Ali Hamdi",
+      "notions": "Suites adjacentes, trigonométrie, dérivation, variations, théorème des valeurs intermédiaires, géométrie complexe",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164504652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164504652/11164504652.pdf?t=1798770331",
+      "source_sha256": "f574ca2de385845d1a28067ceb3bbc5beb1da99683ed8d3b74f534119fe1f23f",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2014-2015) - Talbi Rachid",
+      "notions": "Suites adjacentes et récurrentes, convexité, fonction réciproque, équations complexes et rectangle",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164504752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164504752/11164504752.pdf?t=1798770337",
+      "source_sha256": "ccddf7f5bceb5059fef89b906e97e84e2887d60d954c3105c16d72c50828e0d5",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2014-2015) - Ziadi Mourad",
+      "notions": "Fonctions réciproques, nombres complexes, losange, accroissements finis, suites récurrentes, trigonométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
     }
   ]
 }
