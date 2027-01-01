@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1448,
+  "total": 1450,
   "documents": [
     {
       "id": "3388511552",
@@ -14742,6 +14742,26 @@
       "titre": "Série de révision pour contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2022-2023) - Douma Ali",
       "notions": "Limites, continuité, fonctions composées, trigonométrie, parallélogramme, géométrie complexe, lieux",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "10729973952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10729973952/10729973952.pdf?t=1798770987",
+      "source_sha256": "4f267fda7460cdccfb03e0d8438249cf677daa588e0c95526ce2276490bcf9de",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Fehri Bechir",
+      "notions": "Logarithme, exponentielle, sphère, plan, cercle de section, asymptotes, intégration par parties, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9966536952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9966536952/9966536952.pdf?t=1798771038",
+      "source_sha256": "2f59aabfe4970451940d4d07c03a4f9471d14d89cbd9945be2aeb51eef638169",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Tlich Ahmed",
+      "notions": "Régressions linéaire et logarithmique, probabilités, loi exponentielle, radioactivité, dérivation, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
     }
   ]
 }
