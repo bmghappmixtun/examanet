@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:40:38.700Z",
-  "total": 1862,
+  "date": "2027-01-01T08:44:54.150Z",
+  "total": 1867,
   "documents": [
     {
       "id": "3388511552",
@@ -18898,6 +18898,56 @@
       "titre": "Devoir de contrôle n°1 corrigé et vérifié - Bac Mathématiques (2013-2014) - Lahbib Ghaleb",
       "notions": "Complexes et lieux, lecture graphique, limites, fonctions composées, racines, suites monotones et sommes.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9615533652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615533652/9615533652.pdf?t=1798792877",
+      "source_sha256": "d5ee3f0c22e1af065d3507e63709b65358d3bb5b8fe6e1ee00e94882bd713cad",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Géométrie dans l’espace - Bac Sciences (2014-2015) - Salah Belhaj",
+      "notions": "Produit vectoriel, droites et plans, orthogonalité, tétraèdres, volumes, distance à un plan, sphère tangente.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6510592452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510592452/6510592452.pdf?t=1798792946",
+      "source_sha256": "fb1d62106bff8c8ff8f8fd2768da6ea2acbe49580668bdc52410ca904f191c24",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle et errata - Bac Mathématiques (2012-2013) - M. Hamdi et Abderrazek Mhamdi",
+      "notions": "Isométries, variations, lecture graphique, suites adjacentes, bijection réciproque, accroissements finis, complexes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "6510595152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510595152/6510595152.pdf?t=1798792971",
+      "source_sha256": "fb2619819e4755552ebd51235d581ab03022aa7bb41896c65e7520581a7dd687",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°2 avec correction et errata - Bac Mathématiques (2013-2014) - Mongi et Abderrazek Mhamdi",
+      "notions": "Similitudes directes et indirectes, intégrales à borne variable, fonctions réciproques, suites, aires et volumes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "3588227152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3588227152/3588227152.pdf?t=1798793014",
+      "source_sha256": "aa0712c1c75c5c906c1dab4778fb018b02e6c000e98256d0d387ffb197f35e59",
+      "correction_partielle": true,
+      "titre": "Série n°2 avec correction partielle - Nombres complexes - Bac Mathématiques (2010-2011) - Chouchane Guetat",
+      "notions": "Nombres complexes, modules, arguments, lieux géométriques, cercle d’Apollonius, rotations, racines cubiques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "3557917652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3557917652/3557917652.pdf?t=1798793027",
+      "source_sha256": "6959fd1c89595e0acee0824e016df97a2c5144af4d2ebf3f69c9c587eb48cf31",
+      "correction_partielle": false,
+      "titre": "Sujet de révision n°1 avec correction et errata - Bac Mathématiques (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Nombres complexes, hyperbole, arithmétique, similitudes, logarithme, exponentielle, suites, intégrale",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
     }
   ]
 }
