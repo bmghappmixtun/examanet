@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:45:03.158Z",
-  "total": 1617,
+  "date": "2027-01-01T05:47:04.355Z",
+  "total": 1621,
   "documents": [
     {
       "id": "3388511552",
@@ -16448,6 +16448,46 @@
       "titre": "Série de révision avec correction partielle et errata - Probabilités II - Bac (2015-2016) - Chaouki Bouzouraa",
       "notions": "Probabilités totales et conditionnelles, loi binomiale, événements indépendants, espérance, arbres pondérés",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11301974652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974652/11301974652.pdf?t=1798782335",
+      "source_sha256": "0d9672cb7fd9824ee2ec77544d762152d6548f6cc26904b8b30bc6bf120ec5dc",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°4 avec correction vérifiée - Math - Équation différentielle - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Équation différentielle du premier ordre, solution homogène et particulière affine, valeur moyenne, intégration.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301974752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974752/11301974752.pdf?t=1798782343",
+      "source_sha256": "b90143350c3b59bb2649b1347b5385df67e52d763f19a6ac4aea88c595ed3a17",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°5 avec correction et errata - Math - Équation différentielle - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Équation différentielle du premier ordre, solution homogène, particularisation trigonométrique, dérivation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301975052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301975052/11301975052.pdf?t=1798782393",
+      "source_sha256": "5fc3e591b4988ff772ae0996b644106f2dd6f18e5487ef68fb74ae5b16a5c345",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°6 avec correction partielle - Math - Probabilités - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Loi exponentielle, conditionnement, absence de mémoire, loi binomiale, nombre minimal d’appareils.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301975152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301975152/11301975152.pdf?t=1798782399",
+      "source_sha256": "f85760792868d7d7eddf25cbfe95b5808325c7a01aea1179e99d2ff27c1eb53c",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°8 avec correction et errata - Math - Probabilités - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Lois uniforme et exponentielle, densité, espérance, conditionnement, absence de mémoire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
     }
   ]
 }
