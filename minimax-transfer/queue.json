@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1450,
+  "total": 1458,
   "documents": [
     {
       "id": "3388511552",
@@ -14762,6 +14762,90 @@
       "titre": "Devoir de Synthèse N°3 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Tlich Ahmed",
       "notions": "Régressions linéaire et logarithmique, probabilités, loi exponentielle, radioactivité, dérivation, intégrales",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510893052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893052/6510893052.pdf?t=1798771167",
+      "source_sha256": "1104d5a921aa44fbf6845b920a0b618a3bfd8124839573e5c040e889d8a506a8",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Mathématiques (2010-2011) - Karmous Abdelhamid",
+      "notions": "Statistiques, arithmétique, exponentielle, intégrales, volumes, suites, sphère, similitudes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510893152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893152/6510893152.pdf?t=1798771176",
+      "source_sha256": "d94419104ffb283be225d6ed49895e83a9021d4be65dd32f57085b287074e25e",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec correction partielle - Math - Bac Mathématiques (2010-2011) - Lahmadi Adel",
+      "notions": "Exponentielle, intégrales, complexes, homothétie, arithmétique, rotations, similitudes, logarithme, sommes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9859968952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859968952/9859968952.pdf?t=1798771191",
+      "source_sha256": "eefdf80fc6f616ffb0fa3417bbc03c2a53b6207d63005501bf6a53fac81052b3",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, indépendance, arbres, tirages sans remise, loi binomiale, seuils et espérance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9859974652",
+      "matching_note": "Homologue source strictement identique et compatible Eco ; ne pas traiter deux fois le même homologue Examanet."
+    },
+    {
+      "id": "9855478352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9855478352/9855478352.pdf?t=1798771201",
+      "source_sha256": "77ff97e8c5498378a254f8ef09dd85758b5d64a303ebe51b0b10709643f07e79",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Logarithme népérien - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Logarithmes, équations, inéquations, domaines, limites, dérivées, variations, asymptotes, fonction auxiliaire, théorème des valeurs intermédiaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9855478752",
+      "matching_note": "Homologue source strictement identique et compatible Eco ; ne pas traiter deux fois le même homologue Examanet."
+    },
+    {
+      "id": "11164506152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506152/11164506152.pdf?t=1798771215",
+      "source_sha256": "ee0ca2c7754d2bd614215b9cafa9868f8e66a4866eee7fee465a3b7a9d277c8f",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2015-2016) - A. Letaief, J. Hmidi et S. Sola",
+      "notions": "Lecture graphique, suites récurrentes, dérivation, théorème des accroissements finis, racines complexes, cercle circonscrit",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164506452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506452/11164506452.pdf?t=1798771225",
+      "source_sha256": "b85c1ae00072f6a27c2016dd106de5ca219577c6dcf9e5604eade23ecef48ff9",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Maatallah",
+      "notions": "Nombres complexes, triangle équilatéral, suites adjacentes, théorème des valeurs intermédiaires, fonction réciproque",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "9789357552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9789357552/9789357552.pdf?t=1798771239",
+      "source_sha256": "1fb5e624fc8e8caa81302c2bdf864c24c2465bf3c933f0a2e5423479276b3ce7",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Nombres complexes - Afli Ahmed",
+      "notions": "Formes trigonométrique et exponentielle, arguments, affixes, transformations, lieux géométriques, parallélogramme, carré",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9789357852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9789357852/9789357852.pdf?t=1798771247",
+      "source_sha256": "4ad537276556bfc7e6883afaedc323d3ab5040e1ba21df49e1c6a475a1d5b678",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Continuité et limites - Afli Ahmed",
+      "notions": "Limites, continuité, formes indéterminées, rationalisation, valeurs absolues, prolongement, composition, valeurs intermédiaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
