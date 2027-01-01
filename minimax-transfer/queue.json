@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T06:23:46.920Z",
-  "total": 1682,
+  "date": "2027-01-01T06:29:16.970Z",
+  "total": 1693,
   "documents": [
     {
       "id": "3388511552",
@@ -17098,6 +17098,116 @@
       "titre": "Série corrigée avec correction partielle et errata - Logarithme népérien - Bac (2017-2018) - Chaouki Bouzouraa",
       "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "10607847852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10607847852/10607847852.pdf?t=1798784663",
+      "source_sha256": "ba46ceaeb00fcd3d9bac8c487ae82c68ad1c0fe3115cd1905b3811519c9d27ed",
+      "correction_partielle": false,
+      "titre": "Fiche de révision complétée et corrigée - Étude de fonctions - Bac Toutes Sections (2017-2018) - Hani Sayhi",
+      "notions": "Domaines, signes, asymptotes, dérivées, variations, convexité, points d’inflexion, tracés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10607848752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10607848752/10607848752.pdf?t=1798784672",
+      "source_sha256": "87979b9878641fdc1f1f6d889244536262fae817e4765ebd009a9159ffca8dfb",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Dérivabilité - Bac Toutes Sections (2017-2018) - Hani Sayhi",
+      "notions": "Lecture graphique, tangentes, dérivabilité, dérivée, demi-tangentes, approximation affine",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10000951952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10000951952/10000951952.pdf?t=1798784679",
+      "source_sha256": "6c8add13e829fb0c0a0db6c94a51f9922b1fc76f0a5243a20966537ab004db2c",
+      "correction_partielle": false,
+      "titre": "Sujet de révision n°3 avec correction et errata - Arithmétique, espace et analyse - Bac Mathématiques (2016-2017) - Salah Hannachi",
+      "notions": "Congruences, sphère, homothétie, logarithme, exponentielle, réciproque, intégrales, suites, volume, inflexion.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574286552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574286552/10574286552.pdf?t=1798784690",
+      "source_sha256": "43a4ba08827e79f7640d27ef7ba5aaca70c004e6b7bcfe00165b7dfb9fb010ce",
+      "correction_partielle": false,
+      "titre": "Série séance n°2 avec correction et errata - Arithmétique, exponentielle et logarithme - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Congruences, équations diophantiennes, exponentielle, logarithme, dérivées, réciproque, aires, suites intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574287052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574287052/10574287052.pdf?t=1798784698",
+      "source_sha256": "6af98bacf23e9ecd205d3ae4ed6f984b1b5165d8953a22a653495c3bbb953daa",
+      "correction_partielle": false,
+      "titre": "Séance 3 avec correction - Divisibilité et Bézout - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Congruences, divisibilité, division euclidienne, PGCD, Bézout, inverses modulaires, petit théorème de Fermat, systèmes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9662277352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9662277352/9662277352.pdf?t=1798784715",
+      "source_sha256": "ff04178d4cb0e553f69e1a82d62b0ff55154cf4c1fa2e682aaff3441bcceb5a5",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Suites - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, suites adjacentes, limites, récurrence, points fixes, suites auxiliaires et seuils",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9674396052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674396052/9674396052.pdf?t=1798784886",
+      "source_sha256": "528c762d18cec7dcca63abf1736ef676c8dd779effc24e6d2f67b1233f29984c",
+      "correction_partielle": false,
+      "titre": "Série corrigée de révision - Lois de probabilités continues, avec errata - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Lois uniforme et exponentielle, durée de vie, conditionnement, densité, espérance et loi binomiale",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9823114652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823114652/9823114652.pdf?t=1798784895",
+      "source_sha256": "acba56d346bcd0f558cb7a1181048adb37cd53dfce9d206d1d5a45372c409ea2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Suites numériques - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Suites homographiques, récurrence, suites auxiliaires, monotonie, convergence, point fixe, accroissements finis, suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9675896352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675896352/9675896352.pdf?t=1798784906",
+      "source_sha256": "fea181338f4808717feb316e4ce932fd5ccf696027a98b80f15861983fee5df8",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Probabilités II - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités totales et conditionnelles, loi binomiale, événements indépendants, espérance, arbres pondérés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9611430752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9611430752/9611430752.pdf?t=1798784915",
+      "source_sha256": "bf2dcc59aca35f7eb9dd5651ad71da5f98d7a292640174bc561db32a8e1c633c",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Géométrie dans l’espace - Bac Sciences (2014-2015) - Belhaj Salah",
+      "notions": "Produit scalaire et vectoriel, plans, droites, sphères, distances, volumes et géométrie dans l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9613870052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9613870052/9613870052.pdf?t=1798784922",
+      "source_sha256": "d8448e45223933d176f761827a840aed97dab319d86101675725398f64663800",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Primitives et intégrales - Bac Sciences (2014-2015) - Belhaj Salah",
+      "notions": "Primitives, domaines de définition, dérivation composée, intégration par parties, intégrales définies",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
