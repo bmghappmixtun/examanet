@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:22:09.622Z",
-  "total": 1486,
+  "date": "2027-01-01T04:24:44.599Z",
+  "total": 1496,
   "documents": [
     {
       "id": "3388511552",
@@ -15128,6 +15128,106 @@
       "titre": "Série d’exercices avec correction et errata - Math - Suites - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
       "notions": "Suites récurrentes, suites adjacentes, limites, récurrence, points fixes, suites auxiliaires et seuils",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "10564708252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10564708252/10564708252.pdf?t=1798777369",
+      "source_sha256": "a6d6815eb009b9ac641fcfab15a3c6e4b56a8ecc01e232684383d83bd12ef43f",
+      "correction_partielle": false,
+      "titre": "Série de 150 QCM avec correction - Logarithme, exponentielle, probabilités - Bac Toutes Sections (2014-2015) - Y. Boulila",
+      "notions": "Logarithme, exponentielle, dérivées, limites, équations, dénombrement, probabilités conditionnelles, loi binomiale, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9823123352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823123352/9823123352.pdf?t=1798777382",
+      "source_sha256": "fa617d42f2b4d4b034970c122298f77c0507a0e8828a237a7137d1a36b7eb52f",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Probabilités - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Probabilités, arbres, tirages, variables aléatoires, lois binomiale et exponentielle, indépendance et géométrie de l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9371373552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9371373552/9371373552.pdf?t=1798777392",
+      "source_sha256": "1d828b727729a028cb28feb6554bd2167d9fbfd142dbfae4250e978d4d74c8eb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Exponentielle - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Équations et inéquations exponentielles, dérivées, imparité, asymptotes, variations, tangente passant par l’origine, intégration, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "6510971652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510971652/6510971652.pdf?t=1798777404",
+      "source_sha256": "e69acaf7dd384b5a4c278182498f62447ebe4572baf4d6f348d8da10fc7c9bdd",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Graphes - Bac Économie-Gestion (2013-2014) - Khammour Khalil",
+      "notions": "Graphes, QCM, connexité, degrés, Euler, coloriage, matrices d’adjacence, Dijkstra, chaînes et cycles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9667702852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9667702852/9667702852.pdf?t=1798777412",
+      "source_sha256": "b3c4c9e127b4258e8bce458853e67cb815543dc56e9b92fa5cda540050ec7650",
+      "correction_partielle": false,
+      "titre": "Série 8 avec correction - Graphes - Bac Économie-Gestion (2015-2016) - Khammour Khalil",
+      "notions": "Graphes orientés et non orientés, Euler, matrices et puissances, diamètre, Dijkstra, coloriage",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9849746152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9849746152/9849746152.pdf?t=1798777422",
+      "source_sha256": "917e0f020a35d1e8f48cc067f92a8080aaed6376cdaaa01f34d8a2c780644bb0",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Math - Bac Mathématiques (2016-2017) - Mohamed Benzina",
+      "notions": "Isométries, déplacements, antidéplacements, symétries glissantes, rotations et composition des transformations du plan",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10550312752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10550312752/10550312752.pdf?t=1798777429",
+      "source_sha256": "45193184f81db2bf698cde25c6dd86938c0b498e408c2ece9171a3207f4c8b01",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Math - Bac Mathématiques (2017-2018) - Karmous Abdelhamid",
+      "notions": "Paraboles, foyer, directrice, sommet, tangentes, constructions géométriques, corde focale et alignement",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11164505852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505852/11164505852.pdf?t=1798777445",
+      "source_sha256": "f29666803a6cb75ead50d63db551227271e68a1e45d1852077cf5ceaab620bd3",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2015-2016) - Majdi Saoudi",
+      "notions": "Lecture graphique, suites adjacentes, fonctions réciproques, dérivation, équations complexes, géométrie du plan",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164505952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505952/11164505952.pdf?t=1798777452",
+      "source_sha256": "dd8ba651bd7eac4e25b93487741353f33b850c9ee17e8f852e33e1edc81750b1",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2015-2016) - Nebti Khaled",
+      "notions": "Nombres complexes, lieux géométriques, fonctions réciproques, suites récurrentes, inégalité des accroissements finis",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164506052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506052/11164506052.pdf?t=1798777458",
+      "source_sha256": "4babf7bf6d9d3edfa920947f4ced80dd7b1d78e939a5a2133ada8758228ac381",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2015-2016) - Bahri Tmim et Bouhani Allala",
+      "notions": "Lecture graphique, fonction réciproque, accroissements finis, suites récurrentes, nombres complexes, rotations",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
     }
   ]
 }
