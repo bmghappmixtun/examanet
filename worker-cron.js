@@ -158,6 +158,32 @@ export default {
     const url = new URL(request.url);
     const startTime = Date.now();
 
+    // 2027-01-01 : garde-fou "path mal encode" AVANT Next (les 2 500 restants).
+    //  (A) chemin avec extension (/%c0.txt) : le matcher du middleware exclut
+    //      `.*\..*` => son garde-fou ne s'execute jamais => `at decode` => 500.
+    //  (B) chemin avec "%" litteral (%25) : pathname decode 2 fois (middleware
+    //      puis next-intl) => 2e decodage invalide (`%'`, `%x2`) => URIError => 500.
+    // Le double decodage ne concerne que les chemins ou next-intl s'execute
+    // (ni /api, ni /_next, ni extension) : ailleurs prod repond deja 200/404.
+    const malformed = () =>
+      new Response('Malformed URL', {
+        status: 400,
+        headers: { 'content-type': 'text/plain; charset=utf-8' },
+      });
+    let decodedPath;
+    try {
+      decodedPath = decodeURIComponent(url.pathname);
+    } catch {
+      return malformed();
+    }
+    if (!/^\/(api|_next)(\/|$)/.test(url.pathname) && !url.pathname.includes('.')) {
+      try {
+        decodeURIComponent(decodedPath);
+      } catch {
+        return malformed();
+      }
+    }
+
     // Pas de cache HTML ici : la prod se fie au cache edge standard
     // (Cache-Control: s-maxage=120 posé par next.config.js).
     const response = await openNextWorker.fetch(request, env, ctx);
