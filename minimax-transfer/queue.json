@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1383,
+  "total": 1387,
   "documents": [
     {
       "id": "3388511552",
@@ -14076,6 +14076,46 @@
       "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Technique (2017-2018) - Slimen Lazher",
       "notions": "Primitives, dérivation, asymptotes, bijection, fonctions réciproques, droites et plans de l’espace",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
+    },
+    {
+      "id": "9794137052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9794137052/9794137052.pdf?t=1798768524",
+      "source_sha256": "b4117f4fef5f8dae3b20f198edc261668f6e03a9f97acf2a63ee78a3e899b067",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Ali Hamdi",
+      "notions": "Nombres complexes, lieux géométriques, continuité, limites, variations, compositions et lecture graphique",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9794137152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9794137152/9794137152.pdf?t=1798768532",
+      "source_sha256": "0802acc0c4367daff0a6b4d375e0cf870e6f7018042a8ba69a1cc87ead995b7c",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Barhoumi Béchir et Saadaoui Ramzi",
+      "notions": "Continuité, limites, théorème des valeurs intermédiaires, nombres complexes et géométrie du plan",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9796109252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9796109252/9796109252.pdf?t=1798768540",
+      "source_sha256": "01ed157c2424b53b381ffa91097f4b35b558d34cc0bb89a3c3257dbd78515719",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences exp. (2016-2017) - Afli Ahmed",
+      "notions": "Lecture graphique, dérivation, continuité, nombres complexes, géométrie, suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9796109752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9796109752/9796109752.pdf?t=1798768546",
+      "source_sha256": "3d6ce606e443413437bd4d6780e3e95e23d611fa50074fada3b4ce90aabace14",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences exp. (2016-2017) - Chokri Hlaoui, Abderrahmen Azzouz et Wissem Fligène",
+      "notions": "Formes exponentielles, géométrie complexe, limites, continuité, théorème des valeurs intermédiaires, suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
