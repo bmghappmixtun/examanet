@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:16:18.181Z",
-  "total": 1572,
+  "date": "2027-01-01T05:26:42.051Z",
+  "total": 1583,
   "documents": [
     {
       "id": "3388511552",
@@ -15996,6 +15996,116 @@
       "titre": "Série d’exercices N°1 avec correction partielle et réserves - Intégrales - Bac Sciences expérimentales (2026-2027) - Arayssi Mohamed Ali",
       "notions": "Primitives, intégration par parties, fonctions définies par intégrales, suites intégrales, aires et volumes",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "9617226152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617226152/9617226152.pdf?t=1798780944",
+      "source_sha256": "1d88687f3a866be1d7389d2842ede17b7678bf8c26ac88659cb9d399837b2963",
+      "correction_partielle": true,
+      "titre": "Série de révision N°18 avec correction partielle - Suites et géométrie de l’espace - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, méthode de Héron, convergence, géométrie de l’espace, losange, plan tangent à une sphère, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9673997252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9673997252/9673997252.pdf?t=1798780954",
+      "source_sha256": "9fa25407f57bebfbbbeba4203971fc36134f49bd667f6845fc2e974f5a1a7492",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Math - Probabilités - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, arbres pondérés, tirages avec et sans remise, loi binomiale, loi exponentielle",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10798049052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10798049052/10798049052.pdf?t=1798780972",
+      "source_sha256": "bb0173812ee167d453ebd65fecef94a87b3892ed353077f31f50794a0859d783",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Probabilités - Bac Toutes Sections (2018-2019) - Hajji Makrem",
+      "notions": "Probabilités conditionnelles, lois uniforme, exponentielle et binomiale, fonction de répartition, espérance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "6510893352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893352/6510893352.pdf?t=1798781055",
+      "source_sha256": "6b07a774b7675696cfd45a0b76eb2685be7aec6b752d7f8fe92288bd9d725c8e",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Mathématiques (2010-2011) - Boubaker Tabbabi",
+      "notions": "Dérivation, exponentielle, primitives, intégrales, homothétie, plans, sphères, projection orthogonale",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510893452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893452/6510893452.pdf?t=1798781061",
+      "source_sha256": "204d76c3d499221bac828451e59c13c53a9d7700c6ddf91d2992357682cdec77",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 avec correction - Math - Bac Mathématiques (2010-2011) - Haouati Chokri",
+      "notions": "Statistiques, régression, congruences, PGCD, géométrie de l’espace, homothétie, dérivation, suites récurrentes, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9675896552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675896552/9675896552.pdf?t=1798781080",
+      "source_sha256": "3dc9dfe922e348536e25231430f46882e635019be1b3dde99f29e23b377e794e",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Probabilités II - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités totales et conditionnelles, loi binomiale, événements indépendants, espérance, arbres pondérés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9823127252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823127252/9823127252.pdf?t=1798781087",
+      "source_sha256": "2617a10c74955d5063eeedf42da0bdd0721d61276f3eeb8419e02811d5f7a029",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Graphes probabilistes - Bac — complément historique Info (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Graphes probabilistes, matrice de transition et état stable — programme historique 2006, non exigible selon progression Info 2024.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9823130052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823130052/9823130052.pdf?t=1798781097",
+      "source_sha256": "ac895d2d22871822300de92d6793066caf5b9be03761814284fb8b30925a4df5",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Graphes - Bac — complément historique Info (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Graphes, Euler, coloration, matrices, plus court chemin — programme historique 2006, non exigible selon progression Info 2024.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "11301844452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301844452/11301844452.pdf?t=1798781118",
+      "source_sha256": "4814e0897bd3b0c09dd8eb1de76e927ffe3a585fbac9bd3ec14ae4d72ad5ccb9",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction et errata - Fonctions réciproques - Bac Mathématiques (2020-2021) - Mersani Imed",
+      "notions": "Fonctions réciproques, dérivation, trigonométrie, bijections, isométries, suites, point fixe, limites, somme télescopique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11329259852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329259852/11329259852.pdf?t=1798781143",
+      "source_sha256": "b5430eec756ed65f2c7cc36a750528d45f41eab3362015e9f593f08e7b91fa0e",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°2 avec correction partielle et errata - Math - Fonction ln - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Logarithme, dérivation, fonction réciproque, tangentes, intégration, point fixe, suites récurrentes et variations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329260152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329260152/11329260152.pdf?t=1798781154",
+      "source_sha256": "a40e5ab382457d5f9a8a65a9645e3500e96524716ad169e79271c4022ff72ba6",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 corrigée avec errata – Math – Suites – Bac Économie et Gestion (2024-2025) – Fatnassi Bechir",
+      "notions": "Suites récurrentes, monotonie, convergence, suites auxiliaires arithmétiques et géométriques, limites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
