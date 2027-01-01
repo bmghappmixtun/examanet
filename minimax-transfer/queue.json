@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T03:58:15.257Z",
-  "total": 1472,
+  "date": "2027-01-01T04:22:09.622Z",
+  "total": 1486,
   "documents": [
     {
       "id": "3388511552",
@@ -14988,6 +14988,146 @@
       "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2013-2014) - Oueslati Mongi",
       "notions": "Similitudes, parabole, équations différentielles, intégrales, exponentielle, suites et sommes alternées",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9750394852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9750394852/9750394852.pdf?t=1798776941",
+      "source_sha256": "2d878a9b210673180c643a49adb8be8c59ac5cf018d91dd5a7a7d0110a60efbb",
+      "correction_partielle": false,
+      "titre": "Série 17 avec correction - Graphes probabilistes - Bac Économie-Gestion (2015-2016) - Khammour K.",
+      "notions": "Graphes probabilistes, matrices de transition, états stables, suites géométriques, évolution de proportions et seuils",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9914294752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9914294752/9914294752.pdf?t=1798776952",
+      "source_sha256": "dc835e1dd184048ad9f222cea6ac883eb07d3faabd0f64ca6e1783382c5334fc",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Exponentielle et logarithme - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, logarithme, limites, dérivées, variations, tangentes, suites d’intégrales et calcul d’aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10756507952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10756507952/10756507952.pdf?t=1798776964",
+      "source_sha256": "327195a0b25f71aee39b8dca05da36dc477c2975545713d0d50b5913ea0b687b",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Sciences exp. (2018-2019) - Tlich Ahmed",
+      "notions": "Plans, sphères tangentes, fonction logarithme, réciproque, intégration par parties, aires, point fixe et suite récurrente",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10794324052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10794324052/10794324052.pdf?t=1798777292",
+      "source_sha256": "0cc7d96a790b982a77bbc0fdcc5ecd17f48d880b4cc46e2dc0e2d8275e039ece",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Sciences exp. (2018-2019) - M. Bayoudhi et Ghazi Sfaxi",
+      "notions": "Lecture graphique, logarithme, fonctions réciproques, suites intégrales, sphère, volume, intégrale trigonométrique",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9829664452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9829664452/9829664452.pdf?t=1798776985",
+      "source_sha256": "dc1a2bbe8ebd4704ceb122eecb7f13ab06a1be9575e94de3c8c90ef267cf4562",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Géométrie dans l’espace - Bac Technique (2016-2017) - Salah Hannachi",
+      "notions": "Produit vectoriel, plans, projections, distances, tétraèdres, sphères, sections circulaires, plans tangents, QCM Bac",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "11164944052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164944052/11164944052.pdf?t=1798777064",
+      "source_sha256": "f264bd7a6ac776848d5a3ae529c205a54036d9abf3ce19973b7ecddb1bcb4def",
+      "correction_partielle": false,
+      "titre": "Bac blanc avec correction - Math - Bac Technique (2016-2017) - Saemongi",
+      "notions": "Régression linéaire et inverse, probabilités conditionnelles, espérance, fonction exponentielle, intégrales et suite",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9356797752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9356797752/9356797752.pdf?t=1798777132",
+      "source_sha256": "38112d32bc7e1f4482d2969e690b7588b2ca4fc67964f7f6e683399b619b8911",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2013-2014) - Afli Ahmed et Lejmi Malika",
+      "notions": "Similitudes, coniques, hyperbole, parabole, volumes, intégrales, suites, dérivabilité, logarithme",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9423711452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423711452/9423711452.pdf?t=1798777141",
+      "source_sha256": "e8576989e4c389daf62b37177b83657c0c806db7880608bf54bd78d5535bd6dc",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2013-2014) - Zarati Moncef, Marzouk Ali et Ben Hassine Hedi",
+      "notions": "Similitudes, congruences, PGCD, logarithme, exponentielle, intégrales, suites, ellipse et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164506252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506252/11164506252.pdf?t=1798777153",
+      "source_sha256": "b90cb9fd16db36279bd54ef2939800e25b9049cf10ac4aa49651d8adc3558cf9",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences exp. (2016-2017) - Bouhani Allala et Bahri Tmim",
+      "notions": "Lecture graphique, dérivée seconde, fonctions réciproques, suites récurrentes et adjacentes, nombres complexes, trapèze",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164506552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506552/11164506552.pdf?t=1798777162",
+      "source_sha256": "83c81aba0ead253f57fcbe4327f5fa997231a8a1b5f61495c4f768f11567550e",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences exp. (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Géométrie dans l’espace, nombres complexes, cercle, fonctions réciproques, inflexion, suites récurrentes, sommes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "6485442652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6485442652/6485442652.pdf?t=1798777176",
+      "source_sha256": "0dcafb8fd5cb4914a367d56a801fe18bab96aacf9bc36990dd520aac32872e5f",
+      "correction_partielle": false,
+      "titre": "Série 2 avec correction et errata - Matrices - Bac Économie-Gestion (2012-2013) - Khammour K.",
+      "notions": "Matrices, sommes et produits, dimensions, déterminants, inverses, relations polynomiales et systèmes linéaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "6510971752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510971752/6510971752.pdf?t=1798777186",
+      "source_sha256": "bae5639f11ff5896767255562b4b05679644094c35f2adeea0e7329d08d62a50",
+      "correction_partielle": true,
+      "titre": "Série 8 avec correction partielle - Lecture graphique et primitive - Bac Économie-Gestion (2013-2014) - Khammour K.",
+      "notions": "Lecture graphique, nombres dérivés, tangentes, asymptotes, position relative et primitives",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9823138852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823138852/9823138852.pdf?t=1798777201",
+      "source_sha256": "9fc10644ba6cc679ff7a997595ff3612c0a0621fac475c82a8122ec1b0dc8e29",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Statistiques - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Nuages, covariance, corrélation, régression affine, ajustements inverse et exponentiel, prévisions et erreur",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9662277752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9662277752/9662277752.pdf?t=1798777210",
+      "source_sha256": "ff04178d4cb0e553f69e1a82d62b0ff55154cf4c1fa2e682aaff3441bcceb5a5",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Suites - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, suites adjacentes, limites, récurrence, points fixes, suites auxiliaires et seuils",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
     }
   ]
 }
