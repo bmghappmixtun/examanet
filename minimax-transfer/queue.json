@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:58:20.819Z",
-  "total": 1884,
+  "date": "2027-01-01T13:42:46.478Z",
+  "total": 1886,
   "documents": [
     {
       "id": "3388511552",
@@ -19118,6 +19118,26 @@
       "titre": "Série avec correction partielle - Analyse, intégrales, suites, logarithme et exponentielle - Bac Sciences (2017-2018) - Aymen Oueslati",
       "notions": "Bijection, intégrales à borne variable, logarithme, exponentielle, suites intégrales et hyperbole (complément).",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9591966852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9591966852/9591966852.pdf?t=1798810900",
+      "source_sha256": "3830d2d2c162f53fcab10826fd317e65e30b55b7b5d7b0bd1627fdfc7b79fe57",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigés - Suites réelles - Bac Sciences expérimentales (2014-2015) - Bouzouraa Anis",
+      "notions": "Suites récurrentes, suites géométriques, récurrence, monotonie, convergence, somme et suites adjacentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9423721452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423721452/9423721452.pdf?t=1798810932",
+      "source_sha256": "d9181b079193c411b39312d97d62390b06297f5103e7a086ab67f152e8812e88",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Intégrales - Bac Sciences expérimentales (2013-2014) - Bouzouraa Anis",
+      "notions": "Primitives, intégrales définies, intégration par parties, suites d’intégrales, aire et volume de révolution.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
