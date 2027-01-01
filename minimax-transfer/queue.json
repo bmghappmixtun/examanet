@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T06:55:40.059Z",
-  "total": 1712,
+  "date": "2027-01-01T07:01:18.640Z",
+  "total": 1719,
   "documents": [
     {
       "id": "3388511552",
@@ -17397,6 +17397,76 @@
       "correction_partielle": true,
       "titre": "Série d’exercices n°2 avec correction partielle - Intégration - Bac Sciences (2017-2018) - Oueslati Aymen",
       "notions": "Intégrales à borne variable, accroissements finis, intégration par parties, suites intégrales, encadrement et limite",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9688008552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9688008552/9688008552.pdf?t=1798786684",
+      "source_sha256": "4c6522856e024f04404695e1e4e98710bb7a7eb88cf2a9684075ab013248286f",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Probabilités III - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, indépendance, loi binomiale, espérance, variance, suites probabilistes, dénombrement et estimation",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11021335152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11021335152/11021335152.pdf?t=1798786732",
+      "source_sha256": "cec7e0d9ee7ad93d2d58d19a10da8f48394085958b52bf9adbe168ada1b2ee71",
+      "correction_partielle": true,
+      "titre": "Série de révision 1 avec correction partielle - Math - Bac (2019-2020) - Béchir Fehri",
+      "notions": "Études de fonctions, bijections, exponentielle, logarithme, aires, suites, probabilités ; compléments scientifiques hors programme EG",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9688008752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9688008752/9688008752.pdf?t=1798786750",
+      "source_sha256": "ef660b7f749aa5a2a005d03547f75281ceac96fe43c35a705ffa6c7f0746001b",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Probabilités III - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, Bayes, loi binomiale, dénombrement, espérance, variance et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "10707737052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707737052/10707737052.pdf?t=1798786785",
+      "source_sha256": "23c9b888b7ef84525f8e71cdaea9579652e821874c04dec209371384b293a1b4",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Logarithme et exponentielle - Bac (2018-2019) - Bechir Fehri",
+      "notions": "Logarithmes, exponentielles, dérivation, asymptotes, fonctions réciproques, points fixes, suites, intégration et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "11301984152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301984152/11301984152.pdf?t=1798786810",
+      "source_sha256": "b3a2675669da864d27dfd9c6123b36dcbd0ace2cab560d43679f17a56ed59383",
+      "correction_partielle": false,
+      "titre": "Exercice N°3 avec correction et errata - Math - Inéquations logarithmiques - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Domaines du logarithme, équations et inéquations, trinôme, quotient, logarithme composé et intervalles de solutions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "10607847752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10607847752/10607847752.pdf?t=1798786830",
+      "source_sha256": "ba46ceaeb00fcd3d9bac8c487ae82c68ad1c0fe3115cd1905b3811519c9d27ed",
+      "correction_partielle": false,
+      "titre": "Fiche de révision complétée et corrigée - Étude de fonctions - Bac Toutes Sections (2017-2018) - Hani Sayhi",
+      "notions": "Domaines, signes, asymptotes, dérivées, variations, convexité, points d’inflexion, tracés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10607848552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10607848552/10607848552.pdf?t=1798786840",
+      "source_sha256": "87979b9878641fdc1f1f6d889244536262fae817e4765ebd009a9159ffca8dfb",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Dérivabilité - Bac Toutes Sections (2017-2018) - Hani Sayhi",
+      "notions": "Lecture graphique, tangentes, dérivabilité, dérivée, demi-tangentes, approximation affine",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
