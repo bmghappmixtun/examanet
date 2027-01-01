@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T06:03:18.902Z",
-  "total": 1637,
+  "date": "2027-01-01T06:10:24.452Z",
+  "total": 1660,
   "documents": [
     {
       "id": "3388511552",
@@ -16648,6 +16648,236 @@
       "titre": "Série avec correction complète et errata - Logarithme népérien - Bac (2013-2014) - Chaouki Bouzouraa",
       "notions": "Logarithme, dérivation, variations, intégration, suites, aires et correction des domaines géométriques",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9414744152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414744152/9414744152.pdf?t=1798783459",
+      "source_sha256": "b7b68351e1aa80c10967c355a46e0db0e501d053fde6d1e6ca4da38b17484e0a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Probabilités 1 - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Probabilités conditionnelles, formule des probabilités totales, arbres pondérés, indépendance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9431299752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9431299752/9431299752.pdf?t=1798783468",
+      "source_sha256": "b43c91b747d926f53895f32a25391e05ed10263a45e88953b8bb35d79f5f5256",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Probabilités 3 - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Tirages avec et sans remise, probabilités conditionnelles, loi binomiale, loi uniforme, loi exponentielle",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9414744352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414744352/9414744352.pdf?t=1798783477",
+      "source_sha256": "75d5d0e7be3f09696dbb9c1e44a48084d6fe441bb6aa3b1af28ce853c9336e69",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction - Probabilités - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Indépendance, loi d’une somme, espérance, variance, loi binomiale, probabilités cumulées, seuil de réussite",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9423722452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423722452/9423722452.pdf?t=1798783487",
+      "source_sha256": "00501bbdad90b8223ce673c02d2c9d324bbfb9b121e8ee1c324e1d087933a594",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Math - Probabilités - Bac Toutes Sections (2013-2014) - Anis Bouzouraa",
+      "notions": "Probabilités conditionnelles, tirages, espérance, variance, lois binomiale, uniforme et exponentielle, absence de mémoire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10574106852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574106852/10574106852.pdf?t=1798783506",
+      "source_sha256": "1d06c55049c0e0ec880008292d8fe11ed0fceccb72eaf83b57b30b3dc993bb5e",
+      "correction_partielle": true,
+      "titre": "Série de révision N°2 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Complexes, probabilités, loi exponentielle, géométrie de l’espace, primitives, intégrales, loi normale (complément hors programme)",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574108652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574108652/10574108652.pdf?t=1798783515",
+      "source_sha256": "1fcdf6d4a717d2d5ba0cd3a7f62ead460aec10be7f4988c1c65e09b95ea4003f",
+      "correction_partielle": false,
+      "titre": "Série de révision N°8 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Probabilités conditionnelles, gain et espérance, suites récurrentes, géométrie dans l’espace, exponentielle, primitives, aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574108952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574108952/10574108952.pdf?t=1798783526",
+      "source_sha256": "d05182c1e5bbae30de211627a3209b39a68c58601f0ef5040bf88d47205b6970",
+      "correction_partielle": false,
+      "titre": "Série de révision N°9 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Probabilités, loi binomiale, suites récurrentes, régression affine et exponentielle, étude de fonction, signe et intégrale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574109252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574109252/10574109252.pdf?t=1798783534",
+      "source_sha256": "f914fd6d452de402265e1c0f3eb14f170780817f810bf073c67425d15885db0e",
+      "correction_partielle": false,
+      "titre": "Série de révision N°10 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Probabilités, gain moyen, nombres complexes, suites logarithmiques, étude exponentielle, intégration par parties.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574109352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574109352/10574109352.pdf?t=1798783544",
+      "source_sha256": "29859df069b05ce182f070d275a7decbc5119bbcb6e264cbf13cd73cda045eda",
+      "correction_partielle": false,
+      "titre": "Série de révision n°13 avec correction - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Probabilités, complexes, cercle, suites récurrentes, encadrements, exponentielle et intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574109952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574109952/10574109952.pdf?t=1798783553",
+      "source_sha256": "17c35e7bfa52a03bd81b20efbb73496f402babc0434eb60aaa9e774b3465711c",
+      "correction_partielle": true,
+      "titre": "Série de révision n°13 avec correction partielle - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Probabilités, régression, ajustements affine et exponentiel, plan, tangentes, aires et intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574111852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574111852/10574111852.pdf?t=1798783589",
+      "source_sha256": "364423947dea91af62060d25cb5ebd94d83af3ab01105cb265777326b734dd0a",
+      "correction_partielle": true,
+      "titre": "Série de révision N°15 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Géométrie dans l’espace, probabilités conditionnelles, loi exponentielle, statistiques, ajustements, équations différentielles et intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574112052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574112052/10574112052.pdf?t=1798783600",
+      "source_sha256": "06967b748d75499974c434b1b324763ebf1ab1d71e5693c6f58c453429290459",
+      "correction_partielle": false,
+      "titre": "Série de révision N°15 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mabrouki Salah",
+      "notions": "Probabilités conditionnelles, suites géométriques, géométrie dans l’espace, logarithme, asymptote, dérivation et intégration par parties",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10754765052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10754765052/10754765052.pdf?t=1798783621",
+      "source_sha256": "f8c2a01089459742b99bc6b22229091b373ba33f301a8915c8298c14076e6a17",
+      "correction_partielle": false,
+      "titre": "Série de révision N°1 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Oueslati Aymen",
+      "notions": "Fonction logarithme trigonométrique, réciproque, intégrales, suites intégrales, géométrie dans l’espace, plans et sphères.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10872716652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10872716652/10872716652.pdf?t=1798783632",
+      "source_sha256": "3d5816c8f11d26cca5028711b75153ae86a1247ca4c11cb5d52a575d8da77476",
+      "correction_partielle": false,
+      "titre": "Série de révision N°5 avec correction - Math - Bac Sciences expérimentales (2019-2020) - Fehri Bechir",
+      "notions": "Équations et polynômes complexes, forme exponentielle, affixes, modules, constructions, losange et parallélogramme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10872717152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10872717152/10872717152.pdf?t=1798783640",
+      "source_sha256": "bc7debbd8c9119c668f2205383155c002c8f00fecd0869f38d36ddcfda5c77a3",
+      "correction_partielle": false,
+      "titre": "Série de révision n°7 avec correction - Bac Sciences expérimentales (2019-2020) - Fehri Bechir",
+      "notions": "Géométrie de l’espace, produit vectoriel, sphères, suites, fonctions réciproques, intégrales et aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "11301983652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983652/11301983652.pdf?t=1798783682",
+      "source_sha256": "1061f5a8d88e4d5b1bf6489c33294f87f1f730bb91f2253a8cda8ba91b13a5b9",
+      "correction_partielle": false,
+      "titre": "Exercice N°7 avec correction et complément - Math - Probabilités - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Dénombrement, combinaisons, loi de probabilité, espérance, variance, écart type et seuil de probabilité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301983752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983752/11301983752.pdf?t=1798783690",
+      "source_sha256": "658500f3b6f65bf88d3459618b16874ea08c3ad1a1a084c7f580366a0b96d6d2",
+      "correction_partielle": false,
+      "titre": "Exercice N°8 avec correction et erratum - Math - Lois continues - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Loi uniforme, densité, espérance, loi exponentielle, probabilité conditionnelle et absence de mémoire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301983152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983152/11301983152.pdf?t=1798783699",
+      "source_sha256": "d7eb7270020ff560ba4d2378ee1e058dba93e3a2e4eb3332b542a4e82e3b1aaf",
+      "correction_partielle": false,
+      "titre": "Exercice n°4 avec correction et errata - Logarithme et exponentielle - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Continuité, dérivabilité, asymptote, position relative, réciproque, primitives et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301984252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301984252/11301984252.pdf?t=1798783708",
+      "source_sha256": "c02bd841800e9f57e1e89f2cd65e3727167a8a6e985277e94615a7a0e31d618e",
+      "correction_partielle": false,
+      "titre": "Exercice n°4 avec correction et errata - Intégrales - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Primitives, intégration par parties, trigonométrie et calcul de deux intégrales liées.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301983252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983252/11301983252.pdf?t=1798783716",
+      "source_sha256": "32cff66cd0c48338e3536516a42db030b617fe0fe8ed3bad9b7ae16668bf41f3",
+      "correction_partielle": false,
+      "titre": "Exercice N°9 avec correction et complément - Math - Suites - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Suite récurrente, raisonnement par récurrence, monotonie, point fixe, convergence et logarithme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301983352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983352/11301983352.pdf?t=1798783727",
+      "source_sha256": "5006ffc298c2be9778da9a47d399ba9b8731ed9aee167fbd9bec84377a2ed5bc",
+      "correction_partielle": false,
+      "titre": "Exercice N°13′ avec correction et errata - Math - Sphère - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Droite et plans perpendiculaires, sections de sphère, centre, rayon, projections orthogonales, équation cartésienne.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301974452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974452/11301974452.pdf?t=1798783744",
+      "source_sha256": "c55de29ee65ef46ed3cfd8bd8d7e6f867592e134e3721aca8c00bbc6caaef9df",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°9 avec correction vérifiée - Math - Suites - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Récurrence, monotonie, convergence, limite d’une suite récurrente, suite géométrique, transformation logarithmique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301975252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301975252/11301975252.pdf?t=1798783750",
+      "source_sha256": "46cb265a2cd90bdad48745763b045a01aed4a8a65d1cb20c05fd612627d1c4be",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°10 avec correction et errata - Math - Probabilités - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Dénombrement, tirage sans remise, conditionnement, loi discrète, espérance, variance, fonction de répartition.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
     }
   ]
 }
