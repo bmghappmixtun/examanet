@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01",
-  "total": 1470,
+  "date": "2027-01-01T03:58:15.257Z",
+  "total": 1472,
   "documents": [
     {
       "id": "3388511552",
@@ -14968,6 +14968,26 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/",
       "existing_duplicate_devoirat_id": "11301976052",
       "matching_note": "Homologue exact du document 2018–2019 laissé en annotation dans 2021–2025 ; utiliser ce canonique."
+    },
+    {
+      "id": "6510893252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893252/6510893252.pdf?t=1798775849",
+      "source_sha256": "f45c59cd2489c28109127c0ae7c6a6df98fb2edb0741a743bd11d0d7c8a1e140",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 avec correction - Math - Bac Mathématiques (2010-2011) - Belhassen M. Noureddine",
+      "notions": "Arithmétique, complexes, géométrie dans l’espace, sphère, homothétie, intégrales, suites, similitude directe",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9356796452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9356796452/9356796452.pdf?t=1798775864",
+      "source_sha256": "3348897e8559d37b75e6a03daabf8349cb90bf77096583682fe24850b20c9e0a",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2013-2014) - Oueslati Mongi",
+      "notions": "Similitudes, parabole, équations différentielles, intégrales, exponentielle, suites et sommes alternées",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
     }
   ]
 }
