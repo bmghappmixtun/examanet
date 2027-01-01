@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1464,
+  "total": 1470,
   "documents": [
     {
       "id": "3388511552",
@@ -14906,6 +14906,68 @@
       "titre": "Série de révision avec correction - Graphes probabilistes - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
       "notions": "Graphes probabilistes, matrice de transition, état stable, récurrence affine, suite géométrique et calcul de seuil",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11164505352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505352/11164505352.pdf?t=1798771511",
+      "source_sha256": "43b069ed53324300b32fe498c226448f6d331c9429dcb60083f0cc60b1e89c57",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2015-2016) - Skhiri, Hergli et Ben Mansour Raouf",
+      "notions": "Lecture graphique, dérivation, accroissements finis, fonctions réciproques, équations complexes, rectangle, trigonométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164505452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505452/11164505452.pdf?t=1798771520",
+      "source_sha256": "3815753e98e1853302e90ca1f980ea1c0b8687704a3bfeb84af0d6b769952c42",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2015-2016) - J. Smairy",
+      "notions": "Dérivation, suites récurrentes, contraction, fonction réciproque, trigonométrie, équations complexes, construction géométrique",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164505652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505652/11164505652.pdf?t=1798771528",
+      "source_sha256": "f0eaad42f7f4b86595984c367b9f4fd9f77b4231e79f18bf164619ae2825b95b",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2015-2016) - Ziadi Mourad",
+      "notions": "Accroissements finis, sommes, suites récurrentes, nombres complexes, losange, fonction réciproque et trigonométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164505752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505752/11164505752.pdf?t=1798771535",
+      "source_sha256": "bc455c6309289814cda9d1ac166b2b159e949cc14d9e11df4127042fd9547962",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2015-2016) - Tlich Ahmed",
+      "notions": "QCM, complexes, racines cubiques, losange, tétraèdre, projections, bijections, fonctions réciproques et suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164504852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164504852/11164504852.pdf?t=1798771548",
+      "source_sha256": "16d5a0b3dd3255b7fdf3b8d3e02e77aa8b689d9e27905bb24817c250a406d19b",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2014-2015) - B. Allala et B. Tmim",
+      "notions": "Continuité, dérivabilité, fonctions réciproques, suites récurrentes, suites adjacentes, nombres complexes, géométrie plane",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "10754768452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10754768452/10754768452.pdf?t=1798771564",
+      "source_sha256": "6cbad7dda907c3da4871b821808b4de76f87090d1b13a07bd0bf4b50f3f3f131",
+      "correction_partielle": true,
+      "titre": "Sujet de révision N°2 avec correction partielle - Math - Bac Sciences expérimentales (2018-2019) - Oueslati Aymen",
+      "notions": "Parité, exponentielle, logarithme, limites, dérivation, fonctions réciproques, intégration par parties, aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/",
+      "existing_duplicate_devoirat_id": "11301976052",
+      "matching_note": "Homologue exact du document 2018–2019 laissé en annotation dans 2021–2025 ; utiliser ce canonique."
     }
   ]
 }
