@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T06:50:05.728Z",
-  "total": 1703,
+  "date": "2027-01-01T06:53:01.126Z",
+  "total": 1709,
   "documents": [
     {
       "id": "3388511552",
@@ -17308,6 +17308,66 @@
       "titre": "Série corrigée partiellement avec errata - Logarithme - Bac (2013-2014) - Chaouki Bouzouraa",
       "notions": "Logarithmes, équations et inéquations, exponentielle, domaines, limites, dérivation, variations et asymptotes.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "10574287152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574287152/10574287152.pdf?t=1798786280",
+      "source_sha256": "ff5f1141de97342269f82638b348c1085922da8b1187840824389ae5b655f602",
+      "correction_partielle": true,
+      "titre": "Série d’exercices n°3 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Géométrie dans l’espace, plans, sphères, produit vectoriel, homothéties, volumes, congruences, équations diophantiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574287652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574287652/10574287652.pdf?t=1798786288",
+      "source_sha256": "49b41e384cc8a7a66b2d97125422205874b9e9d98765e08f9c2415c74ee8d546",
+      "correction_partielle": false,
+      "titre": "Séance 3 avec correction - Dérivabilité et isométries - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Déplacements, antidéplacements, rotations, symétries glissantes, dérivées, tangentes, asymptote, point fixe et suite.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574288852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574288852/10574288852.pdf?t=1798786296",
+      "source_sha256": "19628c6330842d82bfa1c16c4f02ad72049c126b2e6336082b8739d0a333841e",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Dérivabilité et fonction réciproque - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Dérivabilité à une borne, bijections, réciproques, tangentes verticales, asymptotes, suites, encadrements.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574288952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574288952/10574288952.pdf?t=1798786303",
+      "source_sha256": "812467abbe817c39b8a570192cdcd7c4ae52949f1614da7cc932e12b2187d78f",
+      "correction_partielle": false,
+      "titre": "Série corrigée - Séance 4 - Dérivabilité et fonction réciproque - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Dérivabilité, tangentes, dérivées unilatérales, fonctions réciproques, bijections, variations et trigonométrie.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11301974352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974352/11301974352.pdf?t=1798786333",
+      "source_sha256": "7eb1ae3c593bf671a6cab0e76c758829eeab3fe1e5817afa20d8bcb7451d7f6b",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction vérifiée - Math - Logarithme - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Équations logarithmiques, domaines de définition, valeurs absolues, quotients, factorisation polynomiale et substitution.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301974952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974952/11301974952.pdf?t=1798786340",
+      "source_sha256": "89c10062be1fd33db32670a7d212018bd10cef8a02f930efad669a1b632873f9",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°7 avec correction et errata - Math - Probabilités - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Dénombrement, tirages simultanés, loi discrète, espérance, variance, écart type, seuil de probabilité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
     }
   ]
 }
