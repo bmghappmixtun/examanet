@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:36:17.095Z",
-  "total": 1854,
+  "date": "2027-01-01T08:40:38.700Z",
+  "total": 1862,
   "documents": [
     {
       "id": "3388511552",
@@ -18818,6 +18818,86 @@
       "titre": "Devoir de contrôle n°1 avec correction et errata - Bac Sciences expérimentales (2012-2013) - Smaali",
       "notions": "Lecture graphique, composition, continuité, fonction réciproque, application complexe, carré et lieux géométriques",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "6390513752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6390513752/6390513752.pdf?t=1798792661",
+      "source_sha256": "0fd519803c07871d08611a45b0c11bbb4460adb6475ecf932c39572d8e6e3978",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle et errata - Bac Mathématiques (2012-2013) - M. Hamdi et Abderrazek Mhamdi",
+      "notions": "Isométries, variations, lecture graphique, suites adjacentes, bijection réciproque, accroissements finis, complexes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11329413252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329413252/11329413252.pdf?t=1798792689",
+      "source_sha256": "826155b503a84db45e36ef8765db6e01662c51f5c35d480045ab795fbc75ebcf",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction et errata - Sphères - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Sphère, section plane, cercle, projections orthogonales, triangle équilatéral, plans perpendiculaires et tangence.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329413352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329413352/11329413352.pdf?t=1798792698",
+      "source_sha256": "28ff0c0344fba671b0d1014bf2cdcb40ad0d5b98f0bc5f9ce2b9b6f93140111c",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction et errata - Probabilités - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Lois uniforme et exponentielle, espérance, absence de mémoire, indépendance, binomiale et seuil de probabilité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329413752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329413752/11329413752.pdf?t=1798792708",
+      "source_sha256": "a68e781b8a78d857d4a566b9b5fbd5e4fb5ee36d2df403f41e2590fb33bb4d27",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°3 avec correction et précisions - Nombres complexes - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Équations complexes, factorisation, racines de l’unité, formes exponentielles, paramètre et triangles isocèles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329413652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329413652/11329413652.pdf?t=1798792720",
+      "source_sha256": "dba924afca5925468f287b2b74b952c3b5586f1a9c54867f490fc7e66de84682",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°3 avec correction et errata - Probabilités - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Lois uniforme et exponentielle, absence de mémoire, intervalles périodiques, binomiale et indépendance.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "6403567152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6403567152/6403567152.pdf?t=1798792766",
+      "source_sha256": "e1c6f6e065b1506279f4f881c93ab13477b973786c08afcaa0c63570799a620e",
+      "correction_partielle": false,
+      "titre": "Série n°1 avec correction et errata - Logarithmes, exponentielles et intégrales - Bac Mathématiques (2012-2013) - Hichem Farhati",
+      "notions": "Logarithmes, exponentielles, dérivation, fonctions réciproques, asymptotes, intégrales, aires, suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "6390518652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6390518652/6390518652.pdf?t=1798792792",
+      "source_sha256": "db37e175fa4e22838079ccff8510b652fc8b41f88814c546069cc90960eda5ed",
+      "correction_partielle": false,
+      "titre": "Entraînement corrigé - Nombres complexes - Classe 7C (2012-2013) - Horma Ould Hamoud",
+      "notions": "Nombres complexes, similitudes, racines n-ièmes, somme géométrique, cocyclicité, lieux, transformation fractionnaire.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "6497701952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6497701952/6497701952.pdf?t=1798792799",
+      "source_sha256": "097b8f8c3a002a0f37f4e4f427a5606066fd001d83bc5e635d987f95fb9ae1a4",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 corrigé et vérifié - Bac Mathématiques (2013-2014) - Lahbib Ghaleb",
+      "notions": "Complexes et lieux, lecture graphique, limites, fonctions composées, racines, suites monotones et sommes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
