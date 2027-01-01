@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1387,
+  "total": 1392,
   "documents": [
     {
       "id": "3388511552",
@@ -14116,6 +14116,58 @@
       "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences exp. (2016-2017) - Chokri Hlaoui, Abderrahmen Azzouz et Wissem Fligène",
       "notions": "Formes exponentielles, géométrie complexe, limites, continuité, théorème des valeurs intermédiaires, suites récurrentes",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9794445152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9794445152/9794445152.pdf?t=1798768599",
+      "source_sha256": "1d301179cfe5e2b55617d2f4556c19b6d38abe6aaf2c53f3163fd77e3ae7e591",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2016-2017) - B. Tmim et B. Allala",
+      "notions": "Suites géométriques, continuité, limites, nombres complexes, lieux géométriques, suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9796109052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9796109052/9796109052.pdf?t=1798768609",
+      "source_sha256": "741bcc5285dbfe0f016e6412a9cbf05b4b1e21bd731b814646e79fab1a4abecc",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Tlich Ahmed",
+      "notions": "Nombres complexes, continuité, limites composées, théorème des valeurs intermédiaires, suites récurrentes, suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11164507652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507652/11164507652.pdf?t=1798768626",
+      "source_sha256": "2d999c9202a0536882d2d9870f3d0a591382528e8db232e739d47ff3a6b89871",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Hani Sayhi",
+      "notions": "Radicaux, dérivation, réciproque, lecture graphique, sphère, droites et plans, nombres complexes et géométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/",
+      "existing_duplicate_devoirat_id": "10607430652",
+      "matching_note": "Homologue exact des trois pages source; version Sciences canonique. Ne traiter aucun doublon."
+    },
+    {
+      "id": "10925858652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10925858652/10925858652.pdf?t=1798768668",
+      "source_sha256": "4c5d3cc0e309b2ef30039c44a5b4cfecd5638cc3ffbc09322f1b0ddd9610b580",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Technique (2019-2020) - Assidi Nasr",
+      "notions": "Nombres complexes, équations, carré, limites trigonométriques, dérivation et fonction composée",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
+    },
+    {
+      "id": "10925858852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10925858852/10925858852.pdf?t=1798768675",
+      "source_sha256": "c1bcc4f5f9ae6b449fc8dc4288d90457f3a8ca00db6c7a4fec5980a87f586fee",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Technique (2019-2020) - Slimen Lazher",
+      "notions": "Nombres complexes, cercle et couronne, bijection, accroissements finis, lecture graphique et composition",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
     }
   ]
 }
