@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1458,
+  "total": 1464,
   "documents": [
     {
       "id": "3388511552",
@@ -14846,6 +14846,66 @@
       "titre": "Série d’exercices N°2 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Continuité et limites - Afli Ahmed",
       "notions": "Limites, continuité, formes indéterminées, rationalisation, valeurs absolues, prolongement, composition, valeurs intermédiaires",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10314469452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10314469452/10314469452.pdf?t=1798771313",
+      "source_sha256": "5f78ee34d11a8f88c3b0ceaeabfc7e50ff1d02aba74b0883c29c926181a75eca",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction - Suites réelles - Bac Sciences expérimentales (2017-2018) - Boussaidi Nejib",
+      "notions": "Suites récurrentes, monotonie, limites, sommes, encadrements, racines de polynômes et suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10587326652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10587326652/10587326652.pdf?t=1798771323",
+      "source_sha256": "e30b035a9651ab3cb16f34e44fed56a290f670ac50e05b499636973829d44598",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°20 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Rommani",
+      "notions": "Nombres complexes, polynômes, géométrie de l’espace, logarithme, dérivation, variations et optimisation de distance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "11164943852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943852/11164943852.pdf?t=1798771338",
+      "source_sha256": "65df1149db74f4c122f3c96612611a1f26de2759d2b9547681de2ce414211d1e",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction et errata - Math - Bac Technique (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, logarithmes, primitives, intégrales, tétraèdre, plans, dérivation et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164943952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943952/11164943952.pdf?t=1798771345",
+      "source_sha256": "d6de5f05aef5f5700fb98efc44be8b44fe93d752c93219a49582ed72096640d3",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Technique (2013-2014) - Salah Hannachi",
+      "notions": "QCM, logarithme, exponentielle, réciproque, asymptotes, tétraèdre, sphère et plan tangent",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9823130752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823130752/9823130752.pdf?t=1798771383",
+      "source_sha256": "ac895d2d22871822300de92d6793066caf5b9be03761814284fb8b30925a4df5",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Graphes - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Degrés, chaînes et cycles eulériens, coloration, nombre chromatique, matrices d’adjacence, Dijkstra, graphes orientés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9823125752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823125752/9823125752.pdf?t=1798771390",
+      "source_sha256": "2617a10c74955d5063eeedf42da0bdd0721d61276f3eeb8419e02811d5f7a029",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Graphes probabilistes - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Graphes probabilistes, matrice de transition, état stable, récurrence affine, suite géométrique et calcul de seuil",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
