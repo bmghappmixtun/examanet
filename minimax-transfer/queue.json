@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1411,
+  "total": 1417,
   "documents": [
     {
       "id": "3388511552",
@@ -14358,6 +14358,70 @@
       "titre": "Série de Révision avec correction et errata - Math - Bac Toutes Sections (2014-2015) - Bouzouraa Chaouki",
       "notions": "Exponentielle, asymptotes, tangente, probabilités conditionnelles, loi binomiale, loi exponentielle, suites et intégrales",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10392931052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10392931052/10392931052.pdf?t=1798769955",
+      "source_sha256": "7b662541ba69514d8ea136d4c6be2018668692350a6b7d47281a2ba3bd8d5bf6",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Ben Taher Makrem",
+      "notions": "Nombres complexes, carré, suites récurrentes, continuité, limites composées, dérivabilité et signe",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10392931352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10392931352/10392931352.pdf?t=1798769964",
+      "source_sha256": "b7747cc9007872f824ccf3b1b03a15f4b162996b99540857417693193bc07eb2",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Tlich Ahmed",
+      "notions": "Nombres complexes, rectangle, continuité, limites, variations, tableau de signe et suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10414007652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10414007652/10414007652.pdf?t=1798769973",
+      "source_sha256": "e9c1d1caaa94b490cf19d52cbe54f55e4895ec5921c36d97f81623a56cf35bff",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Baazouzi Zouhaier",
+      "notions": "Nombres complexes, équations, géométrie, suites, lecture graphique, composition, limites et continuité",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10470129452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10470129452/10470129452.pdf?t=1798769980",
+      "source_sha256": "855e1c7cce25b2692041b4b9fee91ab2b695e5d7b66e6c2a2a1b505a48a1dcf9",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Maayoufi",
+      "notions": "Suites et sommes, trigonométrie, géométrie complexe, variations, limites, prolongement par continuité",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9617811652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617811652/9617811652.pdf?t=1798770024",
+      "source_sha256": "0cafde0d3afbd6470013dee429160ee2d801ea9f3d0828be9377fee0d6870ad2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Suites, fonctions et lecture graphique - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, suite géométrique et arithmétique, fonction rationnelle, asymptote, tangentes et lecture graphique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9617812652",
+      "matching_note": "Homologue source exact ; programme compatible Eco. Ne pas traiter deux fois un même homologue Examanet."
+    },
+    {
+      "id": "9823118152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823118152/9823118152.pdf?t=1798770033",
+      "source_sha256": "acba56d346bcd0f558cb7a1181048adb37cd53dfce9d206d1d5a45372c409ea2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Suites numériques - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Suites homographiques, récurrence, suites auxiliaires, monotonie, convergence, point fixe, accroissements finis, suites adjacentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9823048052",
+      "matching_note": "Homologue source exact ; programme compatible Eco. Ne pas traiter deux fois un même homologue Examanet."
     }
   ]
 }
