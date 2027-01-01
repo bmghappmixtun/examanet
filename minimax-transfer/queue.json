@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:32:51.978Z",
-  "total": 1850,
+  "date": "2027-01-01T08:36:17.095Z",
+  "total": 1854,
   "documents": [
     {
       "id": "3388511552",
@@ -18778,6 +18778,46 @@
       "titre": "Devoir de contrôle n°1 avec correction partielle et errata - Bac Mathématiques (2012-2013) - Noureddine Salhi",
       "notions": "Continuité, monotonie, équations, tangente, transformation complexe, cercle, équation du quatrième degré, rectangle.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9615532952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615532952/9615532952.pdf?t=1798792441",
+      "source_sha256": "e58bff6c28d48b3d947470e7682c6f536fa3858d7ca5174740437cbea2c414e4",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Exponentielle et logarithme - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, logarithme, études de fonctions, dérivation, limites, TVI, primitives et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9615069052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615069052/9615069052.pdf?t=1798792454",
+      "source_sha256": "d1992e756caa5a397c08a6b008ffd9e440bda93f0c7c1b3c935fb0cecd357ed2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Probabilités, espace et exponentielle - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Géométrie dans l’espace, probabilités conditionnelles, loi binomiale, exponentielle, étude de fonctions et minimum.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "11164503452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164503452/11164503452.pdf?t=1798792508",
+      "source_sha256": "995b8dd7fcd27e5f8f73f2cca0405a60b8069bebae9583fc57fb9efefde08301",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°1 avec correction et errata - Bac Sciences expérimentales (2010-2011) - Wissem Fligène",
+      "notions": "Lecture graphique, suites adjacentes, nombres complexes, rectangle, bijection, fonction réciproque et contraction",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164503652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164503652/11164503652.pdf?t=1798792536",
+      "source_sha256": "8cd2581029cacd6649ccd5087558ccf5fed6dbdf5dd2867a7fb98f43aa088d44",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction et errata - Bac Sciences expérimentales (2012-2013) - Smaali",
+      "notions": "Lecture graphique, composition, continuité, fonction réciproque, application complexe, carré et lieux géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
