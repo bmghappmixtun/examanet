@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:56:31.967Z",
-  "total": 1625,
+  "date": "2027-01-01T06:03:18.902Z",
+  "total": 1637,
   "documents": [
     {
       "id": "3388511552",
@@ -16528,6 +16528,126 @@
       "titre": "Sujet de révision N°10 avec correction et errata - Math - Bac Mathématiques (2019-2020) - Maayoufi",
       "notions": "Similitudes, limites, dérivation, intégrales, valeur moyenne, logarithme, variations, aires et suites intégrales",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "6510893652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893652/6510893652.pdf?t=1798783065",
+      "source_sha256": "08e417e7123379ffcce5e0e0aaf56739e379348f17070c4f810b207b1c7ff3b1",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 avec correction et errata - Math - Bac Mathématiques (2010-2011) - Amor Boufares",
+      "notions": "Fonctions réciproques, intégrales, volume, suites adjacentes, isométries, arithmétique, polynômes complexes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510894252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510894252/6510894252.pdf?t=1798783072",
+      "source_sha256": "408092f94460419a0dbb04548ab55950fd2030ed59fdc48c630cfd86b0b1b01a",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle et errata - Math - Bac Mathématiques (2012-2013) - Raoudha Abdesslem",
+      "notions": "PGCD, congruences, ajustement affine, probabilités, loi exponentielle, dérivation, aire, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9371356852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9371356852/9371356852.pdf?t=1798783088",
+      "source_sha256": "f31039a687ecee8ab3627620c52188671568e7f34088aa00d9b8bd24e3f95dc8",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Logarithme népérien - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithme, dérivation, variations, intégration, suites, aires et correction des domaines géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9617226252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617226252/9617226252.pdf?t=1798783097",
+      "source_sha256": "e07b5b9ea88e8234cc24b68c7abd5c923b5fdd810678d1206d836869f9d0fa1f",
+      "correction_partielle": true,
+      "titre": "Série de révision n°18 avec correction partielle - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Suites récurrentes, logarithme, intégrales, méthode de Héron, géométrie dans l’espace en complément hors Info 2024",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9674396252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674396252/9674396252.pdf?t=1798783119",
+      "source_sha256": "22b31701d9a5391b886b463d2347a47d319e32cc237c89a2f82ea9205cf70b3a",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Lois continues, complément historique Bac Économie-Gestion (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Lois uniforme et exponentielle, conditionnement, densité, espérance, loi binomiale ; complément historique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9371370052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9371370052/9371370052.pdf?t=1798783126",
+      "source_sha256": "f31039a687ecee8ab3627620c52188671568e7f34088aa00d9b8bd24e3f95dc8",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Fonction logarithme népérien - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithme, dérivation, variations, suites d’intégrales, primitives, aires, encadrements",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9615533052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615533052/9615533052.pdf?t=1798783188",
+      "source_sha256": "e58bff6c28d48b3d947470e7682c6f536fa3858d7ca5174740437cbea2c414e4",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Exponentielle et logarithme - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, logarithme, dérivation, variations, asymptotes, tangentes, intégrales, aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10555472952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555472952/10555472952.pdf?t=1798783202",
+      "source_sha256": "61981fa67f77d4603afe0fe672febbb4da909336a2033c348547d203258075a3",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec correction partielle et errata - Logarithme népérien - Bac (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9615533252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615533252/9615533252.pdf?t=1798783218",
+      "source_sha256": "e58bff6c28d48b3d947470e7682c6f536fa3858d7ca5174740437cbea2c414e4",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Exponentielle et logarithme - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, logarithme, études de fonctions, dérivées, limites, TVI, primitives et aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9615069252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615069252/9615069252.pdf?t=1798783229",
+      "source_sha256": "61939d5f3f0fa9da858d4ae2afb1e70125bce0018a8f809b7538e49bc1c62a84",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Probabilités et exponentielle - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, loi binomiale, minimum de l’exponentielle et géométrie dans l’espace hors Info 2024",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9792453952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792453952/9792453952.pdf?t=1798783261",
+      "source_sha256": "4058da1a92a18c34ccef332ee6acfca22a97da3a91d011f61a432f5f0cbd97d7",
+      "correction_partielle": false,
+      "titre": "Série avec correction complète et errata - Exponentielle - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, limites, tangentes, variations, parité, équations, suites, minimum et point fixe",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792454052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792454052/9792454052.pdf?t=1798783270",
+      "source_sha256": "f31039a687ecee8ab3627620c52188671568e7f34088aa00d9b8bd24e3f95dc8",
+      "correction_partielle": false,
+      "titre": "Série avec correction complète et errata - Logarithme népérien - Bac (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithme, dérivation, variations, intégration, suites, aires et correction des domaines géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
     }
   ]
 }
