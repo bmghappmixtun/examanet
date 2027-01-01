@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T04:24:44.599Z",
-  "total": 1496,
+  "date": "2027-01-01T04:27:06.997Z",
+  "total": 1498,
   "documents": [
     {
       "id": "3388511552",
@@ -15228,6 +15228,26 @@
       "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2015-2016) - Bahri Tmim et Bouhani Allala",
       "notions": "Lecture graphique, fonction réciproque, accroissements finis, suites récurrentes, nombres complexes, rotations",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "9318050152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9318050152/9318050152.pdf?t=1798777602",
+      "source_sha256": "03c933c3126844a9dc584a5fbe36c8f3b5a77d1be2b2eebd677a5b9a29a5b25e",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Probabilités - Bac Économie-Gestion (2013-2014) - Khammour Khalil",
+      "notions": "Probabilités conditionnelles, indépendance, arbres pondérés, formule des probabilités totales, loi binomiale",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "6512123052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6512123052/6512123052.pdf?t=1798777595",
+      "source_sha256": "d1f0d32af6e185135ad1786268ceb2244a3551757f045039f4fa663485cbb0fd",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Étude de fonctions - Bac Économie-Gestion (2013-2014) - Khammour Khalil",
+      "notions": "Lecture graphique, asymptotes, variations, bijections, fonctions réciproques, symétrie, tangente, primitives",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
