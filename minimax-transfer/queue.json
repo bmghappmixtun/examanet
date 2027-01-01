@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:33:35.799Z",
-  "total": 1766,
+  "date": "2027-01-01T07:40:53.896Z",
+  "total": 1767,
   "documents": [
     {
       "id": "3388511552",
@@ -17938,6 +17938,16 @@
       "titre": "Série avec correction partielle - Statistiques et ajustements - Bac (2015-2016) - Hafedh Elhouichet",
       "notions": "Statistiques à deux variables, nuages de points, corrélation, régression, ajustements affine et exponentiel, prévisions et moyennes.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9318055752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9318055752/9318055752.pdf?t=1798789229",
+      "source_sha256": "e5ee1ba01f781d1223bb7530aa424a14ea7cd4319f584fb42c3503ff9ce53dbe",
+      "correction_partielle": false,
+      "titre": "Série corrigée - Logarithme népérien - Bac Économie-Gestion (2013-2014) - Khalil Khammour",
+      "notions": "Limites, logarithmes, dérivation, tableaux de variations, tangentes, asymptotes, primitives, coût, recette et bénéfice.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
     }
   ]
 }
