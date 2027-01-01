@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:26:05.397Z",
-  "total": 1839,
+  "date": "2027-01-01T08:32:51.978Z",
+  "total": 1850,
   "documents": [
     {
       "id": "3388511552",
@@ -18668,6 +18668,116 @@
       "titre": "Série avec correction partielle et errata - Logarithmes - Bac (2015-2016) - Chaouki Bouzouraa",
       "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9618329052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9618329052/9618329052.pdf?t=1798792071",
+      "source_sha256": "47174ccd93ea8f3317e74fc4849ad184c0c507f7073af65eaa2083c64dd9cdb6",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle - Logarithmes et exponentielles - Bac Sciences (2014-2015) - Ali Belhajamara",
+      "notions": "Logarithme, exponentielle, dérivation, asymptotes, fonction réciproque, intégrales, volumes de révolution, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10910997652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10910997652/10910997652.pdf?t=1798792095",
+      "source_sha256": "f9e8e84ce0ae97eb81abd13e9e1496ca6dd1c16568de0f3552a431ff2b4995ab",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Bac Sciences expérimentales (2019-2020) - Mourad Ziadi",
+      "notions": "Limites, suites, asymptotes, composition, continuité, TVI, nombres complexes, rectangle, barycentre, losange et carré",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11056458952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11056458952/11056458952.pdf?t=1798792102",
+      "source_sha256": "47273cc449322b7ca1cd06a0794dc6efe33b453f8b3c694e81716b9cd042c84f",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle - Bac Sciences expérimentales (2019-2020) - Ezzeddine Afli",
+      "notions": "Limites, continuité, fonction composée, TVI, équation complexe paramétrée, formes exponentielles et triangle rectangle isocèle",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11329412052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329412052/11329412052.pdf?t=1798792151",
+      "source_sha256": "2db8ec3ffdcff67cb9077cd376b75f76e8c0db649d35882b1eb862b7d45952db",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction et errata - Étude des fonctions - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Limites, asymptotes, variations, dérivabilité latérale, bijections, fonctions réciproques et courbes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329411952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329411952/11329411952.pdf?t=1798792158",
+      "source_sha256": "e088bf3b0ed891991e578686c171b3c8c05ed6dbb83e2ecdf45e2ceb91026166",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction et errata - Fonctions logarithmiques - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Logarithmes, variations, bijections, intégration par parties, aire, point fixe, suites et fonction auxiliaire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329413152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329413152/11329413152.pdf?t=1798792232",
+      "source_sha256": "d6ad409d1f5cdf656cffccd7601520d6eada739a0853a9fa6e1ff59d3914f72f",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction et errata - Fonctions exponentielles - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Exponentielles, variations, point fixe, suites, inégalité des accroissements finis, réciproque, aire et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329413452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329413452/11329413452.pdf?t=1798792221",
+      "source_sha256": "cf2b9e5544f3dd49f72beb3e74af29406c954718efc7dbeee9caf6d02c6afecd",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°2 avec correction et errata - Calcul intégral - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Intégration par parties, suites d’intégrales, récurrence, positivité, comparaison, encadrement et approximation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9617812952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617812952/9617812952.pdf?t=1798792261",
+      "source_sha256": "76b1cd80ef306aa3ef183ea8a10ac79ce3aea5481378b5f0f718a7a1fc0dbc7a",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Probabilités, exponentielle et arithmétique - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, loi binomiale, exponentielle, équation différentielle ; arithmétique modulaire en complément.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9823115752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823115752/9823115752.pdf?t=1798792273",
+      "source_sha256": "063d624c79cec1c38e23e2a371533489ef821ed16c1a9283332a19040a9c4f26",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Probabilités - Bac Toutes Sections (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités, arbres, tirages, variables aléatoires, lois binomiale et exponentielle, indépendance et géométrie de l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3401955152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401955152/3401955152.pdf?t=1798792318",
+      "source_sha256": "8318a5d5745f4b5c30b47ed5d1b859fbe5958c7845cd8ce0b2e09924e4287900",
+      "correction_partielle": false,
+      "titre": "Problème de révision corrigé et vérifié - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Fonctions réciproques, dérivation, prolongement par continuité, encadrement, suite récurrente, point fixe",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "6390513652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6390513652/6390513652.pdf?t=1798792342",
+      "source_sha256": "ba21b4915b6f136b2711bbc66b5feb6cf8a203f34ede2fe1c999fb3bfcafaf0f",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle et errata - Bac Mathématiques (2012-2013) - Noureddine Salhi",
+      "notions": "Continuité, monotonie, équations, tangente, transformation complexe, cercle, équation du quatrième degré, rectangle.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
