@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1435,
+  "total": 1443,
   "documents": [
     {
       "id": "3388511552",
@@ -14606,6 +14606,90 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
       "existing_duplicate_devoirat_id": "9673997552",
       "matching_note": "Sujet identique au canonique, note de programme Eco adaptée ; ne pas créer de doublon."
+    },
+    {
+      "id": "11164505552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505552/11164505552.pdf?t=1798770538",
+      "source_sha256": "9ac1490066d29c68f96b6629118b253f859df2da2f2266bac677ddd0ba977579",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2015-2016) - Baazouzi Zouhaier",
+      "notions": "Lecture graphique, suites, dérivation, convexité, nombres complexes, géométrie, point fixe",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "9704124552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9704124552/9704124552.pdf?t=1798770550",
+      "source_sha256": "11076473159843caeea57e8d4caf2f01387e3dac11a469bfaa9ad2b8910849a5",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Sciences expérimentales (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Cube, plans, produit vectoriel, sphère, intégrales, intégration par parties, probabilités conditionnelles",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164943652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943652/11164943652.pdf?t=1798770591",
+      "source_sha256": "7b7a94456e8f496bfe4eb2b969c4daa7753b313a841380f074aedab9bb682c66",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Technique (2013-2014) - F. Nizar",
+      "notions": "Logarithme, fonctions réciproques, lecture graphique, composition, inflexion, primitives et géométrie de l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164943752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943752/11164943752.pdf?t=1798770600",
+      "source_sha256": "4ecd4e669c35ea5a3570f8d8b1e7227b581d5c56a28466cc76d1fb036906d3ed",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Sciences expérimentales et Technique (2013-2014) - Braiek Khalifa",
+      "notions": "Logarithme, intégration par parties, aires, volume de révolution, réciproque, sphères et plan médiateur",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9823138752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823138752/9823138752.pdf?t=1798770614",
+      "source_sha256": "9fc10644ba6cc679ff7a997595ff3612c0a0621fac475c82a8122ec1b0dc8e29",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Statistiques - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Nuages, covariance, corrélation, régression affine, ajustements inverse et exponentiel, prévisions et erreur",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9823139052",
+      "matching_note": "Homologue source strictement identique et compatible Eco ; ne pas traiter deux fois le même homologue Examanet."
+    },
+    {
+      "id": "9823131152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823131152/9823131152.pdf?t=1798770625",
+      "source_sha256": "48ea5fdd968c54c55d0e62b0c9efd1b4aa511b60020d24d17f48bf40faa8d478",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Matrices - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Dimensions, produits matriciels, déterminants, inverses, puissances, Cramer, systèmes et modèles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
+      "existing_duplicate_devoirat_id": "9823131452",
+      "matching_note": "Homologue source strictement identique et compatible Eco ; ne pas traiter deux fois le même homologue Examanet."
+    },
+    {
+      "id": "3633577552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3633577552/3633577552.pdf?t=1798770639",
+      "source_sha256": "68e7b11f0b4adb5b38ecef0c380717934cab69e57745b0c7802b69458990b4fe",
+      "correction_partielle": true,
+      "titre": "Exercices de révision avec correction partielle - Math - Bac Mathématiques et Sciences (2010-2011) - Youssef Boulila",
+      "notions": "Fonctions trigonométriques, volume de révolution, exponentielle, logarithme, dérivabilité, aires, sphères et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "9792503752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792503752/9792503752.pdf?t=1798770646",
+      "source_sha256": "611977a286a7c46521c4c4069a38ce31293829ac131eaf50bd768a8d03e9f7a9",
+      "correction_partielle": true,
+      "titre": "Série de révision N°1 avec correction partielle - Math - Bac Toutes Sections (2012-2013) - Farhati Hichem",
+      "notions": "Lecture graphique et logarithme, fonction exponentielle, variations, point fixe, inégalité des accroissements finis, suite récurrente",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
     }
   ]
 }
