@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:01:26.040Z",
-  "total": 1551,
+  "date": "2027-01-01T05:07:24.384Z",
+  "total": 1556,
   "documents": [
     {
       "id": "3388511552",
@@ -15786,6 +15786,56 @@
       "titre": "Baccalauréat 2018 — Sessions principale et contrôle — Correction enseignant et errata - Math - Bac Mathématiques - Salah Hannachi",
       "notions": "Similitudes, complexes, logarithme, intégrales, suites, arithmétique, probabilités, ellipse, étude de fonctions",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/revision-bac/"
+    },
+    {
+      "id": "11329259252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329259252/11329259252.pdf?t=1798779871",
+      "source_sha256": "624eba81f72841d9ecad73e2d667d4afb83128e8cce977a7a3a952b5b2a62fd2",
+      "correction_partielle": false,
+      "titre": "Série n°1 avec correction de l’enseignant et errata - Équations et inéquations logarithmiques - Bac Économie et Gestion (2024-2025) - Fatnassi Bechir",
+      "notions": "Logarithmes, équations, inéquations, valeur absolue, factorisation, domaines",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11274207352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11274207352/11274207352.pdf?t=1798779930",
+      "source_sha256": "1061f5a8d88e4d5b1bf6489c33294f87f1f730bb91f2253a8cda8ba91b13a5b9",
+      "correction_partielle": false,
+      "titre": "Exercice N°7 avec correction et complément - Math - Probabilités - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Dénombrement, combinaisons, loi de probabilité, espérance, variance, écart type et seuil de probabilité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11274207452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11274207452/11274207452.pdf?t=1798779939",
+      "source_sha256": "658500f3b6f65bf88d3459618b16874ea08c3ad1a1a084c7f580366a0b96d6d2",
+      "correction_partielle": false,
+      "titre": "Exercice N°8 avec correction et erratum - Math - Lois continues - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Loi uniforme, densité, espérance, loi exponentielle, probabilité conditionnelle et absence de mémoire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11274207652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11274207652/11274207652.pdf?t=1798779957",
+      "source_sha256": "0ef6674785b3c699f3ca3613f65f734872b013942ae865786da50d78c6ab7ac4",
+      "correction_partielle": false,
+      "titre": "Exercice N°10 avec correction et complément - Math - Probabilités - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Tirages sans remise, probabilité conditionnelle, variable aléatoire, espérance, variance et fonction de répartition.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11274381052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11274381052/11274381052.pdf?t=1798779965",
+      "source_sha256": "b3a2675669da864d27dfd9c6123b36dcbd0ace2cab560d43679f17a56ed59383",
+      "correction_partielle": false,
+      "titre": "Exercice N°3 avec correction et errata - Math - Inéquations logarithmiques - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Domaines du logarithme, équations et inéquations, trinôme, quotient, logarithme composé et intervalles de solutions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
     }
   ]
 }
