@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:29:10.508Z",
-  "total": 1591,
+  "date": "2027-01-01T05:31:17.915Z",
+  "total": 1595,
   "documents": [
     {
       "id": "3388511552",
@@ -16186,6 +16186,46 @@
       "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Soltani Mohsen",
       "notions": "Nombres complexes, triangle équilatéral, sphère et plan, tangence, volume, intégrales, suites intégrales et réciproques.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "9617812752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617812752/9617812752.pdf?t=1798781425",
+      "source_sha256": "0cafde0d3afbd6470013dee429160ee2d801ea9f3d0828be9377fee0d6870ad2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Suites, fonctions et lecture graphique - Bac (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Suites récurrentes, suite géométrique et arithmétique, fonction rationnelle, asymptote, tangentes et lecture graphique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9823115352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823115352/9823115352.pdf?t=1798781436",
+      "source_sha256": "cbc81edbe1738eb3fa0c7bb51a8cf752bbc7983688d4ea231ba1d59cb8cbe70a",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Nombres complexes III - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Complexes, losanges et carrés, médiatrices, cercles, racines, trigonométrie et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9607015952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9607015952/9607015952.pdf?t=1798781444",
+      "source_sha256": "5bb5b48bea70408fb5d98fe0d5f07e4fb6868f262f0ba32520d92040d2f7cb8f",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Géométrie dans l’espace (1) - Bac Sciences expérimentales (2014-2015) - Belhajamara",
+      "notions": "Produit scalaire et vectoriel, plans perpendiculaires, sphères, droites, distances, volumes, tétraèdres",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9618328952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9618328952/9618328952.pdf?t=1798781453",
+      "source_sha256": "279a58e77fc1e58bf76aa6ee0243813a99e64c7ebccf77a6de5f7ecdd16c6036",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Logarithme et exponentielle - Bac Sciences expérimentales (2014-2015) - Belhajamara Ali",
+      "notions": "Logarithmes, exponentielles, limites, dérivation, tangente, fonctions réciproques, intégration, aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
