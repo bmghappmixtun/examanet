@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T06:17:02.989Z",
-  "total": 1673,
+  "date": "2027-01-01T06:23:46.920Z",
+  "total": 1682,
   "documents": [
     {
       "id": "3388511552",
@@ -17008,6 +17008,96 @@
       "titre": "Série d’exercices n°8 avec correction et errata - Révision générale - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
       "notions": "Sommes de logarithmes, ellipse, hyperbole, limites, dérivation, intégrales, aire, itération, approximation.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11301983452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983452/11301983452.pdf?t=1798784323",
+      "source_sha256": "904a85d9c3199d8d92d12af9001ef3be525a17da313ad9a3b1b3a03efb2b91bc",
+      "correction_partielle": false,
+      "titre": "Exercice N°13 avec correction et errata - Math - Sphère et plans - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Sphère de diamètre, tangence, plans perpendiculaires, distance, projection orthogonale et intersection sphère-plan.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11301983552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301983552/11301983552.pdf?t=1798784329",
+      "source_sha256": "4df2bb63e704a6bc760057300540786bfa94d6c205657bb10e84a01641f112b3",
+      "correction_partielle": true,
+      "titre": "Exercice N°6 avec correction partielle et errata - Math - Loi exponentielle - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Loi exponentielle, durée de vie, absence de mémoire, loi binomiale, événements complémentaires et seuil probabiliste.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9615069152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615069152/9615069152.pdf?t=1798784508",
+      "source_sha256": "7edc8bf54fe341f994069df0b4595ff18295c08a3ad97e41d20384842fe52149",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Probabilités et exponentielle - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, loi binomiale, exponentielle, dérivation, variations, minimum ; géométrie espace hors programme",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9617812252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617812252/9617812252.pdf?t=1798784518",
+      "source_sha256": "8cb4e592c4c686f862ee2f47cbfcc8813ea2f7925de5f5655145525c51dfd6c6",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Probabilités, exponentielle et arithmétique - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, loi binomiale, exponentielle ; équations différentielles et arithmétique hors programme",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9675879252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675879252/9675879252.pdf?t=1798784527",
+      "source_sha256": "77b148734b7107f50d217c26dbe0ee93104063c209e8fc1d65f53bad5c1f7404",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec correction partielle et errata - Logarithme népérien - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9626443552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9626443552/9626443552.pdf?t=1798784541",
+      "source_sha256": "ebe6bf28f8489ba06d9ca932004047cd1bc7cc3209f8ce19feb5f365f848ab3b",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Probabilités - Bac Maths, Sciences et Technique (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités discrètes ; loi exponentielle en complément historique pour Économie-Gestion, selon le millésime",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9617813052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617813052/9617813052.pdf?t=1798784560",
+      "source_sha256": "8476f69cf20239dee096f8bf1c82a6d4d1c37e02dd81dd5062e199ecb283add1",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Probabilités, exponentielle et arithmétique - Bac (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, loi binomiale, exponentielle, congruences, inverses modulo ; équation différentielle en complément",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9675879352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675879352/9675879352.pdf?t=1798784571",
+      "source_sha256": "2940dcd55e111198f56fd6590aa5f1ff476579fdd4405f6bdaa45c7632ca0748",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec correction partielle et errata - Logarithme népérien - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "10555473252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555473252/10555473252.pdf?t=1798784581",
+      "source_sha256": "961a4d6eaca2b503d64b04f862d50009e17328ca65a7c2f723e7d5844e3e28a5",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec correction partielle et errata - Logarithme népérien - Bac (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
