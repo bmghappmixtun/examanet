@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:52:12.246Z",
-  "total": 1788,
+  "date": "2027-01-01T07:53:38.466Z",
+  "total": 1791,
   "documents": [
     {
       "id": "3388511552",
@@ -18158,6 +18158,36 @@
       "titre": "Série d’exercices N°3 avec correction - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
       "notions": "Probabilités conditionnelles, arbres, loi binomiale, loi exponentielle, durée de vie, loi normale et fluctuation (approfondissements)",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9572562852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572562852/9572562852.pdf?t=1798789973",
+      "source_sha256": "14cd9e9534abd4f8ab19638061fab534cc95a903e6f4df23ccb815b3b2ac0b47",
+      "correction_partielle": true,
+      "titre": "Révision n°5 avec correction partielle - Bac Sciences expérimentales (2010-2011) - Jelil Ben Mohamed",
+      "notions": "Équations différentielles, exponentielles, limites, dérivation, tangentes, asymptotes, intégrale et probabilités conditionnelles.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9754908352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9754908352/9754908352.pdf?t=1798789982",
+      "source_sha256": "71b918a4edec6993070114b4e6326df8609239667a764abfba8539253a4399bd",
+      "correction_partielle": true,
+      "titre": "Révision avec correction partielle - Bac Sciences expérimentales (2015-2016) - Lassaad Mezrigui",
+      "notions": "Suites récurrentes, nombres complexes, parallélogramme, losange, logarithmes, fonction réciproque, aire et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10801121952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10801121952/10801121952.pdf?t=1798789993",
+      "source_sha256": "32e2ccdf87584b05a597328d662c5aa7309db4dc9d89f202c057f18462e36e13",
+      "correction_partielle": false,
+      "titre": "Révision n°2 corrigée - Bac Sciences expérimentales (2018-2019) - Bechir Fehri",
+      "notions": "Probabilités conditionnelles, exponentielles, variations, aire, intégrales, plan, sphère, cercle et plans tangents.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
     }
   ]
 }
