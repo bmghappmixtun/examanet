@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:31:09.753Z",
-  "total": 1763,
+  "date": "2027-01-01T07:33:35.799Z",
+  "total": 1766,
   "documents": [
     {
       "id": "3388511552",
@@ -17908,6 +17908,36 @@
       "titre": "Série avec correction partielle - Statistiques et ajustements - Bac (2015-2016) - Hafedh Elhouichet",
       "notions": "Statistiques à deux variables, nuages de points, corrélation, régression, ajustements affine et exponentiel, prévisions et moyennes.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329407752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329407752/11329407752.pdf?t=1798788752",
+      "source_sha256": "74809cf7d05179561ec15ede23ca8a0f20eea3f092164ce3df6d4f2d24e0a012",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et errata - Math - Bijections - Bac Sciences expérimentales (2024-2025) - Fatnassi Bechir",
+      "notions": "Bijections, fonctions réciproques, dérivabilité aux bornes, trigonométrie, tangentes verticales et courbes symétriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11329407852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329407852/11329407852.pdf?t=1798788759",
+      "source_sha256": "31dbb59f41a0f66dbf05b2aa9272c01d8d8eaa9e766886d20fcad141842ad237",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et précisions - Math - Nombres complexes - Bac Sciences expérimentales (2024-2025) - Fatnassi Bechir",
+      "notions": "Nombres complexes, forme trigonométrique, losange, arguments, transformation et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "9708408852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9708408852/9708408852.pdf?t=1798788787",
+      "source_sha256": "fe5484f9e4eefb96a1c920a7168179496ac7083fae67b62672dc758963902bae",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Statistiques et ajustements - Bac (2015-2016) - Hafedh Elhouichet",
+      "notions": "Statistiques à deux variables, nuages de points, corrélation, régression, ajustements affine et exponentiel, prévisions et moyennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
