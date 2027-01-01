@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:17:48.177Z",
-  "total": 1743,
+  "date": "2027-01-01T07:20:47.829Z",
+  "total": 1748,
   "documents": [
     {
       "id": "3388511552",
@@ -17708,6 +17708,56 @@
       "titre": "Série de révision avec correction - Logarithme et exponentielle - Bac Sciences (2015-2016) - Chaouki Bouzouraa",
       "notions": "Logarithme, exponentielle, limites, dérivation, racines, asymptotes, tangentes, suites, intégrales et aires",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11301981752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301981752/11301981752.pdf?t=1798787957",
+      "source_sha256": "6f44afd390e0d43f84e5d2c31136d0229658c1e4bd90bd550f30812202f2fbb5",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°13 avec correction et errata - Math - Sphères et géométrie dans l’espace - Bac Sciences expérimentales (2023-2024) - Fatnassi Bechir",
+      "notions": "Sphères, sections planes, triangle équilatéral inscrit, produit vectoriel, projection, plans tangents et distances.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11329408052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329408052/11329408052.pdf?t=1798787966",
+      "source_sha256": "9470ba4f118eb11782cbd4df0e875ee748e02704699d61e9ca793284d79ebbaf",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et errata - Math - Équations différentielles - Bac Sciences expérimentales (2024-2025) - Fatnassi Bechir",
+      "notions": "Équations différentielles linéaires, conditions initiales, fonction particulière, valeur moyenne, suites géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "9616379252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616379252/9616379252.pdf?t=1798787992",
+      "source_sha256": "beaa75fbb11d5cfcb6fd406ad48f35ad83e313b26ac7253b9dbdd0f799125558",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Arithmétique - Bac (2014-2015) - Amine Touati",
+      "notions": "Division euclidienne, congruences, PGCD, théorèmes de Bézout et Gauss, nombres premiers, équations diophantiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9727974652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9727974652/9727974652.pdf?t=1798788004",
+      "source_sha256": "0853c63348bcfdc05fa007de4ab815dce141dd40fc642d6a904cb12197cd38e8",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Exponentielle - Bac Informatique (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, limites, dérivation, asymptotes, tangentes, intégrales, suites ; équations différentielles hors exigible Informatique",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9740646552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9740646552/9740646552.pdf?t=1798788015",
+      "source_sha256": "284e73ac7b84d92325742e9068210604258c43582da6d456bf341ee395070a7b",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Logarithme et exponentielle - Bac Informatique (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithme, exponentielle, limites, dérivation, racines, asymptotes, tangentes, suites, intégrales et aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
