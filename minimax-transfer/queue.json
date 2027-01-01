@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:01:18.640Z",
-  "total": 1719,
+  "date": "2027-01-01T07:04:28.029Z",
+  "total": 1721,
   "documents": [
     {
       "id": "3388511552",
@@ -17468,6 +17468,26 @@
       "titre": "Série d’exercices avec correction partielle - Dérivabilité - Bac Toutes Sections (2017-2018) - Hani Sayhi",
       "notions": "Lecture graphique, tangentes, dérivabilité, dérivée, demi-tangentes, approximation affine",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "11301974052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974052/11301974052.pdf?t=1798786926",
+      "source_sha256": "6c8d8380b5160b4d75c008f848ba2152db5db3be5c0adb48f5ca4c3fa934d2d4",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°3 avec correction et errata - Math - Complexes - Bac Sciences expérimentales (2023-2024) - Fatnassi Bechir",
+      "notions": "Affixes, triangle rectangle isocèle, médiatrice, lieux géométriques, transformation complexe, modules et arguments.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11301974152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301974152/11301974152.pdf?t=1798786934",
+      "source_sha256": "b8cd936b49ffeaa74d19003a09b8734bc2379419b47f5dc7b8a3ef344fd5256c",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°4 avec correction et errata - Math - Logarithme et exponentielle - Bac Sciences expérimentales (2022-2023) - Fatnassi Bechir",
+      "notions": "Fonction par morceaux, demi-tangentes, variations, asymptotes, réciproque, primitives et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
     }
   ]
 }
