@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1417,
+  "total": 1425,
   "documents": [
     {
       "id": "3388511552",
@@ -14422,6 +14422,86 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/",
       "existing_duplicate_devoirat_id": "9823048052",
       "matching_note": "Homologue source exact ; programme compatible Eco. Ne pas traiter deux fois un même homologue Examanet."
+    },
+    {
+      "id": "10470128352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10470128352/10470128352.pdf?t=1798770103",
+      "source_sha256": "c4fc5ec9ddbc282a4dd63b6b3179340d62144aa8042bd9f3011a33b74ff192b2",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Hamdi",
+      "notions": "Limites composées, continuité, polynômes, suites récurrentes, nombres complexes, constructions géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10470128752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10470128752/10470128752.pdf?t=1798770112",
+      "source_sha256": "19c705a917d311c88e51cbfbdc0c1afac86d3e668d041935c1051313fe5dac32",
+      "correction_partielle": true,
+      "titre": "Devoir de Contrôle N°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Bellassoued Mohamed",
+      "notions": "Limites, compositions, nombres complexes, suites récurrentes, continuité et point fixe",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11329510352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329510352/11329510352.pdf?t=1798770160",
+      "source_sha256": "f9c98e65c28cedc1b1e06a98a491b79553ee8a13bbda7aa174a221a0bb63f5ee",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°3 avec correction - Math - Bac Mathématiques (2024-2025) - Amara Kinen",
+      "notions": "Probabilités conditionnelles, binomiale, congruences, fonction réciproque, aire, intégrales et suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510892852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510892852/6510892852.pdf?t=1798770175",
+      "source_sha256": "f60b529e4ae8172c5929aa724480859010b8d38fb8474fea84c614d937106c8c",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec correction partielle - Math - Bac Mathématiques (2010-2011) - Youssef Boulila",
+      "notions": "Similitudes complexes, carrés et cercles, suites récurrentes, équation diophantienne, sphère, plans, logarithme et réciproque",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11312146252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11312146252/11312146252.pdf?t=1798770189",
+      "source_sha256": "ec169d02533cd0ad5ce5cbe57296bf3c3afacd14e4af673e144cf4b3177132ab",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Technique (2024-2025) - Jbeli Ahmed",
+      "notions": "Lecture graphique, réciproque, nombres complexes, géométrie plane, fonctions par morceaux et accroissements finis",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-1er-trimestre/"
+    },
+    {
+      "id": "11164943052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943052/11164943052.pdf?t=1798770203",
+      "source_sha256": "475a9ea686eda51dc306c0d7e3c16e809ea94a935321a17216a5a64c724959f5",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Technique (2008-2009) - Maatallah",
+      "notions": "Logarithme, intégrales, sphère et plans, probabilités conditionnelles, réciproque et calcul d’aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164943152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943152/11164943152.pdf?t=1798770211",
+      "source_sha256": "a85a1cbc5d703f6dd429cb8227a3e07fd0c3c12361e263ba8fa059ec9f76c4ee",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Technique (2009-2010) - 04/03 - Maatallah",
+      "notions": "Logarithme, probabilités conditionnelles, géométrie de l’espace, sphère, étude de fonction exponentielle",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164943252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164943252/11164943252.pdf?t=1798770218",
+      "source_sha256": "66be804af977f6972334b31898983f8141f55b063892e80685fa13671bbf46aa",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Technique (2009-2010) - 03/03 - Maatallah",
+      "notions": "Logarithme, probabilités conditionnelles, géométrie de l’espace, sphère, étude de fonction exponentielle",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-technique-2%C3%A8me-trimestre/"
     }
   ]
 }
