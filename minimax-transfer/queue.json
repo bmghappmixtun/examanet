@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:49:16.782Z",
-  "total": 1780,
+  "date": "2027-01-01T07:52:12.246Z",
+  "total": 1788,
   "documents": [
     {
       "id": "3388511552",
@@ -18078,6 +18078,86 @@
       "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences (2018-2019) - El Fekih Nader",
       "notions": "Limites composées, prolongement, théorème des valeurs intermédiaires, nombres complexes, formes trigonométriques et géométrie",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10647211652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10647211652/10647211652.pdf?t=1798789785",
+      "source_sha256": "cb766c4729499610402fe48b74c3f43b50bce818d86e67464812a6ec25edb84e",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences (2018-2019) - Tarek Chokry",
+      "notions": "Lecture graphique, limites composées, continuité, théorème des valeurs intermédiaires, nombres complexes, trigonométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10555473052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555473052/10555473052.pdf?t=1798789803",
+      "source_sha256": "9828e317ca862bc68f2a3ff525ba3f39cfb0ae6399073c639f078e78f7a96057",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9677543652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9677543652/9677543652.pdf?t=1798789817",
+      "source_sha256": "82a80b9df7a7c8c50eba6643ee8c3b8a7d241f53c466d327bf9af4af3dc524b7",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "6398817052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6398817052/6398817052.pdf?t=1798789839",
+      "source_sha256": "1dc6ddf048d7f883c4349937ae03dad9f3e952aa2138bcdb9a54919e1a8358c8",
+      "correction_partielle": true,
+      "titre": "Séries et contrôle avec correction partielle - Limites, continuité et matrices - Bac Économie-Gestion (2012-2013) - Fathi Zribi",
+      "notions": "Limites, continuité, raccords, TVI, dichotomie, bijections, fonctions réciproques, matrices et systèmes économiques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329407952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329407952/11329407952.pdf?t=1798789858",
+      "source_sha256": "a6c282f08c70dc8d6f72b70f821002d71d53b7d83d14abedb15d705c7f2b335b",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et errata - Math - Continuité, dérivabilité et bijections - Bac Sciences expérimentales (2024-2025) - Fatnassi Bechir",
+      "notions": "Continuité, dérivabilité latérale, demi-tangentes, variations, bijections et fonctions réciproques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "11329408452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329408452/11329408452.pdf?t=1798789866",
+      "source_sha256": "27ebcc356856cc46b1e1fe7f44531f7c238c2ac82631b1d5e3a304698caa191b",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 avec correction et errata - Math - Géométrie dans l’espace - Bac Sciences expérimentales (2024-2025) - Fatnassi Bechir",
+      "notions": "Produit vectoriel, aire, plans médiateurs, droites sécantes, plans perpendiculaires, projection et distances.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "9859959952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859959952/9859959952.pdf?t=1798789890",
+      "source_sha256": "5fbdf02e57b991b145d9f7ba8225f36d4a8cdcf3924e3d8fbf47511b5e7322ec",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Math - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités, arbres, tirages, variables aléatoires, lois binomiale et exponentielle, indépendance et géométrie de l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9859961752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859961752/9859961752.pdf?t=1798789899",
+      "source_sha256": "c353858809e7051ba07b3251f7a018f6605df43be8f0349b162a92cacc0541bd",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°3 avec correction - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, arbres, loi binomiale, loi exponentielle, durée de vie, loi normale et fluctuation (approfondissements)",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
