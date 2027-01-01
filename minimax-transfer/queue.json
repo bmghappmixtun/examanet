@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T05:31:17.915Z",
-  "total": 1595,
+  "date": "2027-01-01T05:41:24.486Z",
+  "total": 1604,
   "documents": [
     {
       "id": "3388511552",
@@ -16226,6 +16226,96 @@
       "titre": "Série de révision avec correction - Logarithme et exponentielle - Bac Sciences expérimentales (2014-2015) - Belhajamara Ali",
       "notions": "Logarithmes, exponentielles, limites, dérivation, tangente, fonctions réciproques, intégration, aires",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "11270554352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11270554352/11270554352.pdf?t=1798781943",
+      "source_sha256": "d7eb7270020ff560ba4d2378ee1e058dba93e3a2e4eb3332b542a4e82e3b1aaf",
+      "correction_partielle": false,
+      "titre": "Exercice n°4 avec correction et errata - Logarithme et exponentielle - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Continuité, dérivabilité, asymptote, position relative, réciproque, primitives et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11274381152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11274381152/11274381152.pdf?t=1798781962",
+      "source_sha256": "c02bd841800e9f57e1e89f2cd65e3727167a8a6e985277e94615a7a0e31d618e",
+      "correction_partielle": false,
+      "titre": "Exercice n°4 avec correction et errata - Intégrales - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Primitives, intégration par parties, trigonométrie et calcul de deux intégrales liées.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11274380352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11274380352/11274380352.pdf?t=1798781969",
+      "source_sha256": "f534b28fa5869d5263ae8cfc48e451ba9175fde1536d13fb1bd259b66e090286",
+      "correction_partielle": false,
+      "titre": "Exercice n°13 avec correction et errata - Sphère - Bac Technique (2022-2023) - Fatnassi Béchir",
+      "notions": "Sphère, diamètre, plans tangents, plans perpendiculaires, distance et cercle de section.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "9357319452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9357319452/9357319452.pdf?t=1798781989",
+      "source_sha256": "587b1a2745790ea87a0f0e7b1d311763c03fdc53fe6b3c876596b097f34fb513",
+      "correction_partielle": false,
+      "titre": "Série n°1 avec correction complète - Exponentielle - Bac Technique (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Exponentielle, limites, tangentes, variations, parité, équations, suites, minimum et point fixe.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "11358373452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358373452/11358373452.pdf?t=1798782004",
+      "source_sha256": "5bc00fd4e91f3b47015bbdef06c1adc9a5b87a3ac2422dd20f15af569242afbd",
+      "correction_partielle": false,
+      "titre": "Devoir de Contrôle N°3 avec correction et erratum - Math - Bac Mathématiques (2023-2024) - Habib Gammar",
+      "notions": "Plans, sphère, tétraèdre, homothétie, congruences, théorème de Fermat, probabilités, exponentielle, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510893952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893952/6510893952.pdf?t=1798782035",
+      "source_sha256": "0a6f8c05120d8e8460d09111528626d9e6c0ab44f497ff379e51d665cdef365e",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 avec correction - Math - Bac Mathématiques (2011-2012) - Loukil M. et Zayoud A.",
+      "notions": "Statistiques, probabilités, similitudes, coniques, logarithme, dérivation, bijection, intégrales et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510894352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510894352/6510894352.pdf?t=1798782044",
+      "source_sha256": "cfbe4e2ea53a3e7d93fbb082fc9c6ac0fd27ef448bac2604b43b059fc595864b",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Mathématiques (2012-2013) - Hajji Makrem",
+      "notions": "Congruences, similitudes, probabilités, exponentielle, réciproque, intégrales, équations différentielles, ellipse",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510893752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893752/6510893752.pdf?t=1798782051",
+      "source_sha256": "c8fd1b08719b5a7f3dc22a9e89c5937370e0a76934486fae53593dd9436be72c",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Mathématiques (2009-2010) - Salem Hafsi",
+      "notions": "Probabilités, loi exponentielle, congruences, ajustement affine, équations différentielles, intégrales, réciproque",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510894152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510894152/6510894152.pdf?t=1798782058",
+      "source_sha256": "0bd98ec739f855bda4d546ab164697f695aa910168747b3fd7d410538f3ceb08",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Mathématiques (2010-2011) - Mourad Rakrouki",
+      "notions": "Limites, similitudes, sphères, homothétie, suites, intégrales, exponentielle, fonction intégrale",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
     }
   ]
 }
