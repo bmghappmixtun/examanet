@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T08:03:51.385Z",
-  "total": 1800,
+  "date": "2027-01-01T08:08:31.326Z",
+  "total": 1811,
   "documents": [
     {
       "id": "3388511552",
@@ -18278,6 +18278,116 @@
       "titre": "Série n°2 avec correction partielle - Logarithme et exponentielle - Bac Économie-Gestion (2015-2016) - Fahmi Rommani",
       "notions": "Logarithme, exponentielle, primitives, limites, lecture graphique, tangente, variations et calcul d’aire",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "10528557752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10528557752/10528557752.pdf?t=1798790694",
+      "source_sha256": "68e19803b2ad9f90a4c4405dbfcae271a3dc5f0fe55898a30ec8020e7b6b6043",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mohamed Loukil",
+      "notions": "Limites et asymptote, fonction composée, continuité, dérivabilité, TVI, équations complexes, géométrie et paramètre",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "10640183052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10640183052/10640183052.pdf?t=1798790701",
+      "source_sha256": "26789eeaa7ea480da7d855d5e4029b6d2f5a0c52ef7a3173473c8e01afb4bc84",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Abderrazek Aouichaoui",
+      "notions": "Nombres complexes, triangle équilatéral, alignement, suites réelles, encadrement, continuité, dérivée et variations",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11329410452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410452/11329410452.pdf?t=1798790741",
+      "source_sha256": "b472518bfe8981656ac03b55b7d74541987620153f90a1c188d859167ee708f2",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Logarithme - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Logarithme, asymptotes, domaine, variations, symétrie, intégration par parties, bijection et fonction réciproque.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329410552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410552/11329410552.pdf?t=1798790748",
+      "source_sha256": "a0b005f94d356ea420f4ca9118a16a36d9d3336b361cdf428e625f0862caf0d1",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Géométrie dans l’espace - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Produit scalaire et vectoriel, aire, plan médiateur, intersection de plans, distance et projection orthogonale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329410652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410652/11329410652.pdf?t=1798790754",
+      "source_sha256": "e0dbc8dd4594e498b753b7a0246b201c0398ba8dcd9ae488bcf6a0dc32caecb3",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Intégrales - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Primitives, intégration par parties, trigonométrie, systèmes d’intégrales, suites intégrales et encadrements.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "6352770952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6352770952/6352770952.pdf?t=1798790807",
+      "source_sha256": "3ab5b6523f81b7a82634832ada27c9d4f06d82c30bb9ec67e74a2a540ca160b3",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 corrigé avec errata - Bac Mathématiques (2010-2011) - Salem Hafsi",
+      "notions": "Suites récurrentes, sommes télescopiques, variations, limites, nombres complexes, racines carrées et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "6352771352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6352771352/6352771352.pdf?t=1798790814",
+      "source_sha256": "a7ff302cb6aa2839135604c8ab05089bf063a6671d59785cd53e361ad01fca92",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle et errata - Bac Mathématiques (2011-2012) - Salem Hafsi",
+      "notions": "Limites, suites et sommes télescopiques, lecture graphique, composition, équations complexes, affixes et racines cubiques.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "6358023152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6358023152/6358023152.pdf?t=1798790821",
+      "source_sha256": "3f18b6e2dee577285f9c8b4a0894b30232096e65e18fe79a2302c9885d4bec5b",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle et errata - Bac Mathématiques (2011-2012) - Salem Hafsi",
+      "notions": "Limites, suites et sommes télescopiques, lecture graphique, composition, équations complexes, affixes et racines cubiques.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "3401947652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401947652/3401947652.pdf?t=1798790860",
+      "source_sha256": "e84a6320636156e05256b92f66a18382d5b086e1a7d325f1379e7d34413a3d92",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et compléments - Nombres complexes (1) - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Formes algébrique et trigonométrique, module, argument, équation complexe, cercle, produit scalaire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "3401947852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401947852/3401947852.pdf?t=1798790869",
+      "source_sha256": "a3630a3f0fea273d6d78bba8e0645e86a3f8aa117bc648d3048176781777323c",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et compléments - Nombres complexes (2) - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Module, argument, lieux géométriques, cardioïde, équations complexes, cercle, projection parallèle",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "3401947952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3401947952/3401947952.pdf?t=1798790875",
+      "source_sha256": "7c91f8037b0a3d9c77e246c2bd3e4e8ac1e76cec90690c4d88bfc3ad6d1a732f",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et compléments - Isométries : déplacements et antidéplacements - Bac Mathématiques (2009-2010) - A. Laataoui",
+      "notions": "Rotations, symétries, compositions, symétrie glissante, barycentre, constructions géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
     }
   ]
 }
