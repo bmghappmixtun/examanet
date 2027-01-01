@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T07:53:38.466Z",
-  "total": 1791,
+  "date": "2027-01-01T08:00:55.788Z",
+  "total": 1799,
   "documents": [
     {
       "id": "3388511552",
@@ -18188,6 +18188,86 @@
       "titre": "Révision n°2 corrigée - Bac Sciences expérimentales (2018-2019) - Bechir Fehri",
       "notions": "Probabilités conditionnelles, exponentielles, variations, aire, intégrales, plan, sphère, cercle et plans tangents.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9981953952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9981953952/9981953952.pdf?t=1798790300",
+      "source_sha256": "859b32363947ec27c39d72f9f783c5b25cb4ae874d8cf1a0a5c7a45596449e30",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°2 avec correction partielle - Bac Sciences (2016-2017) - Chaima Taktak",
+      "notions": "Statistiques doubles, ajustements affine et exponentiel, probabilités, loi binomiale, logarithme, intégrales et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10021708652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10021708652/10021708652.pdf?t=1798790315",
+      "source_sha256": "1b1f53100e840bd27f4bbdc15313e4d0e3a34f5c761c1aae877adef48d01a411",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec correction partielle - Mathématiques - Bac Sciences (2016-2017) - Ahmed Afli, Fethi Abroug",
+      "notions": "Équations différentielles, exponentielle, aires et volume, probabilités, loi exponentielle, régression et moyenne.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10583913152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10583913152/10583913152.pdf?t=1798790315",
+      "source_sha256": "638ef14ea6c96934201ff19defde2ee514610e6922a98f6061206aab6b40925b",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec correction partielle - Mathématiques - Bac Sciences (2016-2017) - Mohamed Bellassoued",
+      "notions": "Probabilités discrètes et continues, régression logarithmique, équation différentielle, fonction réciproque, aire et volume.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10583912952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10583912952/10583912952.pdf?t=1798790315",
+      "source_sha256": "748971fae99bb716078b50d5f3187fc5782a3db0112c8d0f555f912a036a5118",
+      "correction_partielle": false,
+      "titre": "Bac blanc corrigé - Mathématiques - Bac Sciences (2017-2018) - Mohamed Bellassoued",
+      "notions": "Probabilités, régression, équation différentielle et refroidissement, fonction réciproque, aire et asymptote.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10555472152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555472152/10555472152.pdf?t=1798790397",
+      "source_sha256": "7348c827c7758df6e2c2821223a619059424e9f25d41822234936e2eb9603a0c",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "9677543552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9677543552/9677543552.pdf?t=1798790407",
+      "source_sha256": "d0268b7125098ae3f552443b90203596ab2289ec0b8b3bdfe6cbb9d277ab1008",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-economie-gestion/"
+    },
+    {
+      "id": "11329410252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410252/11329410252.pdf?t=1798790428",
+      "source_sha256": "6054301313cad9c733755560555a832b995131c5fe9f7ec8efa18d80ffe68dd8",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Étude de fonctions - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Fonction radicale, domaine, asymptotes, symétrie, dérivabilité latérale, réciproques, sinus, tangentes et inflexion.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11329410352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329410352/11329410352.pdf?t=1798790434",
+      "source_sha256": "52c743441fdbc440cc6e8f801917bbd6f0449509f32a14d83335c2a11fc74a59",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°1 avec correction et errata - Exponentielles - Bac Technique (2024-2025) - Bechir Fatnassi",
+      "notions": "Exponentielles, asymptotes, fonction réciproque, point fixe, suites, encadrement, intégration par parties et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
     }
   ]
 }
