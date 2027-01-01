@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "total": 1444,
+  "total": 1448,
   "documents": [
     {
       "id": "3388511552",
@@ -14702,6 +14702,46 @@
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/",
       "existing_duplicate_devoirat_id": "9662277452",
       "matching_note": "Version corrigée : glyphes racine cubique et réserve rang zéro, même sujet. Remplace la version précédente de cet ID."
+    },
+    {
+      "id": "11164505152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505152/11164505152.pdf?t=1798770796",
+      "source_sha256": "c52b7491bfed1a285791e0523f35a9db7dc5b2189df9be153910bffba825a605",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2014-2015) - A. Letaief, J. Hmidi et S. Sola",
+      "notions": "Lecture graphique, dérivation, suites adjacentes, contractions, équations complexes, triangle équilatéral",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164505252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164505252/11164505252.pdf?t=1798770805",
+      "source_sha256": "58adf7920af687be5b7066578ddffc3b75ce2c8fa9108f63fb36e89110f1d06f",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°1 avec correction - Math - Bac Sciences expérimentales (2015-2016) - Talbi Rachid",
+      "notions": "Suites, limites, dérivation, fonctions réciproques, racines complexes et géométrie du plan",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "9704124852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9704124852/9704124852.pdf?t=1798770819",
+      "source_sha256": "e0a35bfc1394f6c1a56632011fb01fe04b5d6920574a79bb9ff00f83bd925c58",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Sciences expérimentales (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Fonction réciproque, intégration par parties, géométrie dans l’espace, sphère, suites intégrales, probabilités",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11301973752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301973752/11301973752.pdf?t=1798770828",
+      "source_sha256": "fb791f57038eec9131a105df9f42c7cdab7fa27ca8ea30bf54ee71c86c2f4422",
+      "correction_partielle": false,
+      "titre": "Série de révision pour contrôle N°1 avec correction - Math - Bac Sciences expérimentales (2022-2023) - Douma Ali",
+      "notions": "Limites, continuité, fonctions composées, trigonométrie, parallélogramme, géométrie complexe, lieux",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
     }
   ]
 }
