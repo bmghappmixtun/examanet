@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:51:08.994Z",
-  "total": 2149,
+  "date": "2027-01-02T08:54:49.207Z",
+  "total": 2157,
   "documents": [
     {
       "id": "3388511552",
@@ -21767,6 +21767,86 @@
       "correction_partielle": false,
       "titre": "Sujet de révision n°1 avec correction - Nombres complexes - Bac Sciences expérimentales et techniques (2014-2015) - Ahmed Afli",
       "notions": "Nombres complexes, QCM, lieux géométriques, équations polynomiales, arguments, cercles et transformations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9357304552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9357304552/9357304552.pdf?t=1798879922",
+      "source_sha256": "47283a0ae6ad950bb1e3283bf8928f160d23cca1526289c0af11e982a597cdf9",
+      "correction_partielle": false,
+      "titre": "Série n°1 avec correction et errata — Exponentielle - Math - Bac Sciences exp (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, limites, tangentes, variations, parité, équations, suites, minimum et point fixe",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9371340852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9371340852/9371340852.pdf?t=1798879932",
+      "source_sha256": "a5e52a1fe80dddb7057a4ed62acaa13fba589cc09df2bfed1c078ab4e1bba29b",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata — Logarithme népérien - Math - Bac Sciences exp (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithme, dérivation, variations, suites d’intégrales, primitives, aires, encadrements",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9414749952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414749952/9414749952.pdf?t=1798879942",
+      "source_sha256": "2b3bafc2c92764bfca2f1f145b28319b270995c9305e3a25301e5b4813017ab1",
+      "correction_partielle": false,
+      "titre": "Cours et exercices corrigés — Récurrence - Math - Bac Sciences exp (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Initialisation, hérédité, inégalités, suites affines, divisibilité et somme par récurrence",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9414750652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414750652/9414750652.pdf?t=1798879951",
+      "source_sha256": "8bdcf2b4ffc6332759efd97bc448a7a3a4b663ae09f712c0bb4db46f969810e3",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata — Logarithmes - Math - Bac Sciences exp (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, équations et inéquations, exponentielle, domaines, limites, dérivation, variations et asymptotes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9628372652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9628372652/9628372652.pdf?t=1798879988",
+      "source_sha256": "27a9e6d0e8b68903469b9abc39e9fe16337498bb7259138104e091303452e89b",
+      "correction_partielle": true,
+      "titre": "Questions à choix multiples avec correction partielle - Math - Bac Sciences exp (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, logarithme, intégrales, suites, probabilités, complexes, géométrie de l’espace et équations différentielles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9667040452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9667040452/9667040452.pdf?t=1798880000",
+      "source_sha256": "32194f471a41e724605263a99a0f4d5cf28a228dd05aa15e855cbd55fcd81369",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction — Dérivation - Math - Bac Sciences exp (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Dérivation, produit, quotient, racines, variations, extrema, lecture graphique, tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9675879152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675879152/9675879152.pdf?t=1798880012",
+      "source_sha256": "1866861b557bfdd3c9aa11ba8d6e2608cf26553a6037d4210cc3d8db46011610",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata — Logarithme népérien - Math - Bac Sciences exp (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9674397152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674397152/9674397152.pdf?t=1798880026",
+      "source_sha256": "e46c419c794082f4f4434f9731ff77df6715cb8fd993f6aa8da4d015e5b0db51",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec réserves — Logarithmes, exponentielles et équations différentielles - Math - Bac Sciences exp (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, exponentielles, puissances, équations, dérivées, primitives, limites, probabilités et équations différentielles.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
