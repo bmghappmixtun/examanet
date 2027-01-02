@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:49:06.338Z",
-  "total": 2269,
+  "date": "2027-01-02T09:54:31.921Z",
+  "total": 2280,
   "documents": [
     {
       "id": "3388511552",
@@ -22968,6 +22968,116 @@
       "titre": "Série avec correction partielle et errata - Logarithmes et exponentielles - Bac Sciences techniques (2015-2016) - Chaouki Bouzouraa",
       "notions": "Logarithmes, exponentielles, probabilités, primitives et équations différentielles en complément hors programme.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "10707735452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707735452/10707735452.pdf?t=1798883403",
+      "source_sha256": "ffae5c831d0755312678ffb2d75f9056842c6a8af607d2a251ef5d06089ac8e3",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes et exponentielles - Bac Sciences techniques (2018-2019) - Béchir Fehri",
+      "notions": "Logarithmes, exponentielles, fonctions réciproques, dérivation, asymptotes, suites, intégration et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11265318452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11265318452/11265318452.pdf?t=1798883422",
+      "source_sha256": "e3a9a21689d30d2bcd18789f9b7301ede574c5dd2fc9c1de5d78717fcb7d5d8d",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Équations complexes et rectangle - Bac Sciences techniques (2017-2018) - Béchir Fatnassi",
+      "notions": "Équations complexes du second et quatrième degrés, formes trigonométriques, rectangle, cas limites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11265318552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11265318552/11265318552.pdf?t=1798883434",
+      "source_sha256": "82301eb83836f04cdfea71f686f822d88ab5d7af492ecadc85e38d147d1f988b",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Équations complexes et factorisation - Bac Sciences techniques (2017-2018) - Béchir Fatnassi",
+      "notions": "Nombres complexes, discriminant, équations du second et troisième degrés, factorisation, formes trigonométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11021335252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11021335252/11021335252.pdf?t=1798883445",
+      "source_sha256": "9a489ebff5495da5e09c09e642168ddfadabc864d222d9be335682ffe9d52211",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et réserves - Révision 1 - Bac Sciences techniques (2019-2020) - Béchir Fehri",
+      "notions": "Exponentielle, logarithme, réciproques, intégrales, probabilités, complexes, suites, espace ; équations différentielles hors exigence.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11301985852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301985852/11301985852.pdf?t=1798883461",
+      "source_sha256": "94ab2c5dbf4c891b10b557262d1faa86d41aa56ae2b0bc9775b05c1f294e13dd",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et réserves - Révision - Bac Sciences techniques (2019-2020) - Béchir Fehri",
+      "notions": "Probabilités, exponentielle, complexes, intégrales, ajustement et statistiques ; équation différentielle hors exigence.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9616380252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616380252/9616380252.pdf?t=1798883511",
+      "source_sha256": "7f3503d59717937b5ebeb52537c314d4fb872df1fc6a625df7fc2890be455050",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Calcul intégral - Bac Sciences techniques (2014-2015) - Amine Touati",
+      "notions": "Primitives, intégrales, aires, encadrements, suites, centre de gravité ; errata ciblés et repères de programme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9616382052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616382052/9616382052.pdf?t=1798883524",
+      "source_sha256": "8935b673eb177128133f3d363604a93f2a8b2ea60551dccf13801b62d664e699",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Nombres complexes - Bac Sciences techniques (2014-2015) - Amine Touati",
+      "notions": "Affixes, modules, arguments, équations complexes, rotations, lieux géométriques ; errata ciblés et constructions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9616382652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616382652/9616382652.pdf?t=1798883540",
+      "source_sha256": "f37c537bf6ce1e4c7053b6c382f5712cb2239618e1af21f057674a98c33e896c",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Exponentielle - Bac Sciences techniques (2014-2015) - Amine Touati",
+      "notions": "Exponentielle, limites, asymptotes, variations, primitives, suites et tangentes ; errata ciblés et repères de programme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9616383152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616383152/9616383152.pdf?t=1798883550",
+      "source_sha256": "404bc3460133b7462d908c9e2f7aaebe7945245bdc635907453c3a85df08d57e",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Logarithmes - Bac Sciences techniques (2014-2015) - Amine Touati",
+      "notions": "Logarithmes, dérivées, primitives, équations, domaines et compléments ciblés ; corrigé enseignant conservé.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9616383952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616383952/9616383952.pdf?t=1798883571",
+      "source_sha256": "7d600040ec33ab554e6ce42ba26f9e88e60ec8256f85b6cfd5bc09fac68683aa",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Probabilités - Bac Sciences techniques (2014-2015) - Amine Touati",
+      "notions": "Probabilités conditionnelles, combinatoire, lois binomiale et exponentielle ; corrigé enseignant et errata ciblés non exhaustifs.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "11017714252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11017714252/11017714252.pdf?t=1798883633",
+      "source_sha256": "8150e1d817f1b617865ccf976f918301d5d937c84b176db523be932a8cd2a578",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Logarithme, suites et intégrales - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Logarithmes, suites, intégrales, fonctions, limites, dérivation et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
     }
   ]
 }
