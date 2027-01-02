@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T10:22:16.432Z",
-  "total": 2330,
+  "date": "2027-01-02T10:34:32.029Z",
+  "total": 2331,
   "documents": [
     {
       "id": "3388511552",
@@ -23578,6 +23578,16 @@
       "titre": "Bac blanc avec corrigé enseignant et complément ciblé - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
       "notions": "Loi exponentielle, géométrie dans l’espace, régression, loi binomiale, équations différentielles et logarithme.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9808128552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9808128552/9808128552.pdf?t=1798885365",
+      "source_sha256": "30f6dc38d9e8fd21cade5b893e3a334cd0e1610d6b657a30bf0d29e3a5346d02",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction interactive et errata ciblés - Bac Mathématiques (2016-2017) - Hamda Abbes",
+      "notions": "Suites, limites, partie entière, nombres complexes, fonctions et correction interactive préservée.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
