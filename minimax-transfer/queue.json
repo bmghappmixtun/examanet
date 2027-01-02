@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:28:38.673Z",
-  "total": 2111,
+  "date": "2027-01-02T08:33:57.725Z",
+  "total": 2119,
   "documents": [
     {
       "id": "3388511552",
@@ -21388,6 +21388,86 @@
       "titre": "Série d’exercices N°1 avec correction partielle - Suites réelles - Bac Sciences expérimentales (2018-2019) - Mersani Imed",
       "notions": "Suites réelles, récurrence, convergence monotone, encadrements, sommes télescopiques et suites adjacentes.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "10469561752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469561752/10469561752.pdf?t=1798878607",
+      "source_sha256": "4269dfcf8f24174d9ca0bbe9eb0b975511be32dfbb472e6e3a38ae88ad1c461a",
+      "correction_partielle": true,
+      "titre": "Série n°2 avec correction partielle - Math - Suites réelles - Bac Mathématiques (2017-2018) - Salah Mabrouki",
+      "notions": "Suites adjacentes, récurrence, encadrements, suites récurrentes, sommes, moyennes et convergence.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11031943052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11031943052/11031943052.pdf?t=1798878644",
+      "source_sha256": "ce9fad123c5b67ed597d5ac67425ad9677c42291d5da9c75757569ccb0a6efac",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°13 avec correction partielle - Bac Mathématiques (2017-2018) - Khalil Khammour",
+      "notions": "Nombres complexes, similitudes, congruences, logarithme et suites, étude de fonctions et inégalités.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11301844252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301844252/11301844252.pdf?t=1798878675",
+      "source_sha256": "55760d875eb3f12b01b250d48bab5ae703e5bd8c9b9b101025563e0888e9d1e9",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°1 avec correction partielle - Bac Mathématiques (2019-2020) - Mohamed Aoiaiti",
+      "notions": "Similitudes, coniques, géométrie de l’espace, arithmétique, exponentielle, équations différentielles, intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "3673281152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3673281152/3673281152.pdf?t=1798878731",
+      "source_sha256": "ec9c3de9dea0e37473138654fcb67afd451fbebde384bb036033a20aa0a1235e",
+      "correction_partielle": false,
+      "titre": "Série de révision Bac 2011 avec correction - Math - Bac Mathématiques (2010-2011) - Youssef Boulila",
+      "notions": "Suites, logarithmes, exponentielle, intégrales, espace, statistiques, similitudes et arithmétique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "6510871952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510871952/6510871952.pdf?t=1798878774",
+      "source_sha256": "ef09f281f4bd155f55390566673562d9c03c20d2ac2fb2d50b1ce49dc15e86dd",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse N°2 avec correction - Bac Mathématiques (2012-2013) - Abdelhamid Karmous et Salem Hassine",
+      "notions": "Coniques, suites intégrales, parabole et tangentes, fonctions réciproques, aires, similitudes et symétrie glissée.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510892752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510892752/6510892752.pdf?t=1798878801",
+      "source_sha256": "1658685329d62f8100804280431e751b2e9fabb506d18181b99fc884a9083b22",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse N°3 avec correction partielle - Bac Mathématiques (2010-2011) - Kamel Maatallah",
+      "notions": "Arithmétique, régression, géométrie de l’espace, sphères, suites, fonctions exponentielles, intégrales et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510893552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893552/6510893552.pdf?t=1798878809",
+      "source_sha256": "8bf063bca0bfa06ed66a1d87b73fcd2df8293a785de035edb55ef7859e2d4094",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse N°3 Lycée pilote avec correction partielle - Bac Mathématiques (2010-2011) - Kamel Troudi",
+      "notions": "Géométrie de l’espace, complexes, logarithme, fonctions réciproques, similitudes, suites et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "6510894052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510894052/6510894052.pdf?t=1798878817",
+      "source_sha256": "a679ea05daaec22b5a27d3bf9f2fdc5a5626bb5977638590e762a8642924f802",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec correction partielle - Bac Mathématiques (2011-2012) - Mourad Rakrouki",
+      "notions": "Probabilités, géométrie de l’espace, sphères, homothétie, statistiques, exponentielle, intégrales et variations.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
     }
   ]
 }
