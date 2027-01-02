@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T06:52:30.518Z",
-  "total": 1901,
+  "date": "2027-01-02T06:54:08.205Z",
+  "total": 1902,
   "documents": [
     {
       "id": "3388511552",
@@ -19282,11 +19282,21 @@
     {
       "id": "11358292152",
       "niveau": "Bac",
-      "pdf_url": "https://www.devoirat.net/app/download/11358292152/11358292152.pdf?t=1798872702",
+      "pdf_url": "https://www.devoirat.net/app/download/11358292152/11358292152.pdf?t=1798872810",
       "source_sha256": "ea68803518c3f8288db49607c3bf0e5b312689379203bc9017328ab39634fa18",
       "correction_partielle": false,
-      "titre": "Série d'exercices N°4 - Math Série de révision - Bac Technique (2025-2026) (6)",
-      "notions": "Mr Lazher Sliman",
+      "titre": "Série de révision N°4 avec correction - Math - Bac Technique (2025-2026) - Slimen Lazher",
+      "notions": "Exponentielle, limites, dérivées, inflexion, tangente, aires, probabilités conditionnelles, tirages sans remise, intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11358292252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358292252/11358292252.pdf?t=1798872827",
+      "source_sha256": "05c97d8558e32b0f3bbcadac4999d03de6723337a70bbb7960bf0b3992eaaf62",
+      "correction_partielle": false,
+      "titre": "Série de révision N°5 avec correction - Math - Bac Technique (2025-2026) - Slimen Lazher",
+      "notions": "Équations complexes, trigonométrie, produits vectoriels, plans et sphères, logarithme, fonction réciproque et aires.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
     }
   ]
