@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:14:26.409Z",
-  "total": 1938,
+  "date": "2027-01-02T07:24:17.253Z",
+  "total": 1956,
   "documents": [
     {
       "id": "3388511552",
@@ -19658,6 +19658,186 @@
       "titre": "Série de révision avec correction et errata - Statistiques - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
       "notions": "Nuages, covariance, corrélation, régression affine, ajustements inverse et exponentiel, prévisions et erreur",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "10574291652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574291652/10574291652.pdf?t=1798874222",
+      "source_sha256": "d4888783b28294c8f30e19cbeae21ef633689daa62d9f314409179249f65c8c6",
+      "correction_partielle": true,
+      "titre": "Série d’exercices Séance 1 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Bijections, réciproques, dérivabilité, suites, similitudes directes et indirectes, orthocentre et cercles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574473752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574473752/10574473752.pdf?t=1798874229",
+      "source_sha256": "edef517342f1678a6d4ad8cba1d59d720676a0b2916cd7c9cdc7de3b4c12f2cc",
+      "correction_partielle": false,
+      "titre": "Série d’exercices Séance 3 corrigée - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Intégrales, suites intégrales, bornes variables, aires, paraboles, hyperboles, ellipses et similitudes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574293452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574293452/10574293452.pdf?t=1798874235",
+      "source_sha256": "89310c24b75ead537a5acbf9e7796eb01488a6cccbfc3c86ba2a86bc68389a35",
+      "correction_partielle": true,
+      "titre": "Série d’exercices Séance 4 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Coniques, foyers, directrices, tangentes, aire, volume de révolution, convergence et sommes intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9661428852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661428852/9661428852.pdf?t=1798874308",
+      "source_sha256": "c95fe33e55c26696c7d20d361c1354eafd5a356bd8e192aeddf22f241feebab5",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°2 avec correction partielle - Nombres complexes - Bac Mathématiques (2015-2016) - Khammour Khalil",
+      "notions": "Nombres complexes, calcul algébrique, exponentielle, arguments, lieux géométriques, transformations, cercle et inversion.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "11358292352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358292352/11358292352.pdf?t=1798874328",
+      "source_sha256": "dbba780dd18d32604282cc82c93798ecd14ade338afcfc4238be7dcc0a3701e7",
+      "correction_partielle": true,
+      "titre": "Série de révision N°6 avec correction partielle - Math - Bac Technique (2025-2026) - Slimen Lazher",
+      "notions": "Logarithme, dérivation, intégrales, aire, suites récurrentes, produits vectoriels, plans et distances dans l’espace.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9623488152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9623488152/9623488152.pdf?t=1798874354",
+      "source_sha256": "ef96004505de015a422d76cb85fd4dd465c05f8036a0104c72f20c85a3596bee",
+      "correction_partielle": false,
+      "titre": "Série n°1 - Logarithme avec correction et errata - Math - Bac Sciences expérimentales (2014-2015) - Belhaj Salah",
+      "notions": "Limites, logarithmes, fonctions réciproques, variations, primitives, suites et asymptotes obliques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9813078452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9813078452/9813078452.pdf?t=1798874426",
+      "source_sha256": "2b576c8e06b2ed0eb08f03b0a6e546337b7d06ae1f4200238b3b0b3aeccdc6c5",
+      "correction_partielle": false,
+      "titre": "Série - Complexes et fonctions avec correction - Math - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Nombres complexes, équations du second degré, continuité, limites, variations, zéros, signe et images d’intervalles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9813078352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9813078352/9813078352.pdf?t=1798874458",
+      "source_sha256": "f4e5e9ea17bd1b2ee8235175206f21b76d65e8180ed2e63ba817b9d3dedd891c",
+      "correction_partielle": false,
+      "titre": "Série - Suites et complexes avec correction et errata - Math - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Suites, fonctions contractantes, équations et géométrie complexes, forme exponentielle, récurrence et sommes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9813078252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9813078252/9813078252.pdf?t=1798874475",
+      "source_sha256": "122e4ff13c8b4ff6ea6655f0488ec6c7a3b63e8f0c997beaa26d44f139349b94",
+      "correction_partielle": false,
+      "titre": "Série - Suites et lecture graphique avec correction - Math - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Suites récurrentes, convergence, dérivabilité, variations, symétrie de courbes et lecture graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9813078552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9813078552/9813078552.pdf?t=1798874493",
+      "source_sha256": "127a14723f787f40044be876aa549c17c970975886e5142b95046adc93c1f7bb",
+      "correction_partielle": false,
+      "titre": "Série - Suites et géométrie espace avec correction et errata - Math - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Suites, fonctions, géométrie dans l’espace, récurrence, variations, limites, produit vectoriel, distances et volumes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9789360052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9789360052/9789360052.pdf?t=1798874508",
+      "source_sha256": "22e9d3691e238f593b7f91a6cb7f841cc0f8dc6d1dfb35c79e571b65f359ff31",
+      "correction_partielle": false,
+      "titre": "Série de révision : nombres complexes (3) avec correction - Math - Bac Sciences exp (2016-2017) - Med Migha",
+      "notions": "Affixes, symétries, translations, modules, arguments, cercle unité, rapports de distances et application complexe.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9788950952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9788950952/9788950952.pdf?t=1798874517",
+      "source_sha256": "1021f96d3bab89b3409241dc7cc94cb82599c4e0403b6cdc1d07404222ae38f2",
+      "correction_partielle": true,
+      "titre": "Série de révision : nombres complexes avec correction partielle - Math - Bac Sciences exp (2016-2017) - Med Migha",
+      "notions": "Formes trigonométriques et exponentielles, modules, arguments, angles orientés, transformations et géométrie du plan complexe.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469596352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469596352/10469596352.pdf?t=1798874525",
+      "source_sha256": "1e78ffe6bd3682bad3ca6ef3715e965d71a76534cc9ad82eb4213594da5e59f3",
+      "correction_partielle": true,
+      "titre": "Série de révision : dérivabilité avec correction partielle - Math - Bac Sciences exp (2017-2018) - Med Migha",
+      "notions": "Dérivabilité, limites, tangentes et demi-tangentes, composées, tableaux de variations, fonctions rationnelles et racines.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9787781752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9787781752/9787781752.pdf?t=1798874566",
+      "source_sha256": "b1ba1ace57f91e4faf5b8928e3f0d10e98ca164452d34d31686c69dd52579114",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Math - Nombres complexes - Bac Sciences expérimentales (2016-2017) - Med Migha",
+      "notions": "Formes algébrique, trigonométrique et exponentielle, modules, arguments, conjugués, puissances, racines et équations complexes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9787781452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9787781452/9787781452.pdf?t=1798874576",
+      "source_sha256": "859e8912c6839a76b18394b115dc7b4cb2cd01317ae9166a482a4fa0242edb4b",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Math - Dérivabilité - Bac Sciences expérimentales (2016-2017) - Med Migha",
+      "notions": "Limites, dérivées aux bornes, demi-tangentes, composition, variations, fonctions racines et trigonométrie.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9789359352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9789359352/9789359352.pdf?t=1798874593",
+      "source_sha256": "ddab8cc5862b6c193f54824849ec3fb1ac4ded4ff5ee061419a9619572a921cb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Math - Géométrie dans l’espace - Bac Sciences expérimentales (2016-2017) - Med Migha",
+      "notions": "Repères orthonormés, orthogonalité, équations de plans et de droites, distances, aires et volumes dans l’espace.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9869642952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9869642952/9869642952.pdf?t=1798874610",
+      "source_sha256": "86cb22c9f2e79dfcf05cb48bcd5876549ce51f6406e0de1367c7db03f773d6c1",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Math - Logarithme, espace et intégrales - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Logarithme, dérivées, asymptotes, aires, géométrie dans l’espace, sphères, plans et intégrales à borne variable.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469596752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469596752/10469596752.pdf?t=1798874626",
+      "source_sha256": "2b84d653fdbba8228be84c5a9dfede1ee939f6024cc1d7987859ad3feded54ca",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Dérivabilité - Bac Sciences expérimentales (2017-2018) - Med Migha",
+      "notions": "Domaines de dérivabilité, fonctions composées, quotients, tableaux de variations, tangentes, point fixe et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
