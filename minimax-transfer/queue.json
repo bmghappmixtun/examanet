@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:47:46.430Z",
-  "total": 2019,
+  "date": "2027-01-02T07:50:48.205Z",
+  "total": 2028,
   "documents": [
     {
       "id": "3388511552",
@@ -20468,6 +20468,96 @@
       "titre": "Devoir de contrôle n°1 avec correction et errata - Math - Bac Sciences expérimentales (2017-2018) - Fatnassi Bechir",
       "notions": "Lecture graphique, fonctions composées et réciproques, limites, dérivabilité, complexes et accroissements finis.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11301736152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301736152/11301736152.pdf?t=1798876095",
+      "source_sha256": "31195f73286aca29fbcd25ecdb815825401e2b183ea679f6f4a87254b76896ae",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°1 avec correction partielle - Math - Bac Sciences exp (2024-2025) - Bouzouraa Anis et Beynaoui Naceur",
+      "notions": "Nombres complexes, racines quatrièmes, espace, fonction réciproque, inégalités des accroissements finis et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11329991952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329991952/11329991952.pdf?t=1798876102",
+      "source_sha256": "da01b6eaf595639b98273093e90000c2947929a00e69f05cd09a4ee3ef51bd77",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°1 avec correction - Math - Bac Sciences exp (2025-2026) - Chokri Ouerghi",
+      "notions": "Nombres complexes, équations, sphère et plan, losange, lecture graphique et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11278119452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11278119452/11278119452.pdf?t=1798876146",
+      "source_sha256": "5409dea33bba813840c129f568984c4e806300c58c7ec55e14a826577336800c",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°2 avec correction - Math - Bac Sciences exp (2022-2023) - Douma Ali",
+      "notions": "Probabilités conditionnelles et binomiales, intégrales, volumes, logarithme, réciproque et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11278119552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11278119552/11278119552.pdf?t=1798876152",
+      "source_sha256": "d2f2b57884285ff6df5a1456fd664f03b9a3581e393d489e7366afbbad2c621e",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°2 avec correction - Math - Bac Sciences exp (2023-2024) - Gari H. et Douma A.",
+      "notions": "Volumes de révolution, géométrie de l’espace, sphère, loi binomiale, fonction logarithmique et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9572543352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572543352/9572543352.pdf?t=1798876160",
+      "source_sha256": "14cd9e9534abd4f8ab19638061fab534cc95a903e6f4df23ccb815b3b2ac0b47",
+      "correction_partielle": true,
+      "titre": "Révision n°5 avec correction partielle - Bac Sciences expérimentales (2010-2011) - Jelil Ben Mohamed",
+      "notions": "Équations différentielles, exponentielles, limites, dérivation, tangentes, asymptotes, intégrale et probabilités conditionnelles.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9626680752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9626680752/9626680752.pdf?t=1798876208",
+      "source_sha256": "aa8e05c6a56dc9083051beb9512d02638f7e5d788f294a00966f8d3100df946f",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Mathématiques (2014-2015) - Moêz Saidani",
+      "notions": "Arithmétique, fonction logarithmique, intégrales, suites, régressions, probabilités et loi exponentielle.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9754908852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9754908852/9754908852.pdf?t=1798876215",
+      "source_sha256": "4317226ed178a9b49f8eba7a0a5d2cfa45f0d83f3fe31ab636e9a931b3b8bb0f",
+      "correction_partielle": false,
+      "titre": "Bac blanc corrigé - Math - Bac Mathématiques (2015-2016) - Afli Ahmed",
+      "notions": "Limites, statistique, ajustements affine et exponentiel, arithmétique, probabilités et équations différentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9754909152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9754909152/9754909152.pdf?t=1798876221",
+      "source_sha256": "ac80998696ccdc392c55b212db8a51fd2f9914fb2da5279269e9805b798d457f",
+      "correction_partielle": false,
+      "titre": "Devoir final corrigé - Math - Bac Mathématiques (2015-2016) - Salhi Noureddine",
+      "notions": "Géométrie dans l’espace, arithmétique, probabilités, loi exponentielle, réciproque, intégrales, aire et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9756676352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9756676352/9756676352.pdf?t=1798876228",
+      "source_sha256": "b8ed0db83bdfcb2da3c80e358a8b2fb296179629babc113ec34a89246a8b785c",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°3 corrigé - Math - Bac Mathématiques (2015-2016) - Bahloul Ridha",
+      "notions": "Géométrie de l’espace, fonctions réciproques, volume, suites intégrales, régression, arithmétique et probabilités.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
     }
   ]
 }
