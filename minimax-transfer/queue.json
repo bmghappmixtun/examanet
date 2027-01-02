@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:59:46.648Z",
-  "total": 2053,
+  "date": "2027-01-02T08:01:44.053Z",
+  "total": 2059,
   "documents": [
     {
       "id": "3388511552",
@@ -20808,6 +20808,66 @@
       "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Sciences expérimentales (2025-2026) - Ouerghi Chokri",
       "notions": "Régression, probabilités, loi exponentielle, équations différentielles, fonctions réciproques, intégrales, suites",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11100009552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11100009552/11100009552.pdf?t=1798876825",
+      "source_sha256": "031cf879b37e213f259cb91a94e01816077add50c135506faf4571723d9e0a6e",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Primitives et intégrales - Bac Mathématiques (2020-2021) - Lotfi Amri",
+      "notions": "Primitives, intégration par parties, réciproques, intégrales, suites, fonctions intégrales et aire d’un demi-cercle.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11100009252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11100009252/11100009252.pdf?t=1798876833",
+      "source_sha256": "9f09408c5b9a375b9afcd6858385118de741647ea47ca89c1bf3ec9b0e9a6efa",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Logarithme népérien - Bac Mathématiques (2020-2021) - Lotfi Amri",
+      "notions": "Logarithme népérien, limites, dérivées, variations, intégrales, suites, sommes de Riemann, produits et fonctions par morceaux.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11084886952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11084886952/11084886952.pdf?t=1798876842",
+      "source_sha256": "31a41deaf01a7aea3238197a19fcff92a8e9a735c98cd9a886e4a2a637968f68",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Limites et dérivabilité - Bac Mathématiques (2020-2021) - Lotfi Amri",
+      "notions": "Limites, continuité, dérivabilité, réciproques, tangentes, variations, suites récurrentes et sommes encadrées.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11100009152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11100009152/11100009152.pdf?t=1798876849",
+      "source_sha256": "d1e3ebcfd6d46101d618490f9d9d825de3336ba27d7e757e870cb4cceef4f22a",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Isométries - Bac Mathématiques (2020-2021) - Lotfi Amri",
+      "notions": "Déplacements, antidéplacements, rotations, réflexions, symétries glissées, nombres complexes et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11358292652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358292652/11358292652.pdf?t=1798876872",
+      "source_sha256": "2e093ca08b09af687b8017466236c3b3a8fb8ed20655ac524455bb5fba320ba3",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle et errata - Limites et continuité - Bac Mathématiques (2025-2026) - Arayssi Mohamed Ali",
+      "notions": "Limites, continuité, dérivées, asymptotes, variations, théorème des valeurs intermédiaires, suites et points fixes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11358292752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358292752/11358292752.pdf?t=1798876879",
+      "source_sha256": "b92824f4a7edabcbfb1a69837dbb149c242123912db859a1821fa4a91282a19d",
+      "correction_partielle": false,
+      "titre": "Deuxième série avec correction - Continuité et limites - Bac Mathématiques (2025-2026) - Arayssi Mohamed Ali",
+      "notions": "Continuité par morceaux, limites, gendarmes, TVI, asymptotes, composition, partie entière.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
     }
   ]
 }
