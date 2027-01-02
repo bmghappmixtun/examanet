@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:41:30.339Z",
-  "total": 2132,
+  "date": "2027-01-02T08:43:10.645Z",
+  "total": 2136,
   "documents": [
     {
       "id": "3388511552",
@@ -21597,6 +21597,46 @@
       "correction_partielle": false,
       "titre": "Série de révision avec correction - Dérivation - Bac Mathématiques (2015-2016) - Chaouki Bouzouraa",
       "notions": "Dérivation, produit, quotient, racines, variations, extrema, lecture graphique, tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9666216952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9666216952/9666216952.pdf?t=1798879319",
+      "source_sha256": "bf985fd3766f3b6a1106a5c8f91b7524f8d8b4e3f5d47756996ab9440068cef3",
+      "correction_partielle": true,
+      "titre": "Série n°12 avec corrigé enseignant partiel - Arithmétique - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "PGCD, PPCM, divisibilité, petit théorème de Fermat, congruences, équations diophantiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9666221052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9666221052/9666221052.pdf?t=1798879338",
+      "source_sha256": "b3097e97fcceaa9414a0014acb34b3e67b4ff2f07e09e9dd401b1fc858e482ec",
+      "correction_partielle": true,
+      "titre": "Série n°14 avec corrigé enseignant partiel - Arithmétique - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "PGCD, Bézout, Gauss, congruences, équations diophantiennes, nombres premiers, arithmétique et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9669087952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9669087952/9669087952.pdf?t=1798879349",
+      "source_sha256": "72bb16448edb71c4b2840256619bf7206d9c4e8280cfcd985aa618ee798c4c91",
+      "correction_partielle": true,
+      "titre": "Série n°6 avec corrigé enseignant et complément - Similitudes et complexes - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Similitudes directes et indirectes, écriture complexe, axes, centres, homothéties et géométrie plane.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9666218652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9666218652/9666218652.pdf?t=1798879364",
+      "source_sha256": "b8704a9c47a782d3a2bb274c7d4f1754a16e85b87a84b32721491fce56a4ba17",
+      "correction_partielle": true,
+      "titre": "Série n°8 avec corrigé enseignant partiel - Similitudes - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Similitudes directes, indirectes, complexes, rotations, homothéties, transformations, suites géométriques.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
     }
   ]
