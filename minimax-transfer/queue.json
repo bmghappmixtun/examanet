@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:40:56.795Z",
-  "total": 2001,
+  "date": "2027-01-02T07:45:06.766Z",
+  "total": 2014,
   "documents": [
     {
       "id": "3388511552",
@@ -20288,6 +20288,136 @@
       "titre": "Série corrigée avec errata ciblés - Calcul intégral - Bac Toutes Sections (2014-2015) - Amine Touati",
       "notions": "Primitives, intégrales, aires, encadrements, suites, centre de gravité ; errata ciblés et repères de programme.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "11301846252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301846252/11301846252.pdf?t=1798875736",
+      "source_sha256": "0f8b5036d76a17a004bfdb8d56b5139a5a09425d881580e87898aabc95f7844a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°9 corrigée - Coniques, similitudes et intégrales - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Parabole, ellipse, foyers, directrices, similitudes, symétrie glissante, exponentielle, logarithme, dérivées et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301846352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301846352/11301846352.pdf?t=1798875742",
+      "source_sha256": "8d1fac107e74541eddbb0926f41186d9c26b390638969605cafd6f68efb466d4",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°10 corrigée - Arithmétique - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Congruences, systèmes de congruences, divisibilité, équations diophantiennes, récurrence et derniers chiffres d’une suite.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301846752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301846752/11301846752.pdf?t=1798875748",
+      "source_sha256": "757e37724e4f12a2aa29bf4aff74ab126edcd059d55ae065c4a2111dd494cbe1",
+      "correction_partielle": false,
+      "titre": "Série N°2 avec correction - Géométrie dans l’espace - Bac Mathématiques (2018-2019) - Fehri Bechir",
+      "notions": "Produit vectoriel, plans, coplanarité, volume, distances, projections orthogonales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301847052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301847052/11301847052.pdf?t=1798875755",
+      "source_sha256": "11ae650dd1aca60a0952300b79fde5e1aef60552369e3cfe3b631e042a1405dd",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Logarithme et exponentielle - Bac Mathématiques (2018-2019) - Béchir Fehri",
+      "notions": "Logarithmes, exponentielles, dérivation, asymptotes, fonctions réciproques, points fixes, suites, intégration et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301846652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301846652/11301846652.pdf?t=1798875777",
+      "source_sha256": "281e4a2e2d78cfe19d57be560384a2972a49ae6c1272b87b7c04a3f144b520ee",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°1 avec correction partielle - Étude de fonctions - Bac Toutes Sections (2018-2019) - Bechir Fehri",
+      "notions": "Dérivabilité, limites, variations, centres de symétrie, tangentes, asymptotes, bijections et réciproques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301846852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301846852/11301846852.pdf?t=1798875783",
+      "source_sha256": "811c81e72276daff771ed3ef88cf95a7ca1c69989bb66c685c1a413245a296f1",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°3 avec correction et errata - Fonction réciproque - Bac Toutes Sections (2018-2019) - Bechir Fehri",
+      "notions": "Bijections, fonctions trigonométriques, dérivabilité, demi-tangentes, réciproques, variations",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301847852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301847852/11301847852.pdf?t=1798875789",
+      "source_sha256": "5e85eed9daf1e849694a01d21958223397770f694fa8481c39c67fa0511126ff",
+      "correction_partielle": false,
+      "titre": "Série de révision N°4 avec correction et errata - Nombres complexes - Bac Toutes Sections (2019-2020) - Fehri Bechir",
+      "notions": "Nombres complexes, formes exponentielles, racines, triangles, cercles et lieux géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301847952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301847952/11301847952.pdf?t=1798875825",
+      "source_sha256": "e8e6ff0d5c28f55c8c0fc0e0f4ea3b325a16060a40fe8230d06f0849b1343f16",
+      "correction_partielle": false,
+      "titre": "Série N°9 avec correction et errata - Dérivabilité et suites - Bac Toutes Sections (2019-2020) - Fehri Béchir",
+      "notions": "Dérivabilité, continuité, asymptotes, demi-tangentes, variations, suites récurrentes, point fixe, accroissements finis",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301848052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301848052/11301848052.pdf?t=1798875832",
+      "source_sha256": "5e490acce8657630d6e21d9fd179e687d302ce3f27f3866a5820c953fd105809",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Fonctions réciproques - Bac Mathématiques et Sciences expérimentales (2019-2020) - Fehri Bechir",
+      "notions": "Fonctions réciproques, dérivation, bijections, symétrie graphique, points fixes, accroissements finis, suites contractantes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301847152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301847152/11301847152.pdf?t=1798875848",
+      "source_sha256": "280ce949f03d23ae191a0cf5ceb5406cfc73ef5a8454ed1a315011f8701ad0cd",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes et exponentielles - Bac Mathématiques (2018-2019) - Béchir Fehri",
+      "notions": "Logarithmes, exponentielles, fonctions réciproques, dérivation, asymptotes, suites, intégration et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301848352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301848352/11301848352.pdf?t=1798875855",
+      "source_sha256": "c42b6bd77ad0e9a88fa58704fd8a6840eb8d67be2e33b61ff26435e14b78e0fe",
+      "correction_partielle": true,
+      "titre": "Série de révision 1 avec correction partielle - Math - Bac Mathématiques (2019-2020) - Béchir Fehri",
+      "notions": "Fonctions, logarithme, exponentielle, réciproques, intégrales, volumes, équations différentielles, complexes, espace, probabilités, suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301848452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301848452/11301848452.pdf?t=1798875863",
+      "source_sha256": "81ce86d167beb626b2f84257576cfac7776bda8b78a76c1a71df69b80dd2aa59",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Mathématiques - Bac (2019-2020) - Fehri Béchir",
+      "notions": "Probabilités, loi exponentielle, nombres complexes, équation différentielle, intégrales, ajustement exponentiel et statistiques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301848552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301848552/11301848552.pdf?t=1798875871",
+      "source_sha256": "b15e22621d07b4b52cc7f2f44fd3946aa80a607e7a3faf26939bd85f5888d8bc",
+      "correction_partielle": false,
+      "titre": "Série N°3 avec correction - Révision mathématiques - Bac (2019-2020) - Fehri Béchir",
+      "notions": "Nombres complexes, fonctions réciproques, équations différentielles, intégrales, géométrie de l’espace, sphère et probabilités",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
     }
   ]
 }
