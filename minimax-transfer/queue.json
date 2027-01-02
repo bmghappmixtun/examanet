@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:55:49.267Z",
-  "total": 2043,
+  "date": "2027-01-02T07:57:32.768Z",
+  "total": 2047,
   "documents": [
     {
       "id": "3388511552",
@@ -20708,6 +20708,46 @@
       "titre": "Devoir de synthèse n°1 avec correction partielle - Math - Bac Sciences expérimentales (2023-2024) - Douma Ali",
       "notions": "Lecture graphique, convexité, point fixe, suites récurrentes, nombres complexes, produit vectoriel et réciproques.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11295596552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11295596552/11295596552.pdf?t=1798876578",
+      "source_sha256": "552ffc100826187911018422e708e0781a4696d862e556dec625c9eb7bf44cd4",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction et errata - Math - Bac Sciences expérimentales (2023-2024) - Béjaoui Ali",
+      "notions": "Lecture graphique, limites, continuité, variations, suites récurrentes, nombres complexes et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11329422952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329422952/11329422952.pdf?t=1798876584",
+      "source_sha256": "2c3dd104ccab717cdc9d9ba1697f970f5f95ae512275d88defefeb9b6fa412b3",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences expérimentales (2024-2025) - Douma Ali",
+      "notions": "Nombres complexes, suites récurrentes, équations polynomiales, géométrie, limites, continuité et dérivation.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11329991652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329991652/11329991652.pdf?t=1798876591",
+      "source_sha256": "3ac6b873e6fb0b01c47e38432b1b13ac6cafd8454a8a0e8a3bca56a7e3aaaf64",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction et errata - Math - Bac Sciences expérimentales (2025-2026) - Douma Ali",
+      "notions": "Nombres complexes, limites, continuité, étude du signe, suites récurrentes, géométriques et sommes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11344313152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11344313152/11344313152.pdf?t=1798876598",
+      "source_sha256": "81edb75b9efe6127394f56e7a02c60e1ee8a3c319301f37ab117d91a5187a26c",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences expérimentales (2025-2026) - Ouerghi Chokri",
+      "notions": "Nombres complexes, géométrie du plan, trigonométrie, continuité, limites, image et valeurs intermédiaires.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
