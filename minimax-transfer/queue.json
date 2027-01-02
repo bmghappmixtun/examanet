@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T10:12:32.770Z",
-  "total": 2315,
+  "date": "2027-01-02T10:15:00.634Z",
+  "total": 2318,
   "documents": [
     {
       "id": "3388511552",
@@ -23427,6 +23427,36 @@
       "correction_partielle": true,
       "titre": "Série corrigée de révision concours avec errata ciblés - Probabilités - Bac Sciences expérimentales (2014-2015) - Amine Touati",
       "notions": "Probabilités conditionnelles, combinatoire, lois binomiale et exponentielle ; corrigé enseignant et errata ciblés non exhaustifs.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6512122052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6512122052/6512122052.pdf?t=1798884789",
+      "source_sha256": "b01497588f11e1077fd9ab2a6b86a02c1e89b7ba3b4fe8ce807f1ad9278d01ea",
+      "correction_partielle": true,
+      "titre": "Série de révision - Corrigé enseignant séparé et errata ciblés - Bac Sciences techniques (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, domaine, asymptotes obliques, dérivation, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6512122452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6512122452/6512122452.pdf?t=1798884799",
+      "source_sha256": "476253bfcf49fd8aceccab6403071a6cd6207fe70f92f942fae6f8b34a1c1248",
+      "correction_partielle": true,
+      "titre": "Série de révision - Sujet et corrigé enseignant avec errata ciblés - Bac Sciences techniques (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, domaine, asymptotes obliques, dérivation, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6441282052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6441282052/6441282052.pdf?t=1798884814",
+      "source_sha256": "7d3b77e0d365426cfc0b94c741724f7c6d872d745e8ee12b2ac8a0aefa81a236",
+      "correction_partielle": true,
+      "titre": "Série 18 avec correction partielle - Probabilités - Bac Sciences expérimentales (2012-2013) - Ahmed Afli",
+      "notions": "Probabilités conditionnelles, arbres, loi binomiale, espérance, variance, fonction de répartition",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
