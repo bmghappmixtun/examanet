@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T10:06:05.347Z",
-  "total": 2305,
+  "date": "2027-01-02T10:12:32.770Z",
+  "total": 2315,
   "documents": [
     {
       "id": "3388511552",
@@ -23328,6 +23328,106 @@
       "titre": "Série n°10 avec correction - Bac Sciences exp (2017-2018) - Salah Hannachi",
       "notions": "Géométrie de l’espace, sphères, études de fonctions, réciproques, primitives et intégrales.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "3712495552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3712495552/3712495552.pdf?t=1798884493",
+      "source_sha256": "01267a435f6b3b05eeca440815ce578d3c9485daa1618819386e2c1603035591",
+      "correction_partielle": true,
+      "titre": "Série n°10 avec correction partielle - Espace et fonctions réciproques - Bac Sciences expérimentales (2010-2011) - Ahmed Afli",
+      "notions": "Produit vectoriel, plans, projections, distances, fonctions réciproques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3746633152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3746633152/3746633152.pdf?t=1798884502",
+      "source_sha256": "924daed3f63fea10d7a576a183eb0844d9cb1a5235be43cb9b1adfd782533c45",
+      "correction_partielle": true,
+      "titre": "Série n°2 avec correction partielle - Fonctions, intégrales et suites - Bac Sciences expérimentales (2011-2012) - Abderrazek Mhamdi",
+      "notions": "Logarithmes, exponentielles, fonctions réciproques, intégrales, suites, volumes de révolution",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3570857852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3570857852/3570857852.pdf?t=1798884510",
+      "source_sha256": "8a9bb9a0bb9b905c7223866bbbaee3ad5f4b1510822cd17d07e338a50e9315ae",
+      "correction_partielle": true,
+      "titre": "Série n°1 avec correction partielle - Nombres complexes - Bac Sciences expérimentales (2009-2010) - Mohamed Bellassoued",
+      "notions": "Nombres complexes, trigonométrie, équations, rotations, géométrie du plan, lieux géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3673281952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3673281952/3673281952.pdf?t=1798884520",
+      "source_sha256": "2809f95c19f4c9468525680efaf42bfb1244f16c0a6710798b622e0133b8b934",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Nombres complexes - Bac Sciences expérimentales (2011-2012) - Mohamed Bellassoued",
+      "notions": "Formes complexes, équations, racines, trigonométrie, lieux et constructions géométriques",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3634254052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634254052/3634254052.pdf?t=1798884530",
+      "source_sha256": "3879ed6482b7afcf3bfe01a0fbcc2d955dfb2db1c606ea1e9e5c32eecc1b3867",
+      "correction_partielle": true,
+      "titre": "Fonction logarithme népérien avec correction partielle - Bac Sciences expérimentales (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Limites, logarithmes, parité, primitives, intégrales, fonctions réciproques, études de fonctions et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3634254252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634254252/3634254252.pdf?t=1798884539",
+      "source_sha256": "b18ad9a3ac30e5d6509c96d6464716ccecae077ac8a678c289ebc125d7f82286",
+      "correction_partielle": true,
+      "titre": "Fonctions réciproques avec correction partielle - Bac Sciences expérimentales (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Bijections, fonctions réciproques, variations, dérivées, fonctions trigonométriques et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9616379652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616379652/9616379652.pdf?t=1798884549",
+      "source_sha256": "d3ac508f9babc5f98c99d3533be1305f5025d180aa68bbbcaebf8c5dbdf2f0ed",
+      "correction_partielle": true,
+      "titre": "Série corrigée de révision concours avec errata ciblés - Calcul intégral - Bac Sciences expérimentales (2014-2015) - Amine Touati",
+      "notions": "Primitives, intégrales, aires, volumes, équations différentielles ; corrigé enseignant et errata ciblés non exhaustifs.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9616381952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616381952/9616381952.pdf?t=1798884558",
+      "source_sha256": "a1bd19b47caa165bd13728e8473bee03e090dfdcb24c4157427090b5f8c7a022",
+      "correction_partielle": true,
+      "titre": "Série corrigée de révision concours avec errata ciblés - Fonction exponentielle - Bac Sciences expérimentales (2014-2015) - Amine Touati",
+      "notions": "Exponentielles, domaines, variations, asymptotes, intégrales, équations différentielles ; corrigé enseignant et errata ciblés.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9616383252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616383252/9616383252.pdf?t=1798884692",
+      "source_sha256": "f2bf51d6426cbfc1bb6d62cdd9788148d9bc14ffeeb23aa93d23ef1cd7aaa693",
+      "correction_partielle": true,
+      "titre": "Série corrigée de révision concours avec errata ciblés - Fonctions logarithmes - Bac Sciences expérimentales (2014-2015) - Amine Touati",
+      "notions": "Logarithmes, domaines, dérivées, équations et primitives ; corrigé enseignant et errata ciblés non exhaustifs.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9616383652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616383652/9616383652.pdf?t=1798884704",
+      "source_sha256": "5a883d5066f80a265c0742611e63c7fb33344e2de9274932c581a134e075d512",
+      "correction_partielle": true,
+      "titre": "Série corrigée de révision concours avec errata ciblés - Probabilités - Bac Sciences expérimentales (2014-2015) - Amine Touati",
+      "notions": "Probabilités conditionnelles, combinatoire, lois binomiale et exponentielle ; corrigé enseignant et errata ciblés non exhaustifs.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
