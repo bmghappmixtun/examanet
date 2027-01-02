@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:23:34.650Z",
-  "total": 2100,
+  "date": "2027-01-02T08:24:56.459Z",
+  "total": 2104,
   "documents": [
     {
       "id": "3388511552",
@@ -21278,6 +21278,46 @@
       "titre": "Série de révision avec correction partielle et errata - Nombres complexes (série n°2) - Bac Sciences expérimentales (2018-2019) - Mersani Imed",
       "notions": "Formes exponentielles, arguments, carrés, rectangles, triangles, alignement, médiatrices et lieux géométriques.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10589068752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589068752/10589068752.pdf?t=1798878253",
+      "source_sha256": "8e37612b2536fc26dedecb3f9957c76dd484d6c959ff8ea96ff1b9b55d5434c6",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Exponentielle et logarithme - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Exponentielle et logarithme, dérivation, réciproque, aires, point fixe et suites d’intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589068852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589068852/10589068852.pdf?t=1798878260",
+      "source_sha256": "95e06c0814ae7d309d208c2d8ad856f1ff8e0a50ce6b2bc0b3ba9806d0399157",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Lois continues - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Lois exponentielle, uniforme et binomiale, fonction de répartition, sans mémoire et conditionnement.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589069652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589069652/10589069652.pdf?t=1798878268",
+      "source_sha256": "c3ed4e855acfa6c2cd4d567ac4fadb52da8382e10b3c59d6b909632b1d47fd33",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Intégrales et géométrie dans l’espace - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Intégrales, réciproques, QCM, géométrie dans l’espace, plans et sphères, suites et inégalités.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589069052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589069052/10589069052.pdf?t=1798878276",
+      "source_sha256": "544b549c35c87f2b72db2639a25c19dced81fd297379ffae1350834ff9c4dbaa",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Probabilités et variables aléatoires discrètes - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Dénombrement, probabilités conditionnelles, loi binomiale, espérance, fonction de répartition et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
