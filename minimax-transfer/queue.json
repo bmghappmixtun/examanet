@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:00:36.441Z",
-  "total": 2176,
+  "date": "2027-01-02T09:07:02.971Z",
+  "total": 2188,
   "documents": [
     {
       "id": "3388511552",
@@ -22038,6 +22038,126 @@
       "titre": "Série avec correction partielle - Intégrales - Bac Sciences exp (2013-2014) - Khalil Khammour",
       "notions": "Primitives, intégrales, aires, suites d’intégrales, réciproques, lectures graphiques et variations.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3557918152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3557918152/3557918152.pdf?t=1798880645",
+      "source_sha256": "800e811d255fdc844e9baa022a6569284ede6ded622b9c282046a9e2bb976428",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°1 avec corrigé enseignant et complément ciblé - Bac Sciences (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Complexes, probabilités conditionnelles, géométrie dans l’espace, exponentielle et étude graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3557918352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3557918352/3557918352.pdf?t=1798880652",
+      "source_sha256": "757e4c52b86355d6b319fa74e9c8a8c25c76cbe0a0179e2d235698c4e85b6afd",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°3 avec corrigé enseignant et complément ciblé - Bac Sciences (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Probabilités, loi exponentielle, géométrie dans l’espace, suites, équations différentielles et exponentielle.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9618329952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9618329952/9618329952.pdf?t=1798880665",
+      "source_sha256": "f3e1632af04570a1f2b1a6e30477e5116b18e3dde558e7fd2f8ec3b3b6765dbd",
+      "correction_partielle": true,
+      "titre": "Série de révision n°5 avec corrigé enseignant et complément ciblé - Bac (2014-2015) - Amine Touati",
+      "notions": "Probabilités, tirages, exponentielle, suites récurrentes, intégrales, aires et volumes de révolution.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "11055976752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11055976752/11055976752.pdf?t=1798880677",
+      "source_sha256": "0ccfce844cdb31f3564bfe15eadbae60b407eb0a25c7541cc8b47d08f7ee3a8b",
+      "correction_partielle": true,
+      "titre": "Série n°2 avec correction partielle — Nombres complexes - Math - Bac Sciences exp (2020-2021) - Béchir Fehri",
+      "notions": "Nombres complexes, modules, arguments, équations, lieux et géométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10574495652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574495652/10574495652.pdf?t=1798880720",
+      "source_sha256": "578c1adc79d9a931ba61db290e0d486ee1735754fc2e979e56fef7faf78bfbf5",
+      "correction_partielle": false,
+      "titre": "Fonction logarithme népérien et géométrie dans l’espace — Séance 4 avec correction - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Logarithme, suites intégrales, variations, tangentes, limites, volumes de révolution, sphères et droites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574499152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574499152/10574499152.pdf?t=1798880726",
+      "source_sha256": "d56cb0a9fe8e620d7f3c1b1e68665be7fa22d15ea93ef82b22e06ed1ed11f78b",
+      "correction_partielle": false,
+      "titre": "Fonction exponentielle et logarithme népérien — Séance 2 avec correction - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Exponentielle, logarithme, variations, réciproque, intégrales et suites réelles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574499652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574499652/10574499652.pdf?t=1798880733",
+      "source_sha256": "a3eb3f439064a8c22f50880a1c8a50152ff678af32e9cd272b5e55aa4347ff87",
+      "correction_partielle": false,
+      "titre": "Fonctions exponentielles — Séance 1 avec correction - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Exponentielle, limites, dérivation, intégrales, fonctions réciproques, lecture graphique et symétrie.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574500052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574500052/10574500052.pdf?t=1798880740",
+      "source_sha256": "4d3dfc4cd35b21b88322922ce361b1d02e05fc5848232f4a271a8f420ea1dc37",
+      "correction_partielle": false,
+      "titre": "Intégrales, logarithme et géométrie dans l’espace — Séance 3 avec correction - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Plans, sphères, intégrales, logarithme, limites, suites intégrales et variations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574501052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574501052/10574501052.pdf?t=1798880692",
+      "source_sha256": "c038a9937ceaaef96b31482621e8e21e905f25844329ac3aab10e6a80438367a",
+      "correction_partielle": true,
+      "titre": "Les intégrales — Séance 1 avec correction partielle - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Intégrales, primitives, aires, réciproque, suites intégrales et intégration par parties.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574503252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574503252/10574503252.pdf?t=1798880699",
+      "source_sha256": "d5a1dc69ab4f28ba7c635958e5083a8da09ea8bc2b7d61200b317c959b31fea5",
+      "correction_partielle": false,
+      "titre": "Équations différentielles — Séance 4 avec correction - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Équations différentielles du premier et second ordre, intégrales, fonctions réciproques, solutions particulières.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574504552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574504552/10574504552.pdf?t=1798880705",
+      "source_sha256": "6709c08d460fe47d3eae52d806411506afc40e94cc3978a21389ee4e411f032a",
+      "correction_partielle": true,
+      "titre": "Probabilités sur un ensemble fini — Séance 3 avec correction partielle - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Probabilités conditionnelles, tirages, arbres, loi binomiale, récurrence et variables aléatoires discrètes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574500652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574500652/10574500652.pdf?t=1798880712",
+      "source_sha256": "7c64f7598d34dc92844c061b7b6ffbe27115e36710b3f3efb2872e8177663463",
+      "correction_partielle": true,
+      "titre": "Intégrales et géométrie dans l’espace — Séance 2 avec correction partielle - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Intégrales, suites, primitives, aires, volumes, sphères, plans et positions relatives.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
     }
   ]
 }
