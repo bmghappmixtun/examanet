@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:29:35.662Z",
-  "total": 1958,
+  "date": "2027-01-02T07:29:48.121Z",
+  "total": 1970,
   "documents": [
     {
       "id": "3388511552",
@@ -19857,6 +19857,126 @@
       "correction_partielle": false,
       "titre": "Série d’exercices corrigée - Séance 1 - Équations différentielles - Bac Mathématiques (2017-2018) - Salah Hannachi",
       "notions": "Équations différentielles linéaires, solutions particulières, conditions initiales, trigonométrie, fonction réciproque et intégrale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574481652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574481652/10574481652.pdf?t=1798874719",
+      "source_sha256": "bfd64f757d3441ee97a27b04b201fc038a94806632f69004b73b63535ce28e73",
+      "correction_partielle": true,
+      "titre": "Problèmes de révision, séance 4 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Fonctions réciproques, tangente, dérivation, asymptote oblique, bijections, suites et encadrement de sommes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574504852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574504852/10574504852.pdf?t=1798874726",
+      "source_sha256": "45e421b58bd4f157826c6a6684a786c3bd16bd0349501e9fcf21bcf7e8ef77f4",
+      "correction_partielle": false,
+      "titre": "Les fonctions exponentielles, séance 1 avec correction - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Exponentielle, logarithme, équations, limites, fonctions réciproques, suites, aires et intégration.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10588941052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588941052/10588941052.pdf?t=1798874850",
+      "source_sha256": "8eebd73c7fe65e9f2a1efbf8e3bd4f1b8c5c2dbc90e8a40970df937c965d7e03",
+      "correction_partielle": true,
+      "titre": "Sujet de révision N°1 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Nombres complexes, racines de l’unité, angles, lieux géométriques, cercle, carré et constructions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10588941352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588941352/10588941352.pdf?t=1798874858",
+      "source_sha256": "f3962dccc3eb17522385cb87bf82867be17a50ca7ce2890386eb7f72a8f130ef",
+      "correction_partielle": false,
+      "titre": "Sujet de révision N°2 avec correction - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Logarithme, exponentielle, fonctions réciproques, équations différentielles, intégrales, convexité et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10588941452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588941452/10588941452.pdf?t=1798874865",
+      "source_sha256": "6dd83a6433fddd5fcffe353468c62f4d427c271d037fd8badd3d2a98b6650092",
+      "correction_partielle": false,
+      "titre": "Sujet de révision N°3 avec correction - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Isométries, rotations, symétries glissantes, homothéties, similitudes directes et indirectes, constructions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10588941552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588941552/10588941552.pdf?t=1798874871",
+      "source_sha256": "9f851a95f56fc1f0ff7933e91abd5091352c13e7f54ea035213add8319a72e1a",
+      "correction_partielle": true,
+      "titre": "Sujet de révision N°4, séance 3 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Coniques, ellipses, hyperbole, tangentes, parabole, intégrales, aires et étude d’une distance.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10588941652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588941652/10588941652.pdf?t=1798874878",
+      "source_sha256": "7dacd83e961af4839d064d269827cfca2ba17681a4cd0ff20ec7e26c0eae9520",
+      "correction_partielle": false,
+      "titre": "Sujet de révision N°5 avec correction - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Similitudes directes et indirectes, nombres complexes, exponentielle, dérivation, bijections, suites et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10588941752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588941752/10588941752.pdf?t=1798874885",
+      "source_sha256": "ed30da468079bc0a1bdb4f4d64c8644433843e68dacf493db40ed5bb3c91e050",
+      "correction_partielle": true,
+      "titre": "Sujet de révision N°6 avec correction partielle - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Suites récurrentes et alternées, intégrales, encadrement de sommes, probabilités, lois binomiale et exponentielle.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9788799352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9788799352/9788799352.pdf?t=1798874897",
+      "source_sha256": "f7b8376828741a9dbafa49421157dc0995934aa8c51d5b8aa080adf49e0fe4f7",
+      "correction_partielle": true,
+      "titre": "Série complexe, chapitre 1 avec correction partielle - Math - Bac Mathématiques (2016-2017) - Hamda Abbes",
+      "notions": "Nombres complexes, lieux géométriques, racines de l’unité, trigonométrie, carrés, Von Aubel, point de Vecten, cocyclicité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9823040752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823040752/9823040752.pdf?t=1798874903",
+      "source_sha256": "02571eb61000d885d3a7d90ccb20692a418848f01f2114df7402ee0e2ef5767c",
+      "correction_partielle": true,
+      "titre": "Série d’exercices sur les suites numériques avec correction partielle - Math - Bac Mathématiques (2016-2017) - Med Migha",
+      "notions": "Suites récurrentes, suites arithmétiques et géométriques, adjacence, convergence, sommes, méthode de Héron.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574474352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574474352/10574474352.pdf?t=1798874924",
+      "source_sha256": "28188bc0aea0c2d5184135fadab0ec8235ec862de8f13cb7aa7bfbf92d50d651",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Séance 2 - Calcul intégral - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Primitives, calcul intégral, aires, intégration par parties, fonctions réciproques, intégrales à borne variable et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574474552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574474552/10574474552.pdf?t=1798874930",
+      "source_sha256": "ce3954f99583e144c12a9b8cb20863e03575baab45db31e15580f38e979c8e25",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Séance 4 - Probabilités - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Dénombrement, tirages avec ou sans remise, probabilités conditionnelles, lois discrètes et binomiales, espérance et suites.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
     }
   ]
