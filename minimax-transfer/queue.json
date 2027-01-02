@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:44:28.296Z",
-  "total": 2258,
+  "date": "2027-01-02T09:49:06.338Z",
+  "total": 2269,
   "documents": [
     {
       "id": "3388511552",
@@ -22858,6 +22858,116 @@
       "titre": "Série annuelle de 102 exercices avec correction partielle - Bac Mathématiques (2013-2014) - Zouhaier Baazouzi",
       "notions": "Analyse, suites, intégrales, probabilités, arithmétique, complexes, coniques, similitudes et géométrie de l’espace.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9688009152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9688009152/9688009152.pdf?t=1798883107",
+      "source_sha256": "1efcbd23fb59369fd863ba94f9823f0545f44cde8f40394c17039e80d3476b38",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Probabilités conditionnelles - Bac Sciences techniques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, Bayes, loi binomiale, dénombrement, espérance, variance et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9675878952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675878952/9675878952.pdf?t=1798883122",
+      "source_sha256": "14c0aaa0670d209181015e26645c662a5eedc5a9655b480e2bbde5e632ee8c6d",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithme népérien - Bac Sciences techniques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9677543052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9677543052/9677543052.pdf?t=1798883141",
+      "source_sha256": "d53bfc69be5c8aa29c58539c9d0e304bb4f13ea462436d2af8d4280ab7dcbcdc",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac Sciences techniques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "10555473352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555473352/10555473352.pdf?t=1798883183",
+      "source_sha256": "0ecb17215f8edd85eb0fe3fb97f3df536f4b9cc688d9dd0c5c107fcbf146ab61",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac Sciences techniques (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9615068952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615068952/9615068952.pdf?t=1798883155",
+      "source_sha256": "fed6373a53c1d5ca70c9e9135d87add2ac3635e47cfc159a74ccf686367fc3b6",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Probabilités, espace et exponentielle - Bac Sciences techniques (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, loi binomiale, exponentielle, dérivation, variations, minimum ; géométrie dans l’espace",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9615533352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615533352/9615533352.pdf?t=1798883167",
+      "source_sha256": "fe59ac0255cdf88e93a8a83ab41fa56b9d13913dc2eacd4fd01b8e97f2ba22d0",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Exponentielle et logarithme - Bac Sciences techniques (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, logarithme, études de fonctions, dérivation, limites, TVI, primitives et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "10555473652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555473652/10555473652.pdf?t=1798883194",
+      "source_sha256": "649896f17822d93f84b07d14d7c308cf5a42d67cb2f232ad9e3eace85ba8c7ad",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithme népérien - Bac Sciences techniques (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9708409052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9708409052/9708409052.pdf?t=1798883213",
+      "source_sha256": "d549ba138d878772471ec48a9c95871b9294685d0c67b28d0beb01622b381c5a",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Statistiques à deux variables - Bac Sciences techniques (2015-2016) - Hafedh Elhouichet",
+      "notions": "Statistiques à deux variables, nuages de points, corrélation, régressions, ajustements affine et exponentiel, prévisions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9414725352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414725352/9414725352.pdf?t=1798883243",
+      "source_sha256": "867252aeb90b5f789a1328e6b1da584a9692e816ecdf9b15b2613e2f491ab189",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes, suites et intégrales - Bac Sciences techniques (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, suites, intégrales, volumes de révolution, réciproques et similitudes en complément hors programme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9617813252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9617813252/9617813252.pdf?t=1798883257",
+      "source_sha256": "02b9945ee2ecdd35ec00b212d2320269162d77caf0d512e2bd9bf722bc5b87fe",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Probabilités et exponentielle - Bac Sciences techniques (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités, exponentielle, équations différentielles et arithmétique en complément hors programme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9674396952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674396952/9674396952.pdf?t=1798883268",
+      "source_sha256": "f66283b6b410ca9ecd8dc86f8f1fa660f1065637a6a3ada4d4a7ec5162ff5631",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes et exponentielles - Bac Sciences techniques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, exponentielles, probabilités, primitives et équations différentielles en complément hors programme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
     }
   ]
 }
