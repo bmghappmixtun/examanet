@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:24:17.253Z",
-  "total": 1956,
+  "date": "2027-01-02T07:29:35.662Z",
+  "total": 1958,
   "documents": [
     {
       "id": "3388511552",
@@ -19838,6 +19838,26 @@
       "titre": "Série d’exercices avec correction et errata - Math - Dérivabilité - Bac Sciences expérimentales (2017-2018) - Med Migha",
       "notions": "Domaines de dérivabilité, fonctions composées, quotients, tableaux de variations, tangentes, point fixe et suites récurrentes.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10574473952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574473952/10574473952.pdf?t=1798874911",
+      "source_sha256": "d1e384b60d741a1942d9ba6fc40eb47a667fa8fa38bf4b2fa738ceebe6394ab2",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigée - Isométries et similitudes - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Isométries, similitudes directes et indirectes, rotations, homothéties, axes, centres, barycentres et constructions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574474152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574474152/10574474152.pdf?t=1798874918",
+      "source_sha256": "ad5e452b5a90b0443dd72f03faf241db78e5746c44b6eab494f01b7d19d70247",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigée - Séance 1 - Équations différentielles - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Équations différentielles linéaires, solutions particulières, conditions initiales, trigonométrie, fonction réciproque et intégrale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
     }
   ]
 }
