@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:38:38.315Z",
-  "total": 1996,
+  "date": "2027-01-02T07:40:56.795Z",
+  "total": 2001,
   "documents": [
     {
       "id": "3388511552",
@@ -20238,6 +20238,56 @@
       "titre": "Série d’exercices n°8 avec correction et errata - Révision générale - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
       "notions": "Sommes de logarithmes, ellipse, hyperbole, limites, dérivation, intégrales, aire, itération, approximation.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "9788803352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9788803352/9788803352.pdf?t=1798875554",
+      "source_sha256": "2f34b394b64958044a63764543863d51fe1fc5067669fdead215f3f23f9f1841",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°4 corrigée (enseignant + complément) - Bac Math (2016-2017) - Med Migha",
+      "notions": "Limites, dérivabilité, nombres complexes, ensembles de points, équations complexes ; compléments et errata.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10469559952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469559952/10469559952.pdf?t=1798875569",
+      "source_sha256": "98bc9bbdecd2a7b2a28a14978e2cce530b72c39be68f675d423038709ce99554",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°1 corrigée (enseignant + complément) - Bac Math (2017-2018) - Med Migha",
+      "notions": "Lecture graphique, limites, dérivabilité, bijection, fonction réciproque, suites et isométries ; compléments et errata.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10555471252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555471252/10555471252.pdf?t=1798875580",
+      "source_sha256": "818048fcfd8e03e60de6919e9b58d4967a06963a3e1a1e071de08fb35c61e49e",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Logarithmes - Bac Mathématiques (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11021335452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11021335452/11021335452.pdf?t=1798875624",
+      "source_sha256": "65919c0f7792deac548b5e93f2c4e24f6cbe562db2d90e827af8f8dde9690933",
+      "correction_partielle": true,
+      "titre": "Série de révision N°1 avec correction et réserves - Math - Bac Toutes Sections (2019-2020) - Béchir Fehri",
+      "notions": "Exponentielle, logarithme, réciproques, intégrales, probabilités, complexes, suites, équations différentielles et géométrie dans l’espace.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9616381452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616381452/9616381452.pdf?t=1798875634",
+      "source_sha256": "0788aee8b545713dc9cff1c94bae0bf1601efca78590ed888dd3a99f145c3b6a",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Calcul intégral - Bac Toutes Sections (2014-2015) - Amine Touati",
+      "notions": "Primitives, intégrales, aires, encadrements, suites, centre de gravité ; errata ciblés et repères de programme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
