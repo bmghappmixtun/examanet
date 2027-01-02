@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:36:21.889Z",
-  "total": 2124,
+  "date": "2027-01-02T08:38:21.189Z",
+  "total": 2126,
   "documents": [
     {
       "id": "3388511552",
@@ -21518,6 +21518,26 @@
       "titre": "Sujet de révision n°1 avec correction partielle - Bac Mathématiques (2019-2020) - Mohamed Aoiaiti",
       "notions": "Similitudes, coniques, géométrie de l’espace, arithmétique, exponentielle, équations différentielles, intégrales.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "10489755852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10489755852/10489755852.pdf?t=1798879059",
+      "source_sha256": "cc915f11b7f6055f69e16125fd75f6362e6ec7b595acfe82e7f81187b608dca7",
+      "correction_partielle": false,
+      "titre": "Série avec correction et précision - Similitudes I - Bac Mathématiques (2017-2018) - Salem Missaoui",
+      "notions": "Similitudes directes et indirectes, nombres complexes, centres, axes, compositions et constructions géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10695304252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10695304252/10695304252.pdf?t=1798879066",
+      "source_sha256": "c9363e30201cd152961e239ad291e6bc6118e4381f0fd5f24495c04a02706ba6",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Déplacements et antidéplacements - Bac Mathématiques (2016-2017) - Mohamed Aoiaiti",
+      "notions": "Équations complexes, déplacements, antidéplacements, rotations, symétries glissées, orthocentre et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
     }
   ]
 }
