@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:03:20.843Z",
-  "total": 1923,
+  "date": "2027-01-02T07:09:33.586Z",
+  "total": 1935,
   "documents": [
     {
       "id": "3388511552",
@@ -19508,6 +19508,126 @@
       "titre": "Série d’exercices avec correction - Calcul intégral - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
       "notions": "Primitives, intégration par parties, fractions rationnelles, suites intégrales, somme alternée, encadrement, intégrales de Wallis",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10610833852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10610833852/10610833852.pdf?t=1798873482",
+      "source_sha256": "be078702a91c4c146586ca254837780134ec8671135df9f34718f3f7e17f377e",
+      "correction_partielle": true,
+      "titre": "Série d’exercices n°1 avec correction partielle - Limites et continuité - Bac Sciences expérimentales (2018-2019) - Maalaoui Lotfi",
+      "notions": "Limites usuelles, fonctions composées, continuité, prolongement, asymptotes, TVI, existence et unicité, lecture graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10798094752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10798094752/10798094752.pdf?t=1798873491",
+      "source_sha256": "0d800b44921dbe357b1f341ce60d7e0ac3bbd9138dced0ef1a42fd27ebd898e5",
+      "correction_partielle": false,
+      "titre": "Série de problèmes de révision corrigée avec erratum - Math - Bac Sciences expérimentales (2018-2019) - Hajji Makrem",
+      "notions": "Exponentielle, logarithme, tangentes, intégrales, suites intégrales, équations différentielles, aire, volume et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "9357254852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9357254852/9357254852.pdf?t=1798873620",
+      "source_sha256": "e6b80d0fea7871b473e9c3093b9139d0edeae0558ae3af0cbf1829eb5f9794a8",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Fonction logarithme - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Limites, logarithmes, variations, asymptotes, primitives, réciproques, inflexion et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9371346952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9371346952/9371346952.pdf?t=1798873630",
+      "source_sha256": "1d828b727729a028cb28feb6554bd2167d9fbfd142dbfae4250e978d4d74c8eb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Exponentielle - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Équations et inéquations exponentielles, dérivées, imparité, asymptotes, variations, tangente passant par l’origine, intégration, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9431981752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9431981752/9431981752.pdf?t=1798873638",
+      "source_sha256": "7ef49b98981e8e71d1f9bf8c598e87af353fa9c030eb13d7ede266a9c6b2060a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Logarithme - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Équations, inéquations, domaines, limites, dérivées, racine unique, variations et tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9414747252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414747252/9414747252.pdf?t=1798873648",
+      "source_sha256": "bc9716a8c57988aac58ffc641fa85fabe02451a76abd44fa7c21d0b53afce5f7",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Primitives - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Primitives usuelles, puissances, trigonométrie, binôme, rationalisation, fractions et conditions initiales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9616850352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616850352/9616850352.pdf?t=1798873671",
+      "source_sha256": "4236e2aef61d6fe5e321d9f09f317e8e4f14425ba58aed07182f4f068d748f90",
+      "correction_partielle": false,
+      "titre": "Série de révision N°17 avec correction - Primitives et intégrales - Bac Technique (2014-2015) - Bouzouraa Chaouki",
+      "notions": "Primitives, fonctions composées, conditions initiales, intégrales, encadrements, suites intégrales, aires et volumes de révolution",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "10623973952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10623973952/10623973952.pdf?t=1798873697",
+      "source_sha256": "f612fffb5e0f1093fab7d75e610fb2a2ddb52d4f85da79e106c131d728e576fe",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°1 avec correction partielle - Math - Bac Mathématiques (2018-2019) - Mersani Imed",
+      "notions": "Suites réelles, récurrence, convergence monotone, encadrements, sommes télescopiques et suites adjacentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "10661980552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10661980552/10661980552.pdf?t=1798873706",
+      "source_sha256": "a80a6549375eb9a0cce5fa2b2e94efd4747d32fc2343f2854ed2355d67a72de9",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°14 avec correction partielle - Math - Bac Mathématiques (2018-2019) - Daham Ali",
+      "notions": "Isométries, déplacements, antidéplacements, rotations, symétries glissantes et compositions complexes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "9674395052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674395052/9674395052.pdf?t=1798873723",
+      "source_sha256": "795fbd52ca33e4071c4c44fcfa15c6ba5da6a5ce57dc53ae5211b949b7566dc2",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Calcul intégral - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégrales, aires, intégration par parties, fractions rationnelles, suites et encadrement par rectangles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9855478052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9855478052/9855478052.pdf?t=1798873741",
+      "source_sha256": "e2d72a3fb2aedc6314f0b505a10a4d9c93f3627f09dc3f4dc8048bea4244ee3b",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Logarithme népérien - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Logarithmes, équations, inéquations, domaines, limites, dérivées, variations, asymptotes, fonction auxiliaire, théorème des valeurs intermédiaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9859966152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859966152/9859966152.pdf?t=1798873750",
+      "source_sha256": "89223295495952a554d7b20c93a5c6ff6aed23f25d006e2fdabc132683a88c00",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°2 avec correction - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, indépendance, arbres, tirages sans remise, loi binomiale, seuils et espérance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
     }
   ]
 }
