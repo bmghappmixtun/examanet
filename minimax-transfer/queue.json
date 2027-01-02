@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:54:31.921Z",
-  "total": 2280,
+  "date": "2027-01-02T10:00:12.383Z",
+  "total": 2291,
   "documents": [
     {
       "id": "3388511552",
@@ -23078,6 +23078,116 @@
       "titre": "Série avec correction partielle - Logarithme, suites et intégrales - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
       "notions": "Logarithmes, suites, intégrales, fonctions, limites, dérivation et calcul d’aires.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "9765509252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9765509252/9765509252.pdf?t=1798883822",
+      "source_sha256": "1b1ac3a228086aa3efbcabd263c9aa3a4120f9f38f8273afa2cd9f4d33c53dde",
+      "correction_partielle": true,
+      "titre": "Série corrigée de congruences avec errata ciblés - Bac Mathématiques (2015-2016) - Amine Touati",
+      "notions": "Congruences, restes, divisibilité, petit théorème de Fermat, équations et systèmes modulaires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9661430852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661430852/9661430852.pdf?t=1798883834",
+      "source_sha256": "473268f5a431921e9052496ff81a38207e337cbe46e4dc9fcb8327a39a1e83cd",
+      "correction_partielle": true,
+      "titre": "Série corrigée n°8 d’arithmétique avec errata ciblés - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Coprimalité, fractions irréductibles, identité de Bézout, récurrence et congruences.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9666217652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9666217652/9666217652.pdf?t=1798883851",
+      "source_sha256": "94fa8a8f5c2007ce8611e7cb30678c4198139953fd342cb1a958f476f892f0c3",
+      "correction_partielle": true,
+      "titre": "Série n°7 de similitudes avec corrigé et complément ciblé - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Similitudes, rotations, lieux géométriques, affixes, points fixes et orthogonalité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9666221552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9666221552/9666221552.pdf?t=1798883860",
+      "source_sha256": "940256effd501b10325ddb94d82dd39238b06dbed4f289ca8aef7fde8a92b3ec",
+      "correction_partielle": true,
+      "titre": "Série de révision synthèse n°1 avec corrigé et complément ciblé - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Déplacements, similitudes, nombres complexes, bijections, fonctions réciproques, dérivation et QCM.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9859966752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859966752/9859966752.pdf?t=1798883908",
+      "source_sha256": "f2dedb2184737d6347726b1c5d5d69986460a17b198a229cdbd47c0a28e2df25",
+      "correction_partielle": true,
+      "titre": "Série n°3 avec correction partielle - Probabilités - Bac Mathématiques (2016-2017) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, arbres, loi binomiale, loi exponentielle, durée de vie, loi normale et fluctuation (approfondissements)",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10555471652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555471652/10555471652.pdf?t=1798883919",
+      "source_sha256": "64772303d533ae384c0fa91d8a783667e49773052b5203d5496d66dfba8f2532",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Logarithme népérien - Bac Mathématiques (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9846543652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9846543652/9846543652.pdf?t=1798883927",
+      "source_sha256": "dc177da6c61456d146c7368b685f5c9a6fe380308bde5bc067449c67960e6b09",
+      "correction_partielle": true,
+      "titre": "Série et corrigé enseignant partiel - Coniques et intégrales - Bac Mathématiques (2016-2017) - Hamda Abbes",
+      "notions": "Coniques, intégrales, nombres complexes, suites intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10562175452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10562175452/10562175452.pdf?t=1798883941",
+      "source_sha256": "163653396634392e93c3c23373bcf8199341abacccf3d1653d50f5584021a982",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Analyse - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Analyse, limites, dérivées, équations, intégration, fonctions gaussiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10570826752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10570826752/10570826752.pdf?t=1798883950",
+      "source_sha256": "4f77f7b389e58f2eb3e1598c71f6e720f484538aee83dad985f309c1327acc86",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Équations différentielles et probabilités - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Équations différentielles, probabilités conditionnelles, binomiale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10562177252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10562177252/10562177252.pdf?t=1798883964",
+      "source_sha256": "971bdfbc5ba9c2aa33c66f1d019dd57d77709b54fe31fc6804487fc19c8431de",
+      "correction_partielle": false,
+      "titre": "Cours et exercices corrigés avec compléments ciblés - Exponentielle - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Exponentielle, limites, dérivation, primitives, bijection réciproque, systèmes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9821141452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9821141452/9821141452.pdf?t=1798883972",
+      "source_sha256": "39e251455c544abd8f097fe29e8f62d49605418b3119247c2088c4558e7cab11",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec compléments ciblés - Similitudes - Bac Mathématiques (2016-2017) - Mohamed Migha",
+      "notions": "Similitudes directes et indirectes, transformations complexes, géométrie plane.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
     }
   ]
 }
