@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:15:29.621Z",
-  "total": 2078,
+  "date": "2027-01-02T08:19:24.356Z",
+  "total": 2087,
   "documents": [
     {
       "id": "3388511552",
@@ -21058,6 +21058,96 @@
       "titre": "Série N°13 avec correction partielle - Arithmétique - Bac Mathématiques (2015-2016) - Ammar Bouajila",
       "notions": "Nombres premiers, congruences, PGCD-PPCM, équations diophantiennes, suites et divisibilité.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9661429752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661429752/9661429752.pdf?t=1798877758",
+      "source_sha256": "f5aada99c16173b52bafa6e7ffbd5e6b35cdf222968368f4f1b30f0a744959e1",
+      "correction_partielle": false,
+      "titre": "Série n°10 avec correction et erratum - Arithmétique - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Divisibilité, PGCD, PPCM, congruences, équations diophantiennes, Bézout, Gauss, nombres premiers et décomposition.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9841213152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9841213152/9841213152.pdf?t=1798877829",
+      "source_sha256": "9e368f9c5ec383a7cb9e3e25b4e91cba47fd2b1164ea6736ebe2f6559ecfda85",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Espaces et primitives - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Produit vectoriel, plans perpendiculaires, sphères, intersections, volumes, primitives et fonctions composées.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9869644352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9869644352/9869644352.pdf?t=1798877836",
+      "source_sha256": "d11b033568a39edd1b58ad6823ea4a744089aec26731d1e016653625d9ee38de",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Probabilités conditionnelles - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Dénombrement, urnes, probabilités conditionnelles, arbres pondérés, probabilités totales et Bayes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9869645052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9869645052/9869645052.pdf?t=1798877843",
+      "source_sha256": "b6b49e436e374417cd3f989e53d0a593de56cd31551794cd0b535711cefea996",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Espaces et intégrales - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Produit vectoriel, plans, sphère, droite, tangente, aire, parité, intégrales et suites intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9819388752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9819388752/9819388752.pdf?t=1798877907",
+      "source_sha256": "c9a34c83c4c274b5903c9d761cb89cb9a8e51eb2964fd0236e7c4c1dfbc9f193",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Révision synthèse n°1 - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Fonctions réciproques, dérivation, courbes, complexes, hexagone régulier, suites récurrentes et sommes alternées.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9845029452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9845029452/9845029452.pdf?t=1798877913",
+      "source_sha256": "a8f0f9651c08e99a0a32a91078eb8daf3816c3ccb21532f65b77a50be443ee56",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Primitives et espaces - Bac Sciences expérimentales (2016-2017) - Ben Taieb Lotfi",
+      "notions": "Primitives, intégrales, fonctions composées, produit vectoriel, plans, tétraèdres, sphères et sections planes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589065852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589065852/10589065852.pdf?t=1798877921",
+      "source_sha256": "9d2cb705a4aa8eb326338fc10455ae22395c031b67b21c982f9c4f3407e983ff",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Intégrales - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Primitives, intégration par parties, aires, réciproques et suites d’intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589068052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589068052/10589068052.pdf?t=1798877929",
+      "source_sha256": "4b26aaf3b21ef1be314da735edf27f6db5e09cdbe7e0a0100cd4120180e073ee",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Équations différentielles - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Équations différentielles, exponentielle, oscillations, réciproque et intégrale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589068452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589068452/10589068452.pdf?t=1798877936",
+      "source_sha256": "eb4886847f646b5677f22b35d7d4ae36d614a49ed062eae7dd92bea91bb11472",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Fonction exponentielle - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Exponentielle, équations, limites, dérivées, intégrales, réciproque et points fixes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
