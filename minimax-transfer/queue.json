@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:35:36.216Z",
-  "total": 1986,
+  "date": "2027-01-02T07:38:38.315Z",
+  "total": 1996,
   "documents": [
     {
       "id": "3388511552",
@@ -20138,6 +20138,106 @@
       "titre": "Série n°2 - Logarithme avec correction et errata - Math - Bac Sciences expérimentales (2014-2015) - Belhaj Salah",
       "notions": "Logarithmes, limites, dérivées, tangentes, intégrales, asymptotes, suites intégrales et distance minimale.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9414747652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414747652/9414747652.pdf?t=1798875391",
+      "source_sha256": "5de737c9277c032592f1fc71c33f090bb6bf3bb9868f24bb1a005a1b2f4f0001",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Fonction exponentielle - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Exponentielle, bijection, réciproque, fonctions par morceaux, asymptotes, primitives, intégration par parties et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9417450252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9417450252/9417450252.pdf?t=1798875397",
+      "source_sha256": "93d0f08983757c13bcb6eb94f1143c0180a938af1e83dc3b00995686c3c60439",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Math - Logarithme et exponentielle - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Logarithme, exponentielle, symétrie, variations, réciproques, intégration par parties, suites intégrales et aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9414747952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414747952/9414747952.pdf?t=1798875405",
+      "source_sha256": "853dfafcc502019871de21813ced3158d25824a70b123061090c124f52b662ef",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Fonction logarithme - Bac Toutes Sections (2013-2014) - Bouzouraa Anis",
+      "notions": "Logarithme, réciproque, variations, fonctions auxiliaires, parité, somme harmonique, primitives et aire",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "11301845352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845352/11301845352.pdf?t=1798875431",
+      "source_sha256": "8d7d32da7c4f72c4c6bd81887c7a3a26cb660548545e523a366b4038e8f3b01e",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Exponentielle - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Exponentielle, limites, dérivées, variations, tangente, position relative, aire, intégrations par parties.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301845652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845652/11301845652.pdf?t=1798875437",
+      "source_sha256": "d04a799243154c1d73df293ce5fffb2f9a4823b11924589e72bdf6c28ab1375f",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°4 avec correction - Logarithme et exponentielle - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Exponentielle, logarithme, homothéties, asymptotes, convexité, primitives, aires, sommes géométriques et restes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301845752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845752/11301845752.pdf?t=1798875444",
+      "source_sha256": "026cfd1421beee5b3227b2f0492f8f344bcb13601fc4dd973eb27b1855163c2f",
+      "correction_partielle": false,
+      "titre": "Série n°5 avec correction - Nombres complexes - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Formes exponentielles, argument, module, disque unité, racines n-ièmes, équations polynomiales, géométrie complexe.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301845852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845852/11301845852.pdf?t=1798875450",
+      "source_sha256": "a387b4e34e515268023c8b386b30d80e10793050b171397a4addd355896cd0a7",
+      "correction_partielle": false,
+      "titre": "Série n°6 avec correction - Probabilités - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Indépendance, probabilités conditionnelles, répétitions, génétique, marche aléatoire, suites récurrentes, algorithmes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301845952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845952/11301845952.pdf?t=1798875456",
+      "source_sha256": "9e8b8e5f6060a8c0b9c818c423ed93a8e272e81d0dc08c09dbea4639bd9a722b",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°6 avec correction - Similitudes - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Similitudes directes et indirectes, rotations, symétries, conjugaison, cercles, tangente, orthocentre et losanges",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301846052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301846052/11301846052.pdf?t=1798875462",
+      "source_sha256": "55e11edb785ef47bf08211532f8c831faaeab3756afc3285dfb270174c71b1cb",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°7 avec correction - Logarithme et suites - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Logarithme, suites monotones, intégration par parties, intégrales de Wallis, encadrement, formule de Stirling.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301846152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301846152/11301846152.pdf?t=1798875469",
+      "source_sha256": "fbc87bec0ac5bd35b6c1e1ac807c236a4d3fd610adf29ed43b420a377a721826",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°8 avec correction et errata - Révision générale - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Sommes de logarithmes, ellipse, hyperbole, limites, dérivation, intégrales, aire, itération, approximation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
     }
   ]
 }
