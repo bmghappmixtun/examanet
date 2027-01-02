@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:19:24.356Z",
-  "total": 2087,
+  "date": "2027-01-02T08:20:52.793Z",
+  "total": 2091,
   "documents": [
     {
       "id": "3388511552",
@@ -21147,6 +21147,46 @@
       "correction_partielle": true,
       "titre": "Série d’exercices avec correction partielle - Fonction exponentielle - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
       "notions": "Exponentielle, équations, limites, dérivées, intégrales, réciproque et points fixes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589069352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589069352/10589069352.pdf?t=1798878002",
+      "source_sha256": "49dd8605b3f156d94166edbe0a3dd00ee0574b4271f7a3013cbf4bbf5ec5e315",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Analyse - Bac Sciences exp (2017-2018) - Salah Hannachi",
+      "notions": "Équations différentielles, fonctions réciproques, suites, logarithme, inflexion, calcul d’aires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589070852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589070852/10589070852.pdf?t=1798878009",
+      "source_sha256": "83e09dd52c5815e9e00698e289eb42a2763be6d9f9d4cc656cf723fd014491e1",
+      "correction_partielle": false,
+      "titre": "Série avec corrigé et errata - Analyse et espace - Bac Sciences exp (2017-2018) - Salah Hannachi",
+      "notions": "Sphères, plans, cercles, intégrales, logarithme, limites, suites d’intégrales, volume de révolution",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10589071552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10589071552/10589071552.pdf?t=1798878016",
+      "source_sha256": "443226716bb154f99924080d06d9f78b32d805537b55743c88e44557c8036364",
+      "correction_partielle": false,
+      "titre": "Série avec corrigé et errata - Analyse et espace - Bac Sciences exp (2017-2018) - Salah Hannachi",
+      "notions": "Suites d’intégrales, logarithme, volume de révolution, branches paraboliques, sphères tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10588942052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588942052/10588942052.pdf?t=1798878024",
+      "source_sha256": "803ae34ffc7f75f0f4dddf443d9cb9120edcf7f1724124496fb313f97a768253",
+      "correction_partielle": false,
+      "titre": "Série avec corrigé et errata - Révision concours n°1 - Bac Sciences exp (2017-2018) - Salah Hannachi",
+      "notions": "Nombres complexes, racines, carré, lieux géométriques, fonction réciproque, tangente, suite",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
