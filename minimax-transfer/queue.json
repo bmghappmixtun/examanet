@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T06:58:02.169Z",
-  "total": 1915,
+  "date": "2027-01-02T07:03:20.843Z",
+  "total": 1923,
   "documents": [
     {
       "id": "3388511552",
@@ -19428,6 +19428,86 @@
       "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Mathématiques (2014-2015) - Ben Hmidene Tarak",
       "notions": "Arithmétique, logarithme, réciproque, intégrales, statistiques, probabilités, équations différentielles, aire et volume.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11172519152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11172519152/11172519152.pdf?t=1798873226",
+      "source_sha256": "738a04247c1f6be7f9720c6888855e7c4b4c4df5409423b0da1374c29991a697",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle N°1 avec correction - Math - Bac Sciences exp (2017-2018) - Bellili Mongi",
+      "notions": "Continuité, limites, lecture graphique, prolongement, fonctions composées, nombres complexes, formes exponentielles et géométrie.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11172520652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11172520652/11172520652.pdf?t=1798873236",
+      "source_sha256": "5211d24ee83d452b83224d08a91f0051e14ff3091732c26f93484de47b7de32a",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle N°1 avec correction - Math - Bac Sciences exp (2018-2019) - Bellili Mongi",
+      "notions": "Continuité, limites, fonctions composées, suites récurrentes, sommes géométriques, nombres complexes et géométrie plane.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11164508152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164508152/11164508152.pdf?t=1798873257",
+      "source_sha256": "81366edbe4770da2b0d70c81784ce3a27eb55fd013946589db28b21edb45215b",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2018-2019) - Turki N. et Meddeb Tarek",
+      "notions": "Nombres complexes, cercle, rectangle, lecture graphique, tangentes, dérivation, suites récurrentes, TVI et IAF.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164508252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164508252/11164508252.pdf?t=1798873265",
+      "source_sha256": "0e708b546419a45fa4a22e65e80ebf31bbb6b5341f178698425b57a122e363ef",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°1 avec correction partielle - Math - Bac Sciences expérimentales (2019-2020) - Afli Ahmed",
+      "notions": "Nombres complexes, arguments, racines, inflexion, dérivation, suites récurrentes, TVI et accroissements finis.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11152247952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11152247952/11152247952.pdf?t=1798873301",
+      "source_sha256": "28a64cff1d621168496dbe64a7f01501daf40873139453abc0c935c8aeb81df6",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Sciences expérimentales (2021-2022) - Khabir Gammoudi",
+      "notions": "Probabilités conditionnelles, loi binomiale, logarithme, fonction réciproque, dérivées, intégrales, aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11236249852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11236249852/11236249852.pdf?t=1798873310",
+      "source_sha256": "61313bd386edc7a060dc7caff69a0f00355cfb6635b85f1b8bc697d0c59d493a",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Sciences expérimentales (2022-2023) - Saloua Chérif",
+      "notions": "Probabilités, loi binomiale, logarithme, suites, fonctions par morceaux, intégration, aires et contraction.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10336857452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10336857452/10336857452.pdf?t=1798873337",
+      "source_sha256": "77559f6dc014cd1cb79525aab7ab67d3a203d050dd5adfd4c79fbc7ce8560b29",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°5 avec correction et erratum - Math - Bac Sciences expérimentales (2017-2018) - Karmous Abdelhamid",
+      "notions": "Nombres complexes, formes exponentielles, modules, arguments, alignement, carré, cercle unité, médiatrice et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9873216852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9873216852/9873216852.pdf?t=1798873345",
+      "source_sha256": "16bc8fb5e0a9a817daf315cdc724449124046e6a8aa3e4c52590cc2979355456",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Calcul intégral - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Primitives, intégration par parties, fractions rationnelles, suites intégrales, somme alternée, encadrement, intégrales de Wallis",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
