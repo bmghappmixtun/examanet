@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:29:48.121Z",
-  "total": 1970,
+  "date": "2027-01-02T07:33:13.924Z",
+  "total": 1982,
   "documents": [
     {
       "id": "3388511552",
@@ -19978,6 +19978,126 @@
       "titre": "Série d’exercices avec correction partielle - Séance 4 - Probabilités - Bac Mathématiques (2017-2018) - Salah Hannachi",
       "notions": "Dénombrement, tirages avec ou sans remise, probabilités conditionnelles, lois discrètes et binomiales, espérance et suites.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9788799452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9788799452/9788799452.pdf?t=1798875050",
+      "source_sha256": "1e4a812c61611d9ee76761a6b0ab5345ee8f678c6509eec645c26fb2b29932c1",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigée - Suites numériques - Math - Bac Mathématiques (2016-2017) - Med Migha",
+      "notions": "Suites récurrentes, variations, convergence, encadrement géométrique, suite harmonique et suites adjacentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9789361752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9789361752/9789361752.pdf?t=1798875056",
+      "source_sha256": "2aba445f923f8e98f05938a6422e565b6d5e6e5dd3a61d73f6fa1d2277a03a71",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigée - Nombres complexes et géométrie - Math - Bac Mathématiques (2016-2017) - Med Migha",
+      "notions": "Nombres complexes, rotations, translations, triangles équilatéraux et rectangles, lieux géométriques et cercles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9818305952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9818305952/9818305952.pdf?t=1798875064",
+      "source_sha256": "a060743f9bc9a7258060f24cf4b197f9d6dc14a88268ab8e60d72655fb285b31",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigée - Bijections et réciproques - Math - Bac Mathématiques (2016-2017) - Med Migha",
+      "notions": "Bijections, fonctions réciproques, dérivabilité, tangentes, équations, suites récurrentes et compositions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9823041052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823041052/9823041052.pdf?t=1798875071",
+      "source_sha256": "0fca77fd5f8a9a037c9e662364da66af4971bc66dbe5e9cdb643b1e1bda78dd4",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Similitudes - Math - Bac Mathématiques (2016-2017) - Med Migha",
+      "notions": "Similitudes directes et indirectes, déplacements, symétries glissantes, cercles, rotations et compositions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9789359852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9789359852/9789359852.pdf?t=1798875114",
+      "source_sha256": "0c611baad3d8ac6133f40f98c66431815c6433fa0d65bc737a3f8247cf88b3c5",
+      "correction_partielle": false,
+      "titre": "Série - Nombres complexes avec correction - Math - Bac Sciences expérimentales (2016-2017) - Med Migha",
+      "notions": "Nombres complexes, modules et arguments, géométrie, rotations, lieux géométriques, équations et puissances.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9829652552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9829652552/9829652552.pdf?t=1798875121",
+      "source_sha256": "392e7425706ef9610451d31ff4cc9a34859f61c9cfb01a16ef5c6d98d6dbeef9",
+      "correction_partielle": false,
+      "titre": "Série : suites réelles avec correction - Math - Bac Sciences expérimentales (2016-2017) - Hannachi Salah",
+      "notions": "Suites récurrentes, monotonie, convergence, suites géométriques et adjacentes, encadrements et lecture graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9829652752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9829652752/9829652752.pdf?t=1798875128",
+      "source_sha256": "c5120de6ff9d5764a30a783289887f26e1de2c2db78f236b3574026e1af22ac8",
+      "correction_partielle": false,
+      "titre": "Série N°2 : suites et équations complexes avec correction - Math - Bac Sciences expérimentales (2016-2017) - Hannachi Salah",
+      "notions": "Suites récurrentes et adjacentes, équations complexes du second et troisième degré, équations bicarrées, rectangle et losange.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9829654052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9829654052/9829654052.pdf?t=1798875135",
+      "source_sha256": "61b15858b79f1780d0364d2fc489f753e68fccc8a73716e91a981b9d965be32d",
+      "correction_partielle": true,
+      "titre": "Série N°4 : dérivabilité avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Hannachi Salah",
+      "notions": "Dérivabilité, demi-tangentes, composition, variations, points d’inflexion, convexité et accroissements finis.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9829654652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9829654652/9829654652.pdf?t=1798875144",
+      "source_sha256": "2937bed8b1e34295c444d1d32594a5d32f5bd7387fd8e5bbf79c7450120632b0",
+      "correction_partielle": false,
+      "titre": "Série N°5 : dérivabilité avec correction - Math - Bac Sciences expérimentales (2016-2017) - Hannachi Salah",
+      "notions": "Dérivabilité, continuité, variations, suites récurrentes, accroissements finis, fonctions composées, lecture graphique et symétrie.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9829654752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9829654752/9829654752.pdf?t=1798875150",
+      "source_sha256": "536aca6bb3d06f92782cd9c983526e24fe37f30e5446062a49aec95af605d0c6",
+      "correction_partielle": false,
+      "titre": "Série N°6 : dérivabilité avec correction - Math - Bac Sciences expérimentales (2016-2017) - Hannachi Salah",
+      "notions": "Dérivation, limites, fonctions réciproques, inégalités des accroissements finis, trigonométrie et points d’inflexion.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469596852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469596852/10469596852.pdf?t=1798875157",
+      "source_sha256": "345b20e44c783721248ecac5fd96a6bf26fb3d9b6d3a98a4e864e723a9883b8a",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Math - Dérivabilité (3) - Bac Sciences expérimentales (2017-2018) - Med Migha",
+      "notions": "Dérivées unilatérales, limites graphiques, continuité, tangentes, variations, équation et théorème des accroissements finis.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469592052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469592052/10469592052.pdf?t=1798875164",
+      "source_sha256": "fb6cf545a990d9de9412527c5dc3d600ec1358edd7f6cf641444da89d64437f1",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Math - Suites réelles et équations complexes, séance 2 - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Suites réelles, récurrence, suites adjacentes, limites, équations à coefficients complexes, racines et forme exponentielle.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
