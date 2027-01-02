@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T10:45:10.998Z",
-  "total": 2349,
+  "date": "2027-01-02T10:45:53.355Z",
+  "total": 2350,
   "documents": [
     {
       "id": "3388511552",
@@ -23768,6 +23768,16 @@
       "titre": "Série corrigée avec errata ciblés - Arithmétique - Bac Mathématiques (2024-2025) - Fethi Mhamdi",
       "notions": "Divisibilité, PGCD, congruences, Bézout, Gauss, nombres premiers, équations diophantiennes.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "9414735252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414735252/9414735252.pdf?t=1798696445",
+      "source_sha256": "4a8034ea8d5ee8f431ddf651e1ae50911c9bb4a87a40b070d845c40ad91dd524",
+      "correction_partielle": false,
+      "titre": "Cours et exercices corrigés - Raisonnement par récurrence - Bac Toutes Sections (2013-2014) - Bouzouraa Chaouki",
+      "notions": "Initialisation, hérédité, inégalités, suites affines, divisibilité et somme par récurrence",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
