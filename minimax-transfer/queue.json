@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:04:28.926Z",
-  "total": 2065,
+  "date": "2027-01-02T08:07:48.976Z",
+  "total": 2071,
   "documents": [
     {
       "id": "3388511552",
@@ -20928,6 +20928,66 @@
       "titre": "Série avec correction partielle - Statistiques et ajustements - Bac Mathématiques (2015-2016) - Hafedh Elhouichet",
       "notions": "Statistiques à deux variables, nuages de points, corrélation, régressions, ajustements affine et exponentiel, prévisions.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "10707735552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707735552/10707735552.pdf?t=1798877104",
+      "source_sha256": "3a65b24e66c4e8f17e07843b0e0b34194abd3ffb0e6d17e6be8e4485453d6574",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Logarithme et exponentielle - Bac Sciences techniques (2018-2019) - Bechir Fehri",
+      "notions": "Logarithmes, exponentielles, dérivation, asymptotes, fonctions réciproques, points fixes, suites, intégration et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "10624149452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10624149452/10624149452.pdf?t=1798877159",
+      "source_sha256": "6d085a08288afba927ce3a6dfd522582c090bde767dfab1b1105d2fc5cb72d0a",
+      "correction_partielle": true,
+      "titre": "Série d’exercices N°1 avec correction partielle - Suites réelles - Bac Sciences expérimentales (2018-2019) - Mersani Imed",
+      "notions": "Suites réelles, récurrence, convergence monotone, encadrements, sommes télescopiques et suites adjacentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10707732352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707732352/10707732352.pdf?t=1798877170",
+      "source_sha256": "cdca514b10d3ff17e5c397e006acf6ab79f72f19f2a856d87f1c9bc637ba2eda",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Logarithme et exponentielle - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
+      "notions": "Logarithmes, exponentielles, dérivation, asymptotes, fonctions réciproques, points fixes, suites, intégration et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10707732452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10707732452/10707732452.pdf?t=1798877191",
+      "source_sha256": "53f683907ad41fa329eb56450cf844ee0e05b3ff755856ef1e91ff4b3fc76862",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Logarithmes et exponentielles - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
+      "notions": "Logarithmes, exponentielles, fonctions réciproques, dérivation, asymptotes, suites, intégration et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "9612159252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9612159252/9612159252.pdf?t=1798877216",
+      "source_sha256": "cf6cf30658b14613e8fce18fdd362ea50a6b7a04150db88676e2aefa0786e5ec",
+      "correction_partielle": true,
+      "titre": "Série N°13 avec correction partielle - Calcul intégral - Bac Sciences expérimentales (2014-2015) - Khammour Khalil",
+      "notions": "Primitives, intégration par parties, fonctions réciproques, suites intégrales, encadrements, aires et volumes de révolution.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10555470452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555470452/10555470452.pdf?t=1798877238",
+      "source_sha256": "bf99a19fc9ce1d043893b1e4bfbbcdd71a9fcb52f8ec8dba3eace2003641ee2e",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Logarithme népérien - Bac Sciences expérimentales (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
