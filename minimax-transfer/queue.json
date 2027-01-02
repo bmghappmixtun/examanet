@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:01:44.053Z",
-  "total": 2059,
+  "date": "2027-01-02T08:04:28.926Z",
+  "total": 2065,
   "documents": [
     {
       "id": "3388511552",
@@ -20868,6 +20868,66 @@
       "titre": "Deuxième série avec correction - Continuité et limites - Bac Mathématiques (2025-2026) - Arayssi Mohamed Ali",
       "notions": "Continuité par morceaux, limites, gendarmes, TVI, asymptotes, composition, partie entière.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301848152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301848152/11301848152.pdf?t=1798876929",
+      "source_sha256": "bd9a1891c4d739d940ab22c2667d5b06221a226a438b07cf57f0eab933039667",
+      "correction_partielle": false,
+      "titre": "Série avec correction et errata - Primitives - Bac Mathématiques et Sciences expérimentales (2019-2020) - Fehri Bechir",
+      "notions": "Primitives, continuité, parité, dérivation de composées, trigonométrie, variations, asymptote, changement de variable",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301848252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301848252/11301848252.pdf?t=1798876936",
+      "source_sha256": "95f1fa9dc41479285e98aa74bba882c42486c0d6c1fea6648902331dd41ede0a",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Produit scalaire dans l’espace - Bac Mathématiques et Sciences expérimentales (2019-2020) - Fehri Bechir",
+      "notions": "Produit scalaire, produit vectoriel, plans parallèles, aire, volume, produit mixte, distance à un plan ou une droite",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "10529383652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10529383652/10529383652.pdf?t=1798876969",
+      "source_sha256": "8f743757fee7716982862c85b77aea6df973b71f29a1fb14e3a0eb40d66df93a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Probabilités - Bac Toutes Sections (2014-2015) - Youssef Boulila",
+      "notions": "Probabilités conditionnelles, indépendance, arbres, variables aléatoires, lois binomiales, espérance et variance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "10564703552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10564703552/10564703552.pdf?t=1798876976",
+      "source_sha256": "a6d6815eb009b9ac641fcfab15a3c6e4b56a8ecc01e232684383d83bd12ef43f",
+      "correction_partielle": false,
+      "titre": "Série de 30 QCM (150 propositions) avec correction et errata - Logarithme, exponentielle, probabilités - Bac Mathématiques (2014-2015) - Y. Boulila",
+      "notions": "Logarithme, exponentielle, dérivées, limites, équations, dénombrement, probabilités conditionnelles, loi binomiale, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9674397052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674397052/9674397052.pdf?t=1798877012",
+      "source_sha256": "fa6f3d82f25b7eac8d93ff26eaae6d7745305c91cd325031e450243cc2e907d1",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec réserves - Logarithmes, exponentielles et équations différentielles - Bac Mathématiques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, exponentielles, puissances, équations, dérivées, primitives, limites, probabilités et équations différentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9708407952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9708407952/9708407952.pdf?t=1798877025",
+      "source_sha256": "c81a346a669d2a1cb47767021d515919bfdd83148e591e69df3695a596dd8440",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Statistiques et ajustements - Bac Mathématiques (2015-2016) - Hafedh Elhouichet",
+      "notions": "Statistiques à deux variables, nuages de points, corrélation, régressions, ajustements affine et exponentiel, prévisions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
     }
   ]
 }
