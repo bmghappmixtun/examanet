@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:50:48.205Z",
-  "total": 2028,
+  "date": "2027-01-02T07:53:47.901Z",
+  "total": 2035,
   "documents": [
     {
       "id": "3388511552",
@@ -20557,6 +20557,76 @@
       "correction_partielle": false,
       "titre": "Devoir de Synthèse N°3 corrigé - Math - Bac Mathématiques (2015-2016) - Bahloul Ridha",
       "notions": "Géométrie de l’espace, fonctions réciproques, volume, suites intégrales, régression, arithmétique et probabilités.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9756676552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9756676552/9756676552.pdf?t=1798876344",
+      "source_sha256": "d6079949d0cd0f9a27af1a351576a68861374e6267e85cc9c9e33c2cfc7ec56e",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec correction partielle - Math - Bac Mathématiques (2015-2016) - Mejri Adel",
+      "notions": "Géométrie dans l’espace, sphères, arithmétique, congruences, exponentielle, intégrales, suites, probabilités et statistiques.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10814377052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10814377052/10814377052.pdf?t=1798876351",
+      "source_sha256": "dff66588f48d5e9b15f82575790da8391a8969e1b4e7d5edc6eb14e5459cd6b9",
+      "correction_partielle": false,
+      "titre": "Bac blanc avec correction - Math - Bac Mathématiques (2018-2019) - Afli Ahmed",
+      "notions": "Probabilités, loi exponentielle, similitude directe, arithmétique, congruences, exponentielle, fonction réciproque et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9963282252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9963282252/9963282252.pdf?t=1798876372",
+      "source_sha256": "fe7a641ed225ea96d7f7f18857c84e6e03feb9284643760284ea7f71c147b512",
+      "correction_partielle": false,
+      "titre": "Bac blanc avec correction - Math - Bac Mathématiques (2015-2016) - Rakrouki Mourad",
+      "notions": "Géométrie de l’espace, homothétie, équations différentielles, probabilités, loi exponentielle, régression et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10750927752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10750927752/10750927752.pdf?t=1798876379",
+      "source_sha256": "3ea3763e39cb0481246b4ecdc93ab4731be99eaf87b15715d0ee668fe5e96d31",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°2 avec correction partielle - Math - Bac Mathématiques (2018-2019) - Haouati Chokri",
+      "notions": "Coniques, parabole et tangentes, congruences modulo 53, fonction réciproque, intégrales, suites et volume de révolution.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10814376952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10814376952/10814376952.pdf?t=1798876385",
+      "source_sha256": "475f3793eff21afab24b8a4c66526f5899c54d896141d9342e267bb563db12a0",
+      "correction_partielle": false,
+      "titre": "Devoir de Synthèse N°2 avec correction - Math - Bac Mathématiques (2018-2019) - Ghomriani Béchir",
+      "notions": "Statistiques, ajustements affine et exponentiel, suites, arithmétique, ellipse, probabilités, asymptotes et limites.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10729840952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10729840952/10729840952.pdf?t=1798876393",
+      "source_sha256": "643a41da2b2bd6a9786dd35c42520422469b768ab2d6814965cb68cb4a2eef73",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°2 avec correction - Math - Bac Mathématiques (2018-2019) - Fehri Bechir",
+      "notions": "Logarithme, exponentielle, sphère, plan, cercle de section, asymptotes, intégration par parties, aire",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9761631352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9761631352/9761631352.pdf?t=1798876400",
+      "source_sha256": "0cca059ce0657991cb841bb10fc9041aaa041a9bfd0ab292f11dbaaf3e7ba97e",
+      "correction_partielle": false,
+      "titre": "Baccalauréat 2010 – Session de contrôle avec correction de l’enseignant et errata - Bac Mathématiques - Hjaij Faouzi",
+      "notions": "Isométries, similitudes, étude de fonction, tangente, primitive, aire, sphère inscrite, congruences et binôme",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
     }
   ]
