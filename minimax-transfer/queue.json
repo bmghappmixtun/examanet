@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:45:06.766Z",
-  "total": 2014,
+  "date": "2027-01-02T07:46:27.999Z",
+  "total": 2015,
   "documents": [
     {
       "id": "3388511552",
@@ -20418,6 +20418,16 @@
       "titre": "Série N°3 avec correction - Révision mathématiques - Bac (2019-2020) - Fehri Béchir",
       "notions": "Nombres complexes, fonctions réciproques, équations différentielles, intégrales, géométrie de l’espace, sphère et probabilités",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "9616382452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616382452/9616382452.pdf?t=1798875952",
+      "source_sha256": "41d4740640be8678bd96a82cab01e7117239234287c2b05bfaf72acac74b3523",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Nombres complexes - Bac Toutes Sections (2014-2015) - Amine Touati",
+      "notions": "Affixes, modules, arguments, équations complexes, rotations, lieux géométriques ; errata ciblés et constructions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
     }
   ]
 }
