@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T06:54:08.205Z",
-  "total": 1902,
+  "date": "2027-01-02T06:58:02.169Z",
+  "total": 1915,
   "documents": [
     {
       "id": "3388511552",
@@ -19298,6 +19298,136 @@
       "titre": "Série de révision N°5 avec correction - Math - Bac Technique (2025-2026) - Slimen Lazher",
       "notions": "Équations complexes, trigonométrie, produits vectoriels, plans et sphères, logarithme, fonction réciproque et aires.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "11022941652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11022941652/11022941652.pdf?t=1798872888",
+      "source_sha256": "0f8b5036d76a17a004bfdb8d56b5139a5a09425d881580e87898aabc95f7844a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°9 corrigée - Coniques, similitudes et intégrales - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Parabole, ellipse, foyers, directrices, similitudes, symétrie glissante, exponentielle, logarithme, dérivées et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11301971152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301971152/11301971152.pdf?t=1798872909",
+      "source_sha256": "a4d31dd00d2a984f53a1285edb464a78518724fdb14d796b0427f48f12defe41",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Continuité et nombres complexes - Bac Mathématiques (2024-2025) - Aguir Imed",
+      "notions": "Nombres complexes, cocyclicité, bissectrices, limites, continuité, équation fonctionnelle, suites implicites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11304474052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11304474052/11304474052.pdf?t=1798872930",
+      "source_sha256": "f085ab84ebdb46cd0a075d013495cad30f6ff452b2795f1bfaa533ac24be12de",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°2 avec correction partielle - Bac Mathématiques (2020-2021) - Amri Lotfi",
+      "notions": "Probabilités, arithmétique, logarithme, intégrales, complexes, isométries, symétrie glissante",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11304474152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11304474152/11304474152.pdf?t=1798872941",
+      "source_sha256": "3fa04d6e23061f57ce44b5f3a91e0a449ce5fb73d61fb0f298457000478fac77",
+      "correction_partielle": true,
+      "titre": "Sujet de révision N°3 avec correction partielle - Math - Bac Mathématiques (2020-2021) - Amri Lotfi",
+      "notions": "Congruences, équations diophantiennes, complexes, isométries, probabilités, exponentielle, tangente et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11304473552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11304473552/11304473552.pdf?t=1798872955",
+      "source_sha256": "135c814e07b55b35cedbf1028248032693f984fb2f71dae1034f0c9d62319999",
+      "correction_partielle": true,
+      "titre": "Sujet de révision N°4 avec correction partielle - Math - Bac Mathématiques (2020-2021) - Amri Lotfi",
+      "notions": "Complexes, isométries, intégrales, congruences modulo 7, exponentielle, asymptotes, suites et limites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11304473652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11304473652/11304473652.pdf?t=1798872963",
+      "source_sha256": "6b20746602fc7da3813f313d06ec3cebd9a52b118b0fff6aee948f2f26c54590",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigée - Divisibilité dans Z - Math - Bac Mathématiques (2020-2021) - Amri Lotfi",
+      "notions": "Divisibilité, congruences, PGCD, puissances modulaires, récurrence, parité et équations diophantiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "3642312252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3642312252/3642312252.pdf?t=1798872993",
+      "source_sha256": "09d35a91b10dfdcc31b21677a51d8c705271e422929e1d11964f49f46194026f",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle - Bac Mathématiques (2010-2011) - Youssef Boulila",
+      "notions": "Arithmétique, géométrie dans l’espace, nombres complexes, similitudes, logarithme, réciproque, intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "3557917752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3557917752/3557917752.pdf?t=1798873000",
+      "source_sha256": "c838423f886618bb83dac4ae4bcadf2274978dcdd5825b66f99df1e41b923f2b",
+      "correction_partielle": false,
+      "titre": "Sujet de révision corrigé n°2 - Bac Mathématiques (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Similitudes, arithmétique, probabilités, loi exponentielle, logarithme, fonctions réciproques, suites d’intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "10469564452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469564452/10469564452.pdf?t=1798873021",
+      "source_sha256": "aa5213a676d5e3b22ede41831deff39c94133e7b5aad685f4069c39edf745789",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigée - Séance 3 - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Déplacements, antidéplacements, symétries glissantes, dérivabilité, asymptotes, théorème des accroissements finis et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574289352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574289352/10574289352.pdf?t=1798873029",
+      "source_sha256": "9a83db1ec758a91e79a019255f642549a1ccaccc9312ae144232ee122a344a86",
+      "correction_partielle": false,
+      "titre": "Série d’exercices corrigée - Séance 2 - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Dérivabilité, fonctions réciproques, suites monotones, limites, théorème des accroissements finis et encadrement.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10574289652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10574289652/10574289652.pdf?t=1798873036",
+      "source_sha256": "e823f6580c671b95d8e8d0bbba8cc2cca1373a217c92b52d321bed6430d46db9",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Séance 1 - Math - Bac Mathématiques (2017-2018) - Salah Hannachi",
+      "notions": "Ellipse, tangente, aire et volume, logarithme, dérivation, intégration par parties, encadrement et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9626445952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9626445952/9626445952.pdf?t=1798873054",
+      "source_sha256": "fc3bea14c5f34b67a8156be03735568b3e6c7163c87ae18d3f057162deb13ea1",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Mathématiques (2014-2015) - Afli Ahmed",
+      "notions": "Probabilités, statistiques, régression, ellipse, tangente, arithmétique, logarithme, exponentielle et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9626445752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9626445752/9626445752.pdf?t=1798873059",
+      "source_sha256": "349fd8abfcc3062d98e69a6a6341a3314f07ebb644df61b80f779ec973f97019",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Mathématiques (2014-2015) - Ben Hmidene Tarak",
+      "notions": "Arithmétique, logarithme, réciproque, intégrales, statistiques, probabilités, équations différentielles, aire et volume.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
     }
   ]
 }
