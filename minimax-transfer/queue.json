@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:11:16.063Z",
-  "total": 2077,
+  "date": "2027-01-02T08:15:29.621Z",
+  "total": 2078,
   "documents": [
     {
       "id": "3388511552",
@@ -21048,6 +21048,16 @@
       "titre": "Devoir de révision n°2 avec correction partielle - Math - Bac Sciences exp (2009-2010) - Abdelbasset Laataoui",
       "notions": "Complexes, ajustements affine et exponentiel, espace, fonction exponentielle, équations différentielles.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9669088352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9669088352/9669088352.pdf?t=1798877705",
+      "source_sha256": "7cec4ef37b3fc5a489fd769a16c7ad340dcfa5e7d00d051393a2a3f9b32060fe",
+      "correction_partielle": true,
+      "titre": "Série N°13 avec correction partielle - Arithmétique - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Nombres premiers, congruences, PGCD-PPCM, équations diophantiennes, suites et divisibilité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
     }
   ]
 }
