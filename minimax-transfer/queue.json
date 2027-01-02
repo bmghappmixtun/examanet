@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:46:46.060Z",
-  "total": 2144,
+  "date": "2027-01-02T08:51:08.994Z",
+  "total": 2149,
   "documents": [
     {
       "id": "3388511552",
@@ -21717,6 +21717,56 @@
       "correction_partielle": true,
       "titre": "Série d’exercices avec correction partielle - Géométrie dans l’espace - Bac Sciences exp (2013-2014) - Khalil Khammour",
       "notions": "Géométrie dans l'espace : QCM, projections, plans, sphères, tangence",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9628375652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9628375652/9628375652.pdf?t=1798879672",
+      "source_sha256": "976e296f862635575d5fb53b8d5cd3a85840ba697faba8668526bdbac5b52b86",
+      "correction_partielle": false,
+      "titre": "Série de révision n°2 avec correction complète - Math - Bac Sciences exp (2014-2015) - Salah Belhaj",
+      "notions": "Géométrie dans l’espace, produit vectoriel, tétraèdres, sphères, fonction exponentielle, bijection, tangente et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9615867052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615867052/9615867052.pdf?t=1798879680",
+      "source_sha256": "e03435b641526ac565653f67c2541cba19a3eb8a58704758761740023a9358fc",
+      "correction_partielle": true,
+      "titre": "Série de révision — Logarithmes avec correction partielle - Math - Bac Sciences exp (2014-2015) - Ameur Dhaouadi",
+      "notions": "Logarithmes, limites, dérivation, variations, équations, tangentes, asymptotes, intégration par parties et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6441282152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6441282152/6441282152.pdf?t=1798879713",
+      "source_sha256": "060256482a8f616b27e565c530005cb6da1050150b6d371664c0db77658cbba7",
+      "correction_partielle": true,
+      "titre": "Série n°19 avec correction partielle - Équations différentielles, intégrales, suites et probabilités - Bac Sciences expérimentales (2012-2013) - Ahmed Afli",
+      "notions": "Équations différentielles, intégrales, suites, probabilités, loi binomiale, fonction réciproque et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9599375152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9599375152/9599375152.pdf?t=1798879723",
+      "source_sha256": "b06ac172cc437bb578ec5c73934bb94b86dac05d1b602d69f2aa2da966e44146",
+      "correction_partielle": true,
+      "titre": "Série n°10 avec correction partielle - Complexes, suites et continuité - Bac Sciences expérimentales (2014-2015) - Ahmed Afli",
+      "notions": "Nombres complexes, lieux géométriques, suites récurrentes, limites, continuité, lecture graphique et composition.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9619188252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9619188252/9619188252.pdf?t=1798879732",
+      "source_sha256": "d446ee56654e0c223461e92ea840bcf7618a1468cad157735475ffb2be3048ed",
+      "correction_partielle": false,
+      "titre": "Sujet de révision n°1 avec correction - Nombres complexes - Bac Sciences expérimentales et techniques (2014-2015) - Ahmed Afli",
+      "notions": "Nombres complexes, QCM, lieux géométriques, équations polynomiales, arguments, cercles et transformations.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
