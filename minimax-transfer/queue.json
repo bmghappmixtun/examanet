@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T10:34:32.029Z",
-  "total": 2331,
+  "date": "2027-01-02T10:45:10.998Z",
+  "total": 2349,
   "documents": [
     {
       "id": "3388511552",
@@ -23588,6 +23588,186 @@
       "titre": "Devoir de contrôle n°1 avec correction interactive et errata ciblés - Bac Mathématiques (2016-2017) - Hamda Abbes",
       "notions": "Suites, limites, partie entière, nombres complexes, fonctions et correction interactive préservée.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9792454152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792454152/9792454152.pdf?t=1798886197",
+      "source_sha256": "7b0b7ff925b3cd780a96220d4a06ff5b4a7a30ab8e2594002da5affd3e710d90",
+      "correction_partielle": true,
+      "titre": "Série de révision n°1 avec corrigé enseignant et errata ciblés - Bac Mathématiques (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Coniques, foyers, directrices, paraboles, ellipses, hyperboles, asymptotes et tangentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792454752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792454752/9792454752.pdf?t=1798886229",
+      "source_sha256": "5388ee18fac87beaab46b6259d4fa8451d9fc39243bf2416cdf2f32bb69111f2",
+      "correction_partielle": false,
+      "titre": "Série de révision avec corrigé enseignant et complément - Bac Sciences techniques (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Produit scalaire, équations cartésiennes de plans, droites, distance et volume du tétraèdre.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792459352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792459352/9792459352.pdf?t=1798886264",
+      "source_sha256": "4caee2c106352cb83f2e76e57fa20e6c1189254fcc8efd15e12e741d40d4bb42",
+      "correction_partielle": true,
+      "titre": "Corrigé de la série n°6 avec errata ciblés - Bac Mathématiques (2013-2014) - Khalil Khammour",
+      "notions": "Primitives, domaines, fonctions composées, dérivation, parité et asymptotes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792467052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792467052/9792467052.pdf?t=1798886275",
+      "source_sha256": "5e449bdcdc5b0010cb5d72671c117a2db7a0b2e01cd3deba11ff37a0c51918bd",
+      "correction_partielle": false,
+      "titre": "Série de révision n°5 avec corrigé enseignant et complément - Bac Mathématiques (2014-2015) - Amine Touati",
+      "notions": "Probabilités, loi binomiale, suites, intégrales, volumes de révolution, exponentielle et étude de fonctions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "3557917852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3557917852/3557917852.pdf?t=1798886294",
+      "source_sha256": "f20549e554c0b4479771939ff13ef7acc816e061e3c0712b29e510ae71dcc595",
+      "correction_partielle": false,
+      "titre": "Série de révision n°3 avec corrigé enseignant et complément - Bac Mathématiques (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Similitudes directes et indirectes, probabilités, arithmétique, espace, intégrales et équations différentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2008-2013/"
+    },
+    {
+      "id": "9666217352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9666217352/9666217352.pdf?t=1798886381",
+      "source_sha256": "5aeb2bf9cdda755bb47a79c5f8c4ad0e444e985ba541a7f82c2a6e6ba23ddcf9",
+      "correction_partielle": true,
+      "titre": "Corrigé avec erratum de la série n°12 d’arithmétique - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "PGCD, PPCM, théorème de Fermat, congruences, équations diophantiennes et divisibilité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9666221252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9666221252/9666221252.pdf?t=1798886415",
+      "source_sha256": "9f1aaf3d3b7f7e57aead8fc46b78d2882a158451af3b3bb13e2a4b1cb723d717",
+      "correction_partielle": true,
+      "titre": "Corrigé avec erratum de la série n°14 d’arithmétique - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Récurrence, PGCD, Bézout, Gauss, congruences, équations diophantiennes et chiffrement de Hill.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9669088252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9669088252/9669088252.pdf?t=1798886427",
+      "source_sha256": "6d7002f69ee327590e678b9084dccfb64e665d996fe88c6de5171ce11c2db807",
+      "correction_partielle": true,
+      "titre": "Série n°4 de similitudes avec complément de correction - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Déplacements, rotations, similitudes directes et indirectes, centres, axes, formes complexes et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "10558169752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10558169752/10558169752.pdf?t=1798886491",
+      "source_sha256": "22838805640fb14dba98514313295fe00757e2c5fd7db52fdc8315e2b8f15aaa",
+      "correction_partielle": true,
+      "titre": "Série avec complément de correction - Espace et coniques - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Géométrie dans l’espace, plans, coniques, foyers et directrices.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10565985352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10565985352/10565985352.pdf?t=1798886510",
+      "source_sha256": "3146134732d028f07732c1179686d9c3f386e545ade0e147fd18015d92d331b6",
+      "correction_partielle": true,
+      "titre": "Série avec complément de correction - Logarithme et exponentielle - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Logarithme, exponentielle, intégrales, réciproque, suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "10568139152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10568139152/10568139152.pdf?t=1798886518",
+      "source_sha256": "683e23a16fe13d327eeda83416dfe725fd6df594a56f87986c74cfbe730abc72",
+      "correction_partielle": true,
+      "titre": "Série avec complément de correction - Arithmétique et intégrales - Bac Mathématiques (2017-2018) - Aymen Oueslati",
+      "notions": "Arithmétique, congruences, intégrales, suites intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9786723652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9786723652/9786723652.pdf?t=1798886545",
+      "source_sha256": "5c5a6821a29fbfa53e5917f63547039ad081badb2de23eb92d0cacc97cf6dac7",
+      "correction_partielle": false,
+      "titre": "Cours et exercices corrigés - Nombres complexes - Bac Mathématiques (2016-2017) - Med Migha",
+      "notions": "Nombres complexes, module, argument, calcul algébrique, lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9821134952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9821134952/9821134952.pdf?t=1798886556",
+      "source_sha256": "b60cdffee536cd90527b96efa9005d5ec7793609424c0c82488e8ac52f557c79",
+      "correction_partielle": true,
+      "titre": "Série avec complément de correction - Similitudes - Bac Mathématiques (2016-2017) - Med Migha",
+      "notions": "Similitudes directes et indirectes, rotations, homothéties, constructions géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11028289852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11028289852/11028289852.pdf?t=1798886572",
+      "source_sha256": "22680931fd809172a3bfd81b06e8413e4efd36c74ffeba288b637fbe1b1e0972",
+      "correction_partielle": true,
+      "titre": "Exercice corrigé avec précision - Probabilités - Bac Mathématiques (2019-2020) - Zaag Brahim Sedki",
+      "notions": "Probabilités conditionnelles, arbre, indépendance, loi binomiale et espérance.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11259609952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11259609952/11259609952.pdf?t=1798886587",
+      "source_sha256": "ce91134b28d6704511ba7ed8c4266eb364b23e6f9208c56ed1267ffc384bb4e7",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Fonctions composées et réciproques - Bac Mathématiques (2023-2024) - Ali Douma",
+      "notions": "Fonctions réciproques, variations, dérivabilité, trigonométrie, partie entière et équations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11301844352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301844352/11301844352.pdf?t=1798886604",
+      "source_sha256": "22680931fd809172a3bfd81b06e8413e4efd36c74ffeba288b637fbe1b1e0972",
+      "correction_partielle": true,
+      "titre": "Exercice corrigé avec précision - Probabilités - Bac Mathématiques (2019-2020) - Zaag Brahim Sedki",
+      "notions": "Probabilités conditionnelles, arbre, indépendance, loi binomiale et espérance.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301844552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301844552/11301844552.pdf?t=1798886619",
+      "source_sha256": "ce91134b28d6704511ba7ed8c4266eb364b23e6f9208c56ed1267ffc384bb4e7",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Fonctions composées et réciproques - Bac Mathématiques (2023-2024) - Ali Douma",
+      "notions": "Fonctions réciproques, variations, dérivabilité, trigonométrie, partie entière et équations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301849852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301849852/11301849852.pdf?t=1798886666",
+      "source_sha256": "586f933c5eac629eb8e242d13f937cdec9f4137c4f834a549e89e23eb19ef0d5",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Arithmétique - Bac Mathématiques (2024-2025) - Fethi Mhamdi",
+      "notions": "Divisibilité, PGCD, congruences, Bézout, Gauss, nombres premiers, équations diophantiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
     }
   ]
 }
