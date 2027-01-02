@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:07:48.976Z",
-  "total": 2071,
+  "date": "2027-01-02T08:11:16.063Z",
+  "total": 2077,
   "documents": [
     {
       "id": "3388511552",
@@ -20988,6 +20988,66 @@
       "titre": "Série corrigée avec errata ciblés - Logarithme népérien - Bac Sciences expérimentales (2017-2018) - Chaouki Bouzouraa",
       "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9414729452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9414729452/9414729452.pdf?t=1798877324",
+      "source_sha256": "a91922a3ae53194ea209ab39c29a77ce8970ce2811350a0a0e2a2242f084d55e",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac Sciences techniques (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, équations, inéquations, dérivation, variations, asymptotes, extrema et errata.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9792454652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792454652/9792454652.pdf?t=1798877348",
+      "source_sha256": "9adc6252ca8858990dabc7d5cefeec6f221830040a877df86a4a18aef263162f",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Logarithmes, suites et intégrales - Bac Mathématiques (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, limites, dérivées, intégrales, suites, volumes de révolution, réciproques et similitudes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9616383352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616383352/9616383352.pdf?t=1798877392",
+      "source_sha256": "c60ae9f46a1788f47265f8ef14fe651867d91426677dbb80fdaa51d583018549",
+      "correction_partielle": true,
+      "titre": "Série corrigée par l’enseignant avec errata ciblés - Logarithmes - Bac Toutes Sections (2014-2015) - Amine Touati",
+      "notions": "Logarithmes, dérivées, primitives, équations, domaines et compléments ciblés ; corrigé enseignant conservé.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9616383852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616383852/9616383852.pdf?t=1798877401",
+      "source_sha256": "0f44a22281f606248b971d928ae7144b79e8c00c684d521974becdf5e939d456",
+      "correction_partielle": true,
+      "titre": "Série corrigée de révision avec errata ciblés - Probabilités - Bac Toutes Sections (2014-2015) - Amine Touati",
+      "notions": "Probabilités conditionnelles, combinatoire, lois binomiale et exponentielle ; corrigé enseignant et errata ciblés non exhaustifs.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9616383052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616383052/9616383052.pdf?t=1798877430",
+      "source_sha256": "fda737e33ef9a5a38fbf4a6a98f92fddec3e8d79b56a3b9a398c74468e1eb648",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec errata ciblés - Fonction exponentielle - Bac Toutes Sections (2014-2015) - Amine Touati",
+      "notions": "Exponentielle, limites, asymptotes, variations, primitives, suites et tangentes ; errata ciblés et repères de programme.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "9572562652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572562652/9572562652.pdf?t=1798877451",
+      "source_sha256": "9f48f8d43711c6e2cbe1c5e6311e0767edd752c03bf73639eb1b0a061fb84f50",
+      "correction_partielle": true,
+      "titre": "Devoir de révision n°2 avec correction partielle - Math - Bac Sciences exp (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Complexes, ajustements affine et exponentiel, espace, fonction exponentielle, équations différentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
     }
   ]
 }
