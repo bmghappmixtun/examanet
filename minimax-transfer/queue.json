@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:43:10.645Z",
-  "total": 2136,
+  "date": "2027-01-02T08:44:51.813Z",
+  "total": 2139,
   "documents": [
     {
       "id": "3388511552",
@@ -21638,6 +21638,36 @@
       "titre": "Série n°8 avec corrigé enseignant partiel - Similitudes - Bac Mathématiques (2015-2016) - Ammar Bouajila",
       "notions": "Similitudes directes, indirectes, complexes, rotations, homothéties, transformations, suites géométriques.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "11301843852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301843852/11301843852.pdf?t=1798879415",
+      "source_sha256": "2d7a5db8df9ec620ab30843701e8673758b3ba0b1e5905a6700a3cb970d92c36",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Similitudes - Bac Mathématiques (2018-2019) - Mohamed Aoiaiti",
+      "notions": "Similitudes planes, rotations, symétries glissées, complexes, cercle de diamètre, lieu elliptique et constructions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301979052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301979052/11301979052.pdf?t=1798879435",
+      "source_sha256": "61e629adfac85480733476b028bac49628a11587378a1543e9295f034df7f22d",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Complexes - Math - Bac Sciences expérimentales (2020-2021) - Béchir Fehri",
+      "notions": "Nombres complexes, modules, arguments, équations, lieux et géométrie",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2021-2025/"
+    },
+    {
+      "id": "9657255852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9657255852/9657255852.pdf?t=1798879456",
+      "source_sha256": "7e44287593425736af97043813e2d34f36e6a3813adf4516966d50d695a82c48",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Limites et continuité / nombres complexes - Math - Bac Sciences expérimentales (2015-2016) - Belhaj Amara",
+      "notions": "Limites et continuité, variations, bijections, complexes, équations et géométrie plane",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
