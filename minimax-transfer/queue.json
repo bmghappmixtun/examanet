@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:24:04.014Z",
-  "total": 2217,
+  "date": "2027-01-02T09:28:06.893Z",
+  "total": 2232,
   "documents": [
     {
       "id": "3388511552",
@@ -22448,6 +22448,156 @@
       "titre": "Série corrigée n°3 d’arithmétique avec complément ciblé - Bac Mathématiques (2015-2016) - Ammar Bouajila",
       "notions": "PGCD, coprimalité, divisibilité, congruences, équations diophantiennes et petit théorème de Fermat.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "3634253652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634253652/3634253652.pdf?t=1798881878",
+      "source_sha256": "a2c106ee5a0620ec46726a0bd6a95b1a798c796c2a82b2d22e24e33881b24870",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Dérivabilité - Bac Sciences expérimentales (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Dérivabilité, continuité, fonctions composées, variations, théorème des accroissements finis et points d’inflexion.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3634253752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634253752/3634253752.pdf?t=1798881886",
+      "source_sha256": "a6e4617be3ecf88f111154404e9b14bd6a2e8ad72b19c1fdcc2026e565bd4622",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Équations différentielles - Bac Sciences expérimentales (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Équations différentielles, moyenne intégrale, suites géométriques, solutions transformées et étude de fonction.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3634253852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634253852/3634253852.pdf?t=1798881895",
+      "source_sha256": "6762464ba4ce1bf8845cbc627235296fe54b0e05eebd5c3ecd6a0b2d94ffed2e",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Études de fonctions - Bac Sciences expérimentales (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Études de fonctions, limites, asymptotes, symétries, fonctions réciproques, dérivation et variations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3634253952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634253952/3634253952.pdf?t=1798881906",
+      "source_sha256": "1a36ce54dce0d7443fe2a5f73b3539980b6860ae2c5d73b6458b98920b001835",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Fonction exponentielle - Bac Sciences expérimentales (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Fonction exponentielle, équations, limites, suites, intégrales et études de fonctions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3634254552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634254552/3634254552.pdf?t=1798881915",
+      "source_sha256": "4cd499d2a27b3a898808ddb19229cb1bfed9fa2a8470aabcf78f6fc813e79fb4",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Intégrales - Bac Sciences exp (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Primitives, calculs d’intégrales, suites d’intégrales, fonctions réciproques, aires et volumes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3634254952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634254952/3634254952.pdf?t=1798881929",
+      "source_sha256": "4542cd86b0a6d4678295de806f0fbb94cf49633c7e98899c3485471356518e66",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Primitives - Bac Sciences exp (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Primitives, linéarisation, dérivation de la réciproque, compositions et encadrement de suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3634254852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3634254852/3634254852.pdf?t=1798881939",
+      "source_sha256": "ef5f6eb4e2a90c77a806d98eb411714d19b391918f99740df9221d7231398979",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Continuité et limites - Bac Sciences exp (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Limites, continuité, lecture graphique, encadrements, partie entière, théorème des valeurs intermédiaires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3673281452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3673281452/3673281452.pdf?t=1798881949",
+      "source_sha256": "c310e04f3adc285060c0a982017e7d8e40d674f7d320804e78fbf2abe08501c6",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Fonction exponentielle - Bac Sciences exp (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Exponentielle, logarithme, primitives, intégrales, réciproques, variations, asymptotes et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3612326752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3612326752/3612326752.pdf?t=1798881961",
+      "source_sha256": "01a1a8721ec32236578efa2f5dd564425239beae4ba2a041c6e754583af44d1b",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Bac Sciences expérimentales (2010-2011) - Youssef Boulila",
+      "notions": "Études de fonctions logarithmiques et exponentielles, intégrales, nombres complexes, droites et plans dans l’espace.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3673281752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3673281752/3673281752.pdf?t=1798881970",
+      "source_sha256": "071744318735eabde38a4da90611dcc7b3d4ef18f5538507064d984200fdf09e",
+      "correction_partielle": false,
+      "titre": "Sujet de révision n°5 avec correction - Bac Sciences expérimentales (2010-2011) - Ahmed Tlich",
+      "notions": "QCM, nombres complexes, sphères et plans, suites intégrales, logarithme, exponentielle et étude de fonctions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3713226252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3713226252/3713226252.pdf?t=1798881983",
+      "source_sha256": "fc7e11c87be021d84313b9b3ca2889bc4c0c1553d6b42ef6f7bc50232862f515",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°1 avec correction partielle - Math - Bac (2010-2011) - Ahmed Afli",
+      "notions": "Exponentielle, dérivation, intégrales, suites, complexes, logarithmes, équations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3569539452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3569539452/3569539452.pdf?t=1798882025",
+      "source_sha256": "527730ee18842c02d3596c4983bb643d5c5ddfb13c98d09e51495ffb35476264",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Continuité et limites - Bac Sciences expérimentales (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Limites, continuité, fonctions définies par morceaux, valeurs intermédiaires, suites et lecture graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3698920952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3698920952/3698920952.pdf?t=1798882036",
+      "source_sha256": "8646ca80ba0e9127c3162253d523c47d9c16204bc15bcc56cfa994caa2655525",
+      "correction_partielle": true,
+      "titre": "Série n°3 avec correction partielle - Fonctions réciproques - Bac Sciences expérimentales et Mathématiques (2011-2012) - Mohamed Bellassoued",
+      "notions": "Bijectivité, fonctions réciproques, variations, dérivées, suites et symétrie graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3569539552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3569539552/3569539552.pdf?t=1798882045",
+      "source_sha256": "f896ed2a5c65035e1425dcb7d55b03f7ec19c6e6f72c76a1198da97edb6b2e45",
+      "correction_partielle": true,
+      "titre": "Cours et série avec correction partielle - Nombres complexes - Bac Sciences expérimentales (2010-2011) - Abdessattar El-Faleh",
+      "notions": "Nombres complexes, formes exponentielles, racines, barycentres, trigonométrie et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3680787452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3680787452/3680787452.pdf?t=1798882054",
+      "source_sha256": "cd4f91dc2ac16e25a1c2aab3019671d353aaf42d65ae02a90369bd2a118dbc91",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Limites et continuité - Bac Sciences expérimentales (2011-2012) - Mohamed Bellassoued",
+      "notions": "Limites, continuité, prolongements, partie entière, valeurs intermédiaires, équations, composées et points fixes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
