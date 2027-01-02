@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T10:00:12.383Z",
-  "total": 2291,
+  "date": "2027-01-02T10:06:05.347Z",
+  "total": 2305,
   "documents": [
     {
       "id": "3388511552",
@@ -23188,6 +23188,146 @@
       "titre": "Série corrigée avec compléments ciblés - Similitudes - Bac Mathématiques (2016-2017) - Mohamed Migha",
       "notions": "Similitudes directes et indirectes, transformations complexes, géométrie plane.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "11301844652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301844652/11301844652.pdf?t=1798884048",
+      "source_sha256": "86de27d02ac2ea19c96f1b447f5fad263cb3cf36d6a71ce0c4e2a6122b688d8d",
+      "correction_partielle": false,
+      "titre": "Sujet de révision avec correction - Bac Sciences expérimentales (2022-2023) - Ali Douma",
+      "notions": "Intégrales, suites, nombres complexes, carré, probabilités, logarithme, asymptotes et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301845452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845452/11301845452.pdf?t=1798884056",
+      "source_sha256": "0a8fd233198f9036db5e2205f9f87efb3d8f69f9936fa47f987d28fae8a3c090",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Équations différentielles - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Équations différentielles, solutions homogènes et particulières, polynômes, raccordement aux points singuliers.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301845552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845552/11301845552.pdf?t=1798884063",
+      "source_sha256": "8150e1d817f1b617865ccf976f918301d5d937c84b176db523be932a8cd2a578",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Logarithme, suites et intégrales - Bac Mathématiques (2019-2020) - Kamel Bel Asri",
+      "notions": "Logarithmes, suites, intégrales, fonctions, limites, dérivation et calcul d’aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "10556070852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10556070852/10556070852.pdf?t=1798884163",
+      "source_sha256": "8f4c887d0f348b617ad059a0edcdd398c874d98c194b1554d2365358bb1dcb31",
+      "correction_partielle": true,
+      "titre": "Série de révision avec corrigé enseignant et complément partiel - Analyse - Bac Sciences expérimentales (2017-2018) - Aymen Oueslati",
+      "notions": "Intégration, logarithmes, exponentielles, primitives et variations",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10562177652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10562177652/10562177652.pdf?t=1798884172",
+      "source_sha256": "cdff4fe4d8dffdf4d4d7e7ee3a5af9f9c4452e5f8bf2d2aa787e56b9766402a8",
+      "correction_partielle": true,
+      "titre": "Série de révision avec corrigé enseignant et complément partiel - Analyse - Bac Sciences expérimentales (2017-2018) - Aymen Oueslati",
+      "notions": "Analyse, limites, dérivation, variations, intégration et fonctions",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10565740252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10565740252/10565740252.pdf?t=1798884182",
+      "source_sha256": "30abc76daa14d5a1a5e912ad83d762c91628093fd578500fcf8b2d603885f3c3",
+      "correction_partielle": true,
+      "titre": "Série de révision avec corrigé enseignant et complément partiel - Probabilités - Bac Sciences expérimentales (2017-2018) - Aymen Oueslati",
+      "notions": "Probabilités, variables aléatoires, conditionnement et lois de probabilité",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10565740452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10565740452/10565740452.pdf?t=1798884219",
+      "source_sha256": "799c595bb93a22e80ab83fbb1e72e21dea7696a06bddb6c9af91da027cd8ea9f",
+      "correction_partielle": true,
+      "titre": "Série de révision avec corrigé enseignant et complément partiel - Probabilités et analyse - Bac Sciences expérimentales (2017-2018) - Aymen Oueslati",
+      "notions": "Probabilités, intégrales, exponentielles, dérivation et fonctions",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10570825652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10570825652/10570825652.pdf?t=1798884229",
+      "source_sha256": "baa1873480743a5f84f4c63b20019f7364d7449cc435b9cb0a9da868897ca50d",
+      "correction_partielle": true,
+      "titre": "Sujet de révision avec corrigé enseignant et complément partiel - Équations différentielles et probabilités - Bac Sciences expérimentales (2017-2018) - Aymen Oueslati",
+      "notions": "Équations différentielles, probabilités et lois de probabilité",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10570826352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10570826352/10570826352.pdf?t=1798884240",
+      "source_sha256": "1e9b574a76ddec95797e2945c2f7d9a0e81526d0fafdc021da067a0aa3684a75",
+      "correction_partielle": true,
+      "titre": "Série de révision avec corrigé enseignant et complément partiel - Exercices du Bac - Bac Sciences expérimentales (2017-2018) - Aymen Oueslati",
+      "notions": "Probabilités, logarithmes, équations différentielles, intégrales et exponentielles",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10555464052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555464052/10555464052.pdf?t=1798884279",
+      "source_sha256": "fcfe8d2dd3a926515a35fc9f8bccd00bd2541dc7db35f0cba58b49c4bb4ee575",
+      "correction_partielle": true,
+      "titre": "Série de révision n°2 avec corrigé enseignant et complément partiel - Bac Sciences exp. (2017-2018) - Aymen Oueslati",
+      "notions": "Produit vectoriel, plans, droites, sphères, cercle circonscrit et distances.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10555467152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555467152/10555467152.pdf?t=1798884295",
+      "source_sha256": "cd83e8d849ced414d91e8093e76dad31995fbf24be60106ef58937c006e8481c",
+      "correction_partielle": true,
+      "titre": "Série de révision n°3 avec corrigé enseignant et complément partiel - Bac Sciences exp. (2017-2018) - Aymen Oueslati",
+      "notions": "Logarithme, exponentielle, limites, intégrales, suites et fonctions réciproques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10556068752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10556068752/10556068752.pdf?t=1798884316",
+      "source_sha256": "ea2e5627d48a96c2ac59d8f461b8423db5e385def54617d4c5d74b39feb683e1",
+      "correction_partielle": true,
+      "titre": "Série de révision n°1 avec corrigé enseignant et complément partiel - Bac Sciences exp. (2017-2018) - Aymen Oueslati",
+      "notions": "Probabilités conditionnelles, arbres pondérés, formule des probabilités totales et dépistage.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469588952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469588952/10469588952.pdf?t=1798884324",
+      "source_sha256": "993d76ec3f50cacf01779efcf9b4461eb641d25f41cc3cbccda027381a9c6bd9",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Équations complexes - Bac Sciences exp (2017-2018) - Salah Hannachi",
+      "notions": "Racines complexes, équations polynomiales, forme exponentielle, lieux géométriques et quadrilatères.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469585652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469585652/10469585652.pdf?t=1798884331",
+      "source_sha256": "02a642407def82d89925255f07f90edfc3e0e0c77127327960088b628d14f08a",
+      "correction_partielle": false,
+      "titre": "Série n°10 avec correction - Bac Sciences exp (2017-2018) - Salah Hannachi",
+      "notions": "Géométrie de l’espace, sphères, études de fonctions, réciproques, primitives et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
     }
   ]
 }
