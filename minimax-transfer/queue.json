@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:20:52.793Z",
-  "total": 2091,
+  "date": "2027-01-02T08:23:34.650Z",
+  "total": 2100,
   "documents": [
     {
       "id": "3388511552",
@@ -21188,6 +21188,96 @@
       "titre": "Série avec corrigé et errata - Révision concours n°1 - Bac Sciences exp (2017-2018) - Salah Hannachi",
       "notions": "Nombres complexes, racines, carré, lieux géométriques, fonction réciproque, tangente, suite",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10742815652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10742815652/10742815652.pdf?t=1798878089",
+      "source_sha256": "a6d22a62c75e13b00df8a52f723045db2b90a2aa11b7a6b977f335cd4cf6cdc7",
+      "correction_partielle": true,
+      "titre": "Série d’exercices - Intégrale et logarithme népérien avec correction partielle - Math - Bac Sciences exp (2018-2019) - Aymen Oueslati",
+      "notions": "Variations, primitives, logarithme, asymptote oblique, réciproque, intégrale à borne variable et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10872715752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10872715752/10872715752.pdf?t=1798878096",
+      "source_sha256": "45ed175e5d76b578afc009a164ccd64dba9735dcbcd3c845397a65a0d0ea63d2",
+      "correction_partielle": true,
+      "titre": "Série n°3 avec correction partielle - Math - Bac Sciences exp (2019-2020) - Béchir Fehri",
+      "notions": "Lecture graphique, bijections et réciproques, complexes, racines, trigonométrie et factorisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10872717452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10872717452/10872717452.pdf?t=1798878103",
+      "source_sha256": "12cb1f64d0e79f8a815aff694279774bd7282be8bc6cfa5b6eed853b9d02f5d4",
+      "correction_partielle": true,
+      "titre": "Série n°8 avec correction partielle - Math - Bac Sciences exp (2019-2020) - Béchir Fehri",
+      "notions": "Nombres complexes, continuité, dérivation, asymptotes, fonction réciproque, suites et accroissements finis.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10608831152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10608831152/10608831152.pdf?t=1798878110",
+      "source_sha256": "a7bf142c0ea40a80c141444a78c9b44192549ce0504cc79c6579c96831ec7839",
+      "correction_partielle": true,
+      "titre": "Série d'exercices avec correction partielle - Math - Continuité et limites (1) - Bac Sciences exp (2018-2019) - Mersani Imed",
+      "notions": "Limites, encadrements, continuité, prolongement, asymptotes, théorème des valeurs intermédiaires et composition.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10610175152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10610175152/10610175152.pdf?t=1798878117",
+      "source_sha256": "e38c8631c2c1496254a5fa00ff9bfaba25a1fc9e023f0a0115882cbdf1b105be",
+      "correction_partielle": true,
+      "titre": "Série d'exercices avec correction partielle - Math - Continuité et limites (2) - Bac Sciences exp (2018-2019) - Mersani Imed",
+      "notions": "Limites, continuité, lecture graphique, prolongement, encadrements et théorème des valeurs intermédiaires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10610175352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10610175352/10610175352.pdf?t=1798878123",
+      "source_sha256": "bc2dde790dcc6a2c19a7441befe38dc14ab94ad98d5d96e9f9399bb3841a1781",
+      "correction_partielle": true,
+      "titre": "Série d'exercices avec correction partielle - Math - Continuité et limites (3) - Bac Sciences exp (2018-2019) - Mersani Imed",
+      "notions": "Limites, continuité, théorème des valeurs intermédiaires, encadrements et fonctions définies par morceaux.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10899180052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10899180052/10899180052.pdf?t=1798878131",
+      "source_sha256": "fa6148558cb1039dee90f98a15108bdb1841ea9fc63a3cc613b666c4f5966a20",
+      "correction_partielle": true,
+      "titre": "Série d'exercices N°10 Lycée pilote avec correction partielle - Math - Complexe fonction réciproque - Bac Sciences exp (2019-2020) - Fehri Béchir",
+      "notions": "Nombres complexes, dérivabilité, variations, réciproques, suites récurrentes et géométrie dans le plan.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10608831452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10608831452/10608831452.pdf?t=1798878139",
+      "source_sha256": "ed5c792c63fed6ba35d831e914ae5c0e1b7fc659c6fcd265adf761f91f6d280f",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Nombres complexes (série n°1) - Bac Sciences expérimentales (2018-2019) - Mersani Imed",
+      "notions": "Formes algébriques et exponentielles, arguments, trigonométrie, carrés, parallélogrammes, cercles et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10608831652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10608831652/10608831652.pdf?t=1798878153",
+      "source_sha256": "1291d3ff48a7b890b3f9322ebeb532b4b6ce47c56922bedf5e73661de4620d2a",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Nombres complexes (série n°2) - Bac Sciences expérimentales (2018-2019) - Mersani Imed",
+      "notions": "Formes exponentielles, arguments, carrés, rectangles, triangles, alignement, médiatrices et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
     }
   ]
 }
