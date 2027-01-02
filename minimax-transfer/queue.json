@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:44:51.813Z",
-  "total": 2139,
+  "date": "2027-01-02T08:46:46.060Z",
+  "total": 2144,
   "documents": [
     {
       "id": "3388511552",
@@ -21667,6 +21667,56 @@
       "correction_partielle": true,
       "titre": "Série avec correction partielle - Limites et continuité / nombres complexes - Math - Bac Sciences expérimentales (2015-2016) - Belhaj Amara",
       "notions": "Limites et continuité, variations, bijections, complexes, équations et géométrie plane",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9356838352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9356838352/9356838352.pdf?t=1798879518",
+      "source_sha256": "3e78345c9942ee7050c77b75812b723cf05c34946bd5f16b8dd6c8c39bb396b7",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Probabilités - Bac Sciences exp (2013-2014) - Khalil Khammour",
+      "notions": "Probabilités : arbres pondérés, probabilités conditionnelles, loi binomiale, loi exponentielle, espérance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6423854152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6423854152/6423854152.pdf?t=1798879526",
+      "source_sha256": "ddcb5ab38dab2a6c4f0126ca23a504681921707cf5e9858ac75e39961659d08f",
+      "correction_partielle": true,
+      "titre": "Série n°16 avec correction partielle - Logarithme, espace et intégrales - Bac Sciences exp (2012-2013) - Ahmed Afli",
+      "notions": "Logarithme, fonction réciproque, intégrales, volumes, sphères et limites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9591659052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9591659052/9591659052.pdf?t=1798879536",
+      "source_sha256": "95f280665bbe971394f61eb66ce7f7f4adda12d3b1fe93f54c435f2c120839fc",
+      "correction_partielle": true,
+      "titre": "Série n°1 avec correction partielle - Nombres complexes - Bac Sciences exp (2014-2015) - Khalil Khammour",
+      "notions": "Nombres complexes, calcul algébrique, lieux, arguments, transformations et projection oblique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6510980852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510980852/6510980852.pdf?t=1798879559",
+      "source_sha256": "9d350add8c2e87a2769fb9b607c3a526674e0eaf068b9e45f074979b5b54dfec",
+      "correction_partielle": true,
+      "titre": "Série n°6 avec correction partielle - Géométrie dans l’espace - Bac Sciences exp (2013-2014) - Khalil Khammour",
+      "notions": "Géométrie dans l'espace : produit vectoriel, plans, droites, sphères, distances, volumes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9318091252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9318091252/9318091252.pdf?t=1798879569",
+      "source_sha256": "dc8e3b1192d261bcee20c3f4a2ac8cd08944e2e1a253b6b5095dd4a7f7e0cb8c",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Géométrie dans l’espace - Bac Sciences exp (2013-2014) - Khalil Khammour",
+      "notions": "Géométrie dans l'espace : QCM, projections, plans, sphères, tangence",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
