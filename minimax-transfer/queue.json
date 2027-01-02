@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T06:49:54.496Z",
-  "total": 1896,
+  "date": "2027-01-02T06:52:30.518Z",
+  "total": 1901,
   "documents": [
     {
       "id": "3388511552",
@@ -19238,6 +19238,56 @@
       "titre": "Série de révision — Complexes et réciproque avec correction - Math - Bac Sciences et technique (2020–2021) - Ben Taieb Lotfi",
       "notions": "Équations complexes, arguments, parallélogrammes, orthogonalité, dérivée de la réciproque et point fixe.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "11358292052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358292052/11358292052.pdf?t=1798872700",
+      "source_sha256": "76a9ed9cb2537063d76d47f6552dc0ec476c0adbb4c44131cc085d57772dc70a",
+      "correction_partielle": false,
+      "titre": "Série de révision N°3 avec correction - Math - Bac Technique (2025-2026) - Slimen Lazher",
+      "notions": "Plans et sphères, produit vectoriel, nombres complexes, logarithme, exponentielle, tangente, intégration et volume de révolution.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
+    },
+    {
+      "id": "9905547952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9905547952/9905547952.pdf?t=1798872684",
+      "source_sha256": "6468de3bcd14373454dc3b7fb3d5145c2471fcac354c2034e513db0ee1406519",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°22 avec correction - Math - Bac Technique (2016-2017) - Salah Hannachi",
+      "notions": "Probabilités conditionnelles, loi binomiale, suites récurrentes, dérivées, asymptotes, intégrales, aires et volumes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "10880000152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10880000152/10880000152.pdf?t=1798872669",
+      "source_sha256": "23a30beeafc71631507225afc2796e6573508d181d86b9c9a5f329df9a043327",
+      "correction_partielle": false,
+      "titre": "Série de révision N°1 avec correction - Math - Bac Technique (2019-2020) - Fehri Bechir",
+      "notions": "Équations complexes, exponentielles, carré, cercle de diamètre, médiatrice, orthocentre, perpendicularité et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "10880000052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10880000052/10880000052.pdf?t=1798872662",
+      "source_sha256": "a070a913c427ab171f296e6d0706b52aa3ff608d2b9e3eefa0e44576649ba1cd",
+      "correction_partielle": false,
+      "titre": "Série Complexe N°1 avec correction - Math - Bac Technique (2019-2020) - Fehri Bechir",
+      "notions": "Équations complexes, formes exponentielles, triangles, cercles, transformation homographique, lieux, quotient et paramètre.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2018-2020/"
+    },
+    {
+      "id": "11358292152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358292152/11358292152.pdf?t=1798872702",
+      "source_sha256": "ea68803518c3f8288db49607c3bf0e5b312689379203bc9017328ab39634fa18",
+      "correction_partielle": false,
+      "titre": "Série d'exercices N°4 - Math Série de révision - Bac Technique (2025-2026) (6)",
+      "notions": "Mr Lazher Sliman",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2021-2025/"
     }
   ]
 }
