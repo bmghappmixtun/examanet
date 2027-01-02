@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:07:02.971Z",
-  "total": 2188,
+  "date": "2027-01-02T09:10:14.553Z",
+  "total": 2196,
   "documents": [
     {
       "id": "3388511552",
@@ -22158,6 +22158,86 @@
       "titre": "Intégrales et géométrie dans l’espace — Séance 2 avec correction partielle - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
       "notions": "Intégrales, suites, primitives, aires, volumes, sphères, plans et positions relatives.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9665660252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9665660252/9665660252.pdf?t=1798880853",
+      "source_sha256": "235914192327ed998c7709cadcfdc257badc898b0d0340167ea9ff68c0db9030",
+      "correction_partielle": true,
+      "titre": "Devoir de maison n°1 avec correction partielle - Bac Mathématiques (2015-2016) - Hamda Abbes",
+      "notions": "Fonctions réciproques, limites, dérivation, suites récurrentes, rotations, nombres complexes et asymptote oblique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9658013652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9658013652/9658013652.pdf?t=1798880860",
+      "source_sha256": "db3d9ad99804b0207f5731b26872e070b733bc3303eba3341c2e841646ffede7",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Suites numériques - Bac Mathématiques (2015-2016) - Hamda Abbes",
+      "notions": "Limites, encadrements, suites monotones et adjacentes, récurrences, points fixes, convergence et irrationalité.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9792454452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792454452/9792454452.pdf?t=1798880874",
+      "source_sha256": "da1976886cebc2ec515d28bb222fbe7d58af9193f47aa8e112239ca0eb6dfb8f",
+      "correction_partielle": false,
+      "titre": "Cours et exercices corrigés - Raisonnement par récurrence - Bac Mathématiques (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Initialisation, hérédité, inégalités, suites affines, divisibilité et somme par récurrence",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792454552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792454552/9792454552.pdf?t=1798880882",
+      "source_sha256": "e2c3cc177aee16cc82160954b165cbfc606c437c9ab36349635919d54fd5dca0",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac Mathématiques (2013-2014) - Chaouki Bouzouraa",
+      "notions": "Logarithmes, équations et inéquations, exponentielle, domaines, limites, dérivation, variations et asymptotes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792454952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792454952/9792454952.pdf?t=1798880890",
+      "source_sha256": "5ed1a5baae34834cea1c5a0359a210b6a75cbede2c1cf716e2fdac96bbcac6a6",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Probabilités, espace et exponentielle - Bac Mathématiques (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Géométrie dans l’espace, probabilités conditionnelles, loi binomiale, exponentielle, étude de fonctions et minimum.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792455052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792455052/9792455052.pdf?t=1798880898",
+      "source_sha256": "912c18242dffd77c13412a6b55420cd88b9c9ed18131392693a980e77d3d278f",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Exponentielle et logarithme - Bac Mathématiques (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Exponentielle, logarithme, études de fonctions, dérivation, limites, TVI, primitives et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792455552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792455552/9792455552.pdf?t=1798880908",
+      "source_sha256": "2a52c5131fe0002529502e2a27a09f50d8848ad96d3b2db3e99f42cb7701027a",
+      "correction_partielle": false,
+      "titre": "Série corrigée avec errata - Probabilités, exponentielle et arithmétique - Bac Mathématiques (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, loi binomiale, exponentielle, équation différentielle ; arithmétique modulaire en complément.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "10739150052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10739150052/10739150052.pdf?t=1798880920",
+      "source_sha256": "2d7a5db8df9ec620ab30843701e8673758b3ba0b1e5905a6700a3cb970d92c36",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Similitudes - Bac Mathématiques (2018-2019) - Mohamed Aoiaiti",
+      "notions": "Similitudes planes, rotations, symétries glissées, complexes, cercle de diamètre, lieu elliptique et constructions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
     }
   ]
 }
