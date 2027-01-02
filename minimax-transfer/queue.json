@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:12:22.758Z",
-  "total": 2200,
+  "date": "2027-01-02T09:18:10.072Z",
+  "total": 2209,
   "documents": [
     {
       "id": "3388511552",
@@ -22278,6 +22278,96 @@
       "titre": "Série n°2 avec correction - Logarithme népérien - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
       "notions": "Logarithme, dérivation, asymptotes, bijections, réciproques, intégration par parties, fonction intégrale, suites ; source Bac Sciences",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "9792466452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792466452/9792466452.pdf?t=1798881358",
+      "source_sha256": "1e4022c43d265a2a99fb8f5161f832249e8e47f97b98aceb00cc807fa2af80a0",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Arithmétique - Bac Mathématiques (2014-2015) - Amine Touati",
+      "notions": "Division euclidienne, congruences, PGCD, Bézout, Gauss, nombres premiers ; errata ciblés.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792466552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792466552/9792466552.pdf?t=1798881368",
+      "source_sha256": "f47095c9e3d6f8d4bfcafef64cc4907cb6067ef20f4f44263440ecc51c36d12d",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Calcul intégral - Bac Mathématiques (2014-2015) - Amine Touati",
+      "notions": "Primitives, intégrales, intégration par parties, aires, équations différentielles ; errata ciblés.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792466652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792466652/9792466652.pdf?t=1798881379",
+      "source_sha256": "9cddefa45f0f60cd20f0522334b3eb3e4069392cbb0006008a1d0714f14832fc",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Nombres complexes - Bac Mathématiques (2014-2015) - Amine Touati",
+      "notions": "Affixes, module, argument, équations, lieux, similitudes ; errata ciblés.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792466752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792466752/9792466752.pdf?t=1798881387",
+      "source_sha256": "1416bf82b282c283093858711349f8807142056a80158f22519cc20942a44671",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Fonction exponentielle - Bac Mathématiques (2014-2015) - Amine Touati",
+      "notions": "Exponentielle, limites, dérivation, asymptotes, intégrales, équations différentielles ; errata ciblés.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792466852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792466852/9792466852.pdf?t=1798881398",
+      "source_sha256": "6f3c91767c1641ccb2595881068805428a318608a7063f4774a17b97ec8c0b91",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Logarithmes - Bac Mathématiques (2014-2015) - Amine Touati",
+      "notions": "Logarithmes, domaines, dérivation, primitives, équations ; errata ciblés.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792466952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792466952/9792466952.pdf?t=1798881410",
+      "source_sha256": "c52cfcf48a9b4039cc1b00d8d3b56d33e462593b7699892a05467d563b2ad46e",
+      "correction_partielle": true,
+      "titre": "Série avec corrigé enseignant et errata ciblés - Probabilités - Bac Mathématiques (2014-2015) - Amine Touati",
+      "notions": "Probabilités conditionnelles, indépendance, dénombrement, lois ; errata ciblés et complément historique.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "9792464352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792464352/9792464352.pdf?t=1798881422",
+      "source_sha256": "b121da9efeef4d3ec6133197134b89651b255da9c8f75ee64b629b306005a134",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Géométrie dans l’espace - Bac Mathématiques (2013-2014) - Khalil Khammour",
+      "notions": "Plans, droites, produits vectoriels, sphères, distances, projections, barycentres, cubes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "6510893852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510893852/6510893852.pdf?t=1798881435",
+      "source_sha256": "2b78cd102376ad07b59fe1fb4d77890acaf2f2d88fb4a1ae7c9babbc066f814b",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°3 avec correction - Math - Bac Mathématiques (2011-2012) - J. Smairy",
+      "notions": "Probabilités, équations différentielles, intégrales, arithmétique, espérance, coniques, exponentielle.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11329510452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329510452/11329510452.pdf?t=1798881445",
+      "source_sha256": "b19b4732c1079130fe53fbe42e14027ff641aee564faa6962089777e3db39cae",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°3 avec correction partielle - Math - Bac Sciences expérimentales (2024-2025)",
+      "notions": "Probabilités, loi exponentielle, statistiques, Mayer, régression, équations différentielles, intégrales et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
     }
   ]
 }
