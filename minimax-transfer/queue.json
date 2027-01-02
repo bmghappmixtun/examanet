@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:09:33.586Z",
-  "total": 1935,
+  "date": "2027-01-02T07:14:26.409Z",
+  "total": 1938,
   "documents": [
     {
       "id": "3388511552",
@@ -19628,6 +19628,36 @@
       "titre": "Série d’exercices N°2 avec correction - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
       "notions": "Probabilités conditionnelles, indépendance, arbres, tirages sans remise, loi binomiale, seuils et espérance",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9859963152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859963152/9859963152.pdf?t=1798873955",
+      "source_sha256": "8419abdd9538a66b80ec8c663246f1f65649927f34892d2c4dede4a5ec9e1cc0",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Math - Probabilités - Bac Toutes Sections (2016-2017) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, arbres, loi binomiale et exponentielle, tirages, indépendance, géométrie de l’espace au programme Math",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9823048452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823048452/9823048452.pdf?t=1798873976",
+      "source_sha256": "7a3d840b2929c191591cd96e46008f6d8d5d501a563b2de0831a82b7c753b392",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Probabilités - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Probabilités conditionnelles, arbres, loi binomiale et exponentielle, tirages, indépendance, géométrie de l’espace au programme Math",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9823113352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9823113352/9823113352.pdf?t=1798873983",
+      "source_sha256": "db44060807612a5bbf226eea3379355fd1681d9b1c8da08dd6a117f748c51e67",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Statistiques - Bac Toutes Sections (2015-2016) - Bouzouraa Chaouki",
+      "notions": "Nuages, covariance, corrélation, régression affine, ajustements inverse et exponentiel, prévisions et erreur",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
     }
   ]
 }
