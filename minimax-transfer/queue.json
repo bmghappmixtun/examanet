@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:53:47.901Z",
-  "total": 2035,
+  "date": "2027-01-02T07:55:49.267Z",
+  "total": 2043,
   "documents": [
     {
       "id": "3388511552",
@@ -20628,6 +20628,86 @@
       "titre": "Baccalauréat 2010 – Session de contrôle avec correction de l’enseignant et errata - Bac Mathématiques - Hjaij Faouzi",
       "notions": "Isométries, similitudes, étude de fonction, tangente, primitive, aire, sphère inscrite, congruences et binôme",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164508352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164508352/11164508352.pdf?t=1798876464",
+      "source_sha256": "1309c6a14c6d4c0f922a20ab4e6e496e6ca1e86a2367c483ba69fff5afbf080f",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°1 avec correction - Math - Bac Sciences expérimentales (2019-2020) - El Fekih Nader",
+      "notions": "Nombres complexes, racines sixièmes, trigonométrie, fonctions réciproques, dérivabilité et lecture graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164508452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164508452/11164508452.pdf?t=1798876473",
+      "source_sha256": "931a070e38a0020d4f0e2fba1fa416f51e9495136bb95b282960259a93f241c8",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°1 avec correction - Math - Bac Sciences expérimentales (2019-2020) - Tlich Ahmed",
+      "notions": "Produit vectoriel, distances, volumes, nombres complexes, racines quatrièmes, suites récurrentes et trigonométrie.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164508552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164508552/11164508552.pdf?t=1798876484",
+      "source_sha256": "0785c838e295a478e84aec1e05e5b2ba0958fbeb6fd0f700a8b40bd8ab990d98",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°1 avec correction partielle - Math - Bac Sciences expérimentales (2020-2021) - Selmi Sofièn",
+      "notions": "Lecture graphique, dérivation, continuité, fonctions définies par morceaux, nombres complexes et ensembles de points.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11172524652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11172524652/11172524652.pdf?t=1798876493",
+      "source_sha256": "933d501c67254ae6de2170fd7ffdf4d5c57546f9f9edca22044ee73dfb2b67cb",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°3 avec correction partielle - Math - Bac Sciences expérimentales (2018-2019) - Dhouadi Nejib et Bellili Mongi",
+      "notions": "Exponentielle, asymptote, intégration par parties, équation différentielle, loi exponentielle et régression statistique.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11172524852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11172524852/11172524852.pdf?t=1798876500",
+      "source_sha256": "944c76ecae813d3b487e59dee884ce1570229a61e257a403f329b38053f4113a",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°2 avec correction - Math - Bac Sciences expérimentales (2018-2019) - Bellili Mongi",
+      "notions": "Géométrie dans l’espace, fonctions réciproques, intégration par parties, suites intégrales, plans et sphères.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11172525252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11172525252/11172525252.pdf?t=1798876507",
+      "source_sha256": "b3f01c0f35a37d7d54261004158aed55de4c4d3d9b8e7f60b0ac65fd39659691",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°1 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Bellili Mongi",
+      "notions": "Fonctions réciproques, dérivation, sinus, nombres complexes, losange, plan, distances et volumes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11232311552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11232311552/11232311552.pdf?t=1798876514",
+      "source_sha256": "56a653a889307f76b7fd7e6f15c67523b240739a36fbee81d5f07b695bab5e6f",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°1 avec correction partielle - Math - Bac Sciences expérimentales (2022-2023) - Mme Saloua",
+      "notions": "Dérivabilité, fonctions réciproques, trigonométrie, lecture graphique, suites récurrentes et nombres complexes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11278123252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11278123252/11278123252.pdf?t=1798876522",
+      "source_sha256": "00909a72fcdb2963b9c4feabcccbaa2fc75c72f6d0eadf957801e947e0a1a013",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°1 avec correction partielle - Math - Bac Sciences expérimentales (2023-2024) - Douma Ali",
+      "notions": "Lecture graphique, convexité, point fixe, suites récurrentes, nombres complexes, produit vectoriel et réciproques.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
     }
   ]
 }
