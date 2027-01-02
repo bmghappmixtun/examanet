@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:18:10.072Z",
-  "total": 2209,
+  "date": "2027-01-02T09:24:04.014Z",
+  "total": 2217,
   "documents": [
     {
       "id": "3388511552",
@@ -22368,6 +22368,86 @@
       "titre": "Devoir de synthèse n°3 avec correction partielle - Math - Bac Sciences expérimentales (2024-2025)",
       "notions": "Probabilités, loi exponentielle, statistiques, Mayer, régression, équations différentielles, intégrales et suites.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9766624152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9766624152/9766624152.pdf?t=1798881726",
+      "source_sha256": "8a859062161d116b224289b9bc66d95a02a3d807361214a90ae295d78c47137d",
+      "correction_partielle": true,
+      "titre": "Série corrigée de congruences avec errata ciblés - Bac Mathématiques (2015-2016) - Amine Touati",
+      "notions": "Congruences, restes, divisibilité, factorielles, récurrence et puissances modulaires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9765509952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9765509952/9765509952.pdf?t=1798881732",
+      "source_sha256": "1c16f223dcc8b92843f70b4ab53a262d6df0f9a086c0cca8094b21e3338bfa54",
+      "correction_partielle": true,
+      "titre": "Série corrigée d’arithmétique avec errata ciblés - Bac Mathématiques (2015-2016) - Amine Touati",
+      "notions": "Petit théorème de Fermat, congruences, théorèmes de Bézout et Gauss, équation diophantienne.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9765510252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9765510252/9765510252.pdf?t=1798881739",
+      "source_sha256": "e71c60a7e883a2fcae387aada917da2d1d09022e541ca37665c394eb5a8a315b",
+      "correction_partielle": true,
+      "titre": "Série corrigée de divisibilité avec errata ciblés - Bac Mathématiques (2015-2016) - Amine Touati",
+      "notions": "Divisibilité, divisions euclidiennes, nombres premiers, congruences et équations diophantiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9766624352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9766624352/9766624352.pdf?t=1798881745",
+      "source_sha256": "003f1bc66d0042e1bb1100269913ea0b9f1d28fb67353425cdc35f8a76507fa8",
+      "correction_partielle": true,
+      "titre": "Série corrigée de PGCD et PPCM avec errata ciblés - Bac Mathématiques (2015-2016) - Amine Touati",
+      "notions": "PGCD, PPCM, décomposition, équations diophantiennes, Bézout et arithmétique des complexes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9661430252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661430252/9661430252.pdf?t=1798881757",
+      "source_sha256": "80f6fc8cffa124999b614b440a2198200fe995c97282b7f4b44d286d81ccbb32",
+      "correction_partielle": true,
+      "titre": "Série corrigée n°2 d’arithmétique avec errata ciblés - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "PGCD, équations diophantiennes, théorème de Gauss, puissances et congruences.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9661430952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661430952/9661430952.pdf?t=1798881764",
+      "source_sha256": "3267e9326b8b56f1ae7cce28d82e85ddad21f26514209bb665759969aa28bf3e",
+      "correction_partielle": true,
+      "titre": "Série corrigée n°9 d’arithmétique avec errata ciblés - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "Racines rationnelles, décomposition, diviseurs, théorèmes de Bézout et Gauss, équations diophantiennes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9653925652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9653925652/9653925652.pdf?t=1798881771",
+      "source_sha256": "ba6a490cd976545d5f39d3cd1e3939ad91fcc02fae52b7853dd99ff1120c3748",
+      "correction_partielle": true,
+      "titre": "Série corrigée n°1 de nombres complexes avec errata ciblés - Bac Mathématiques (2015-2016) - Hamda Abbes",
+      "notions": "Nombres complexes, affixes, modules, arguments, rotations, orthogonalité, alignement et équations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9661430552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661430552/9661430552.pdf?t=1798881779",
+      "source_sha256": "ece9602cd6bbefd29d3efd7ae7d057702cf897701457a7736560ac5b52a9b26a",
+      "correction_partielle": true,
+      "titre": "Série corrigée n°3 d’arithmétique avec complément ciblé - Bac Mathématiques (2015-2016) - Ammar Bouajila",
+      "notions": "PGCD, coprimalité, divisibilité, congruences, équations diophantiennes et petit théorème de Fermat.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
     }
   ]
 }
