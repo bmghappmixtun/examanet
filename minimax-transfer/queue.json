@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:10:14.553Z",
-  "total": 2196,
+  "date": "2027-01-02T09:12:22.758Z",
+  "total": 2200,
   "documents": [
     {
       "id": "3388511552",
@@ -22238,6 +22238,46 @@
       "titre": "Série avec correction - Similitudes - Bac Mathématiques (2018-2019) - Mohamed Aoiaiti",
       "notions": "Similitudes planes, rotations, symétries glissées, complexes, cercle de diamètre, lieu elliptique et constructions.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
+    },
+    {
+      "id": "11301846952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301846952/11301846952.pdf?t=1798881037",
+      "source_sha256": "ce3a64b4bf17ffbb26604a751b9f30d24e7609b4ec3af47607035dbf5c498d60",
+      "correction_partielle": false,
+      "titre": "Série d’exercices n°4 avec correction - Primitives - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
+      "notions": "Primitives, compositions trigonométriques, parité, variations, fonctions réciproques, suites ; source Bac Sciences",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301847252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301847252/11301847252.pdf?t=1798881057",
+      "source_sha256": "c7cab64b560da1e8545e37714f13acbff12fc6cfb1d4b95b1b4b075755f9de54",
+      "correction_partielle": true,
+      "titre": "Série d’exercices n°1 avec correction partielle - Intégrales - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
+      "notions": "Intégration par parties, aires, rectangles, suites intégrales, fonctions réciproques, encadrements ; source Bac Sciences",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301847352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301847352/11301847352.pdf?t=1798881066",
+      "source_sha256": "f2efcafc6167882a288ee6c26ddc08fc9653e4ad22aa024bfcdd9447a1dd845c",
+      "correction_partielle": false,
+      "titre": "Série n°1 avec correction - Logarithme népérien - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
+      "notions": "Logarithme, dérivation, asymptotes, aires, intégration par parties, volume de révolution, encadrement ; source Bac Sciences",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301847452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301847452/11301847452.pdf?t=1798881074",
+      "source_sha256": "9152069abde6450a56fcac536f6dc85a2a5be4fd84114e6a55d97009d508acc2",
+      "correction_partielle": false,
+      "titre": "Série n°2 avec correction - Logarithme népérien - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
+      "notions": "Logarithme, dérivation, asymptotes, bijections, réciproques, intégration par parties, fonction intégrale, suites ; source Bac Sciences",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
     }
   ]
 }
