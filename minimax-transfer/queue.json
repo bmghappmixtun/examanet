@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:46:27.999Z",
-  "total": 2015,
+  "date": "2027-01-02T07:47:46.430Z",
+  "total": 2019,
   "documents": [
     {
       "id": "3388511552",
@@ -20428,6 +20428,46 @@
       "titre": "Série corrigée avec errata ciblés - Nombres complexes - Bac Toutes Sections (2014-2015) - Amine Touati",
       "notions": "Affixes, modules, arguments, équations complexes, rotations, lieux géométriques ; errata ciblés et constructions.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-informatique/"
+    },
+    {
+      "id": "11075491352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11075491352/11075491352.pdf?t=1798876023",
+      "source_sha256": "a90d7616673474b8076dde49d9bb8b4817c4c4a35a4836791911056cb0e3d064",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences expérimentales (2020-2021) - Meddeb Tarek",
+      "notions": "Nombres complexes, formes exponentielles, lieux, rectangle, centre de gravité, limites, continuité et TVI.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11262393052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11262393052/11262393052.pdf?t=1798876030",
+      "source_sha256": "77c73ccfdd75de257873fa3e7b35e2f95bb1f3dc5bb771162a05d8b22ef4912e",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences expérimentales (2023-2024) - Kayel Moncef",
+      "notions": "Suites récurrentes, encadrement, nombres complexes, parallélogramme, lieux géométriques, limites et continuité.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11300025752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11300025752/11300025752.pdf?t=1798876037",
+      "source_sha256": "db2ebcbbec7d1d8283ddeab3774b05debd7a05734261be09fc5a30ee73f86d36",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec correction partielle - Math - Bac Sciences expérimentales (2016-2017) - Fatnassi Bechir",
+      "notions": "Limites, dérivabilité, lecture graphique, compositions, lieux complexes et équations.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11300025852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11300025852/11300025852.pdf?t=1798876045",
+      "source_sha256": "515172cbb6aff0e18cf1c8c25106a7db8af32a0924851b915374879573c53e9e",
+      "correction_partielle": false,
+      "titre": "Devoir de contrôle n°1 avec correction et errata - Math - Bac Sciences expérimentales (2017-2018) - Fatnassi Bechir",
+      "notions": "Lecture graphique, fonctions composées et réciproques, limites, dérivabilité, complexes et accroissements finis.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
     }
   ]
 }
