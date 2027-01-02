@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:57:32.768Z",
-  "total": 2047,
+  "date": "2027-01-02T07:59:46.648Z",
+  "total": 2053,
   "documents": [
     {
       "id": "3388511552",
@@ -20748,6 +20748,66 @@
       "titre": "Devoir de contrôle n°1 avec correction - Math - Bac Sciences expérimentales (2025-2026) - Ouerghi Chokri",
       "notions": "Nombres complexes, géométrie du plan, trigonométrie, continuité, limites, image et valeurs intermédiaires.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "11329509452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11329509452/11329509452.pdf?t=1798876693",
+      "source_sha256": "d077d3f8dde809c4a2098dd88688609c34e8b382bada9bd2e079ca586dbf3735",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°2 avec correction partielle - Math - Bac Sciences exp (2024-2025) - Douma Ali",
+      "notions": "Probabilités, plans et sphère, réciproque, intégration, variations et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11344313352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11344313352/11344313352.pdf?t=1798876704",
+      "source_sha256": "3d2ec03bb685850fb0611e690b5cf8d482e66eb8e61d343db9cce72f47beaa2b",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°2 avec correction partielle - Math - Bac Sciences exp (2025-2026) - Chokri Ouerghi",
+      "notions": "Probabilités conditionnelles, suites d’intégrales, volume, logarithme, variations et construction graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11344313452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11344313452/11344313452.pdf?t=1798876715",
+      "source_sha256": "9b5b02bc0a4d880aa44184d58643e04b6065c5982e32fdc9a463b56eae7d3528",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°2 avec correction partielle - Math - Bac Sciences exp (2025-2026) - Mahmoud Mahmoudi",
+      "notions": "Logarithmes, dérivées, intégrales et suites, espace, sphère, probabilités.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9572543152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572543152/9572543152.pdf?t=1798876722",
+      "source_sha256": "60e226ab58fcaa5f4583070c2ef4a7cab87aeef2dc054aee82b261065f9611ec",
+      "correction_partielle": true,
+      "titre": "Devoir de révision n°2 avec correction partielle - Math - Bac Sciences exp (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Complexes, ajustements affine et exponentiel, espace, fonction exponentielle, équations différentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9624968252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9624968252/9624968252.pdf?t=1798876746",
+      "source_sha256": "1f4ebae273666f8c76bb61f5baa9a859b2a738a58a7772450fa8aaa2845a55f5",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°3 avec correction partielle - Math - Bac Sciences exp (2011-2012) - Ltifi, Hamdi, Missaoui, Barhoumi et Mhamdi",
+      "notions": "Fonction réciproque, logarithmes, loi exponentielle, intégrales, suites, équation différentielle, régression.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11358254452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11358254452/11358254452.pdf?t=1798876754",
+      "source_sha256": "0ca5ca427189901dcc9ae84971910632fcfda258f18705a9f551f106a64796f7",
+      "correction_partielle": true,
+      "titre": "Devoir de Synthèse N°3 avec correction partielle - Math - Bac Sciences expérimentales (2025-2026) - Ouerghi Chokri",
+      "notions": "Régression, probabilités, loi exponentielle, équations différentielles, fonctions réciproques, intégrales, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
     }
   ]
 }
