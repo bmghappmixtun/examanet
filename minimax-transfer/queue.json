@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T07:33:13.924Z",
-  "total": 1982,
+  "date": "2027-01-02T07:35:36.216Z",
+  "total": 1986,
   "documents": [
     {
       "id": "3388511552",
@@ -20098,6 +20098,46 @@
       "titre": "Série d’exercices avec correction - Math - Suites réelles et équations complexes, séance 2 - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
       "notions": "Suites réelles, récurrence, suites adjacentes, limites, équations à coefficients complexes, racines et forme exponentielle.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9628373152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9628373152/9628373152.pdf?t=1798875275",
+      "source_sha256": "4e1a6a44775f298be33c45d2fd9539f3347052baac24c5c011fe00493f695293",
+      "correction_partielle": false,
+      "titre": "Série n°3 - Suites et intégrales avec correction et errata - Math - Bac Sciences expérimentales (2014-2015) - Belhaj Salah",
+      "notions": "Suites récurrentes, suites géométriques, logarithmes, majoration, intégrales, exponentielle et variations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9627643252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9627643252/9627643252.pdf?t=1798875282",
+      "source_sha256": "0d70a3e1f9e1009af6bdcf30eb78d8b0af1b2b791ab7716528e508ea89ae26ce",
+      "correction_partielle": false,
+      "titre": "Série n°1 - Complexes et logarithmes avec correction - Math - Bac Sciences expérimentales (2014-2015) - Belhaj Salah",
+      "notions": "Lieux et équations complexes, rectangle et triangle équilatéral, logarithme, asymptotes, variations et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9628374752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9628374752/9628374752.pdf?t=1798875294",
+      "source_sha256": "bc66335e3fe1d376ce14038d95455bd894e177e78489d0dc0a61218c9a7cdca5",
+      "correction_partielle": false,
+      "titre": "Série n°4 - Statistiques et suites avec correction - Math - Bac Sciences expérimentales (2014-2015) - Belhaj Salah",
+      "notions": "Statistiques à deux variables, corrélation, régressions de Mayer et des moindres carrés, logarithmes et suites.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9623488652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9623488652/9623488652.pdf?t=1798875301",
+      "source_sha256": "e9799a276655f4b5bf1415ca07104e0c98b1edfa4563710993277d380c67d102",
+      "correction_partielle": false,
+      "titre": "Série n°2 - Logarithme avec correction et errata - Math - Bac Sciences expérimentales (2014-2015) - Belhaj Salah",
+      "notions": "Logarithmes, limites, dérivées, tangentes, intégrales, asymptotes, suites intégrales et distance minimale.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
 }
