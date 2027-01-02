@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:54:49.207Z",
-  "total": 2157,
+  "date": "2027-01-02T09:00:36.441Z",
+  "total": 2176,
   "documents": [
     {
       "id": "3388511552",
@@ -21847,6 +21847,196 @@
       "correction_partielle": true,
       "titre": "Série corrigée avec réserves — Logarithmes, exponentielles et équations différentielles - Math - Bac Sciences exp (2015-2016) - Chaouki Bouzouraa",
       "notions": "Logarithmes, exponentielles, puissances, équations, dérivées, primitives, limites, probabilités et équations différentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9610858452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9610858452/9610858452.pdf?t=1798880114",
+      "source_sha256": "f2ab3c6b9257a41c59b3161963cecf7dde5658a3a725f7d99a65a4185eec441a",
+      "correction_partielle": false,
+      "titre": "Série avec corrigé N°11 - Math : Géométrie dans l’espace - Bac Sciences exp (2014-2015) - Khalil Khammour",
+      "notions": "Géométrie de l’espace, produits vectoriels, plans, droites, sphères, distances et volumes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9613869752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9613869752/9613869752.pdf?t=1798880125",
+      "source_sha256": "d8aa1c8805afa979918d278fc24e1eac738196496e01f03e072d428fdfd1f29e",
+      "correction_partielle": false,
+      "titre": "Série avec corrigé - Math : fonction logarithme - Bac Sciences exp (2014-2015) - Khalil Khammour",
+      "notions": "Logarithme, intégrales, limites, suites et étude de fonctions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9619189152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9619189152/9619189152.pdf?t=1798880134",
+      "source_sha256": "8fc2af51996be520972211fbdaf6b191a0511b6c62ae3cfa778972bb82a1905f",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°2 avec correction partielle - Bac Sciences expérimentales (2014-2015) - Ahmed Afli",
+      "notions": "Bijection réciproque, intégrales, suites, logarithme, asymptotes, sphère, plan et volume.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9619189852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9619189852/9619189852.pdf?t=1798880146",
+      "source_sha256": "ff9f2d269bc4c3943a0626b2611a4f16ff02843c6849d5ea92627795c8dbb2f5",
+      "correction_partielle": true,
+      "titre": "Série fonction exponentielle avec correction partielle - Bac Sciences expérimentales (2014-2015) - Ahmed Afli",
+      "notions": "Fonctions exponentielles et logarithmiques, asymptotes, tangentes, inflexion, réciproque et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3746633052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3746633052/3746633052.pdf?t=1798880154",
+      "source_sha256": "6fc2337e4e7881472aa98eab04d3071c1f86491f6001caf64ac0fd89e62ed0ab",
+      "correction_partielle": true,
+      "titre": "Série d’exercices n°1 avec correction partielle - Bac Sciences expérimentales (2011-2012) - Abderrazek Mhamdi",
+      "notions": "Fonctions logarithmiques et exponentielles, réciproque, asymptotes, intégrales, suites et point fixe.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9629877552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9629877552/9629877552.pdf?t=1798880164",
+      "source_sha256": "6f846ac7c77c19a93586ede81317a9cab8e6034ce50d2833d2c4da309768a870",
+      "correction_partielle": false,
+      "titre": "Série de révision n°5 avec correction complète - Math - Bac Sciences exp (2014-2015) - Salah Belhaj",
+      "notions": "Équations différentielles, probabilités conditionnelles, loi binomiale, loi exponentielle, espérance, variance et écart type.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9615867752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615867752/9615867752.pdf?t=1798880172",
+      "source_sha256": "1ad4a069cccb63d8e25fb83cfe4949c4a9a8faa866c60c13652126f3b2bf0ea7",
+      "correction_partielle": true,
+      "titre": "Série de révision — Exponentielles avec correction partielle - Math - Bac Sciences exp (2014-2015) - Ameur Dhaouadi",
+      "notions": "Exponentielle, bijection et réciproque, limites, tangentes, intégrales, asymptotes, suites et équations.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9318093352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9318093352/9318093352.pdf?t=1798880181",
+      "source_sha256": "94787ecc4c0faa18c8c3dccd57e51058c0560ffd0af4145997eb1822ac9a5efe",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Fonction logarithme - Math - Bac Sciences exp (2013-2014) - Khalil Khammour",
+      "notions": "Fonction logarithme, limites, dérivées, bijections, intégrales et suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6510980452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510980452/6510980452.pdf?t=1798880191",
+      "source_sha256": "971fcdc6ecd25cd0c81b3ee1e649b4692ca2b13718ed6a47b23ef92b9c7c04b2",
+      "correction_partielle": false,
+      "titre": "Série avec correction et errata - Fonctions, primitives et espace - Bac Sciences exp (2013-2014) - Khalil Khammour",
+      "notions": "Fonctions réciproques, dérivabilité, primitives, asymptotes, géométrie de l’espace, tétraèdre et QCM.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9661429952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9661429952/9661429952.pdf?t=1798880206",
+      "source_sha256": "2429045ec78e84bc02b2ad52dec31061ed6d0486771d88623db49a6715b3f484",
+      "correction_partielle": false,
+      "titre": "Série n°4 avec correction et errata - Suites réelles - Bac Sciences expérimentales (2015-2016) - Khalil Khammour",
+      "notions": "Suites récurrentes, monotonie, convergence, encadrements, suites adjacentes, sommes télescopiques et points fixes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "3557918252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/3557918252/3557918252.pdf?t=1798880214",
+      "source_sha256": "9f48f8d43711c6e2cbe1c5e6311e0767edd752c03bf73639eb1b0a061fb84f50",
+      "correction_partielle": true,
+      "titre": "Devoir de révision n°2 avec correction partielle - Math - Bac Sciences exp (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Complexes, ajustements affine et exponentiel, espace, fonction exponentielle, équations différentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9423722652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423722652/9423722652.pdf?t=1798880279",
+      "source_sha256": "858526877f8a865603c458525e0972ba16fc75354efdfd9f6790cc25ecec3300",
+      "correction_partielle": false,
+      "titre": "Série avec correction et errata - Logarithme et exponentielle - Bac Sciences expérimentales (2013-2014) - Anis Bouzouraa",
+      "notions": "Domaines et dérivées, limites, équations et inéquations, fonctions par morceaux, asymptotes, bijection et réciproque",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9423722952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9423722952/9423722952.pdf?t=1798880287",
+      "source_sha256": "a88a0f442a59188f44a42031042548db41beca23dd64e1e32c8da1a4a50510e6",
+      "correction_partielle": false,
+      "titre": "Série avec correction et errata - Logarithme et exponentielle (2) - Bac Sciences expérimentales (2013-2014) - Anis Bouzouraa",
+      "notions": "Exponentielle, logarithme, fonctions par morceaux, asymptotes, bijections, réciproques et suites récurrentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9430353452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9430353452/9430353452.pdf?t=1798880303",
+      "source_sha256": "f28f464bf39d27822f752a8465371ab61bc8987287ba831dab00210b1df13d58",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Suites réelles - Bac Sciences expérimentales (2013-2014) - Anis Bouzouraa",
+      "notions": "Suites géométriques, récurrence, point fixe, contraction, précision, sommes, encadrement et décroissance",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9688006152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9688006152/9688006152.pdf?t=1798880314",
+      "source_sha256": "cd792a73f8d6ad942ddba51ee7918cf916731f2d63596a077784e8d96b90b51e",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Probabilités III - Bac Sciences expérimentales (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, indépendance, loi binomiale, espérance, variance, suites probabilistes, dénombrement et estimation",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9616850552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616850552/9616850552.pdf?t=1798880325",
+      "source_sha256": "bce18fe5fecf564990b9a98b36f1b1c2af9799b9f79c05d008596682bee97dfd",
+      "correction_partielle": false,
+      "titre": "Série de révision n°17 avec correction - Primitives et intégrales - Bac Sciences expérimentales (2014-2015) - Chaouki Bouzouraa",
+      "notions": "Primitives, fonctions composées, conditions initiales, intégrales, encadrements, suites intégrales, aires et volumes de révolution",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6485442352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6485442352/6485442352.pdf?t=1798880337",
+      "source_sha256": "1c59172450e63e97ee8d4c6215368fe85bdd785c0217ed92d0a1125b0b86aa8f",
+      "correction_partielle": false,
+      "titre": "Série n°1 avec correction - Nombres complexes - Bac Sciences exp (2012-2013) - Khalil Khammour",
+      "notions": "Forme algébrique, modules, arguments, conjugués, lieux géométriques, médiatrices et images de cercles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6485442452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6485442452/6485442452.pdf?t=1798880357",
+      "source_sha256": "894abe6ea8c1fae24454b12ed7dee52d1c6a4ee65ab35f076db204b15c191827",
+      "correction_partielle": true,
+      "titre": "Série n°2 avec correction partielle - Nombres complexes - Bac Sciences exp (2012-2013) - Khalil Khammour",
+      "notions": "Conjugués, points fixes, lieux géométriques, carré, modules, arguments, puissances et formes exponentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "6510980152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/6510980152/6510980152.pdf?t=1798880369",
+      "source_sha256": "df22d36a2d50d40eb834d83f235aade46a9fc52bfd642c3e545434871f4d7d54",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Intégrales - Bac Sciences exp (2013-2014) - Khalil Khammour",
+      "notions": "Primitives, intégrales, aires, suites d’intégrales, réciproques, lectures graphiques et variations.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
     }
   ]
