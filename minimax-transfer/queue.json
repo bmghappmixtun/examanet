@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:28:06.893Z",
-  "total": 2232,
+  "date": "2027-01-02T09:32:17.753Z",
+  "total": 2236,
   "documents": [
     {
       "id": "3388511552",
@@ -22598,6 +22598,46 @@
       "titre": "Série avec correction - Limites et continuité - Bac Sciences expérimentales (2011-2012) - Mohamed Bellassoued",
       "notions": "Limites, continuité, prolongements, partie entière, valeurs intermédiaires, équations, composées et points fixes.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10702869152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10702869152/10702869152.pdf?t=1798882238",
+      "source_sha256": "bde58fe268a37d106bd556685f3ece418275ed4e5a814ead0a5b9abeb8b15849",
+      "correction_partielle": true,
+      "titre": "Série espace n°1 avec correction partielle - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
+      "notions": "Géométrie de l’espace, coplanarité, plans, droites, projections et distances",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10754765552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10754765552/10754765552.pdf?t=1798882250",
+      "source_sha256": "a4ac75bcd212b4e254b97044161c324311efa366eb1cfb4ec79c95c5cc8a653a",
+      "correction_partielle": false,
+      "titre": "Sujet de révision n°1 avec correction - Logarithmes et intégrales - Bac Sciences, Math et Technique (2018-2019) - Aymen Oueslati",
+      "notions": "Logarithmes, dérivation, intégration, réciproque, symétrie et suites intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10872711052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10872711052/10872711052.pdf?t=1798882260",
+      "source_sha256": "739a0383df57e91de4dbb6cd756d7c3b869f6e37924ca4e4e64e57df6e3361d3",
+      "correction_partielle": true,
+      "titre": "Série de révision n°1 avec correction partielle - Complexes, limites et continuité - Bac Sciences expérimentales (2019-2020) - Béchir Fehri",
+      "notions": "Nombres complexes, limites, continuité, dérivation, théorème des valeurs intermédiaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "10872716952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10872716952/10872716952.pdf?t=1798882279",
+      "source_sha256": "5ffb5804679dc68c419373825c68160efb3773934dcead1efcf6a8824246702a",
+      "correction_partielle": true,
+      "titre": "Série de révision n°6 avec correction partielle - Limites, continuité et suites - Bac Sciences expérimentales (2019-2020) - Béchir Fehri",
+      "notions": "Limites, continuité, dérivabilité, suites, théorème des valeurs intermédiaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
     }
   ]
 }
