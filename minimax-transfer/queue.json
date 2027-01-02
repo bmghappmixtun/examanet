@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-01T13:42:46.478Z",
-  "total": 1886,
+  "date": "2027-01-02T06:49:54.496Z",
+  "total": 1896,
   "documents": [
     {
       "id": "3388511552",
@@ -19138,6 +19138,106 @@
       "titre": "Série d’exercices avec correction partielle - Intégrales - Bac Sciences expérimentales (2013-2014) - Bouzouraa Anis",
       "notions": "Primitives, intégrales définies, intégration par parties, suites d’intégrales, aire et volume de révolution.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10590296152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10590296152/10590296152.pdf?t=1798872477",
+      "source_sha256": "f7cfeccdf39096aca9213412dc680f92626895950736e471cb4dd744fa506b06",
+      "correction_partielle": true,
+      "titre": "Série d’exercices avec correction partielle - Math - Nombres complexes et géométrie dans l’espace - Bac Sciences expérimentales (2017-2018) - Oueslati Aymen",
+      "notions": "Points fixes, formes exponentielles, racines complexes, triangles, losanges, plans, sphère tangente et intersection.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10336857052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10336857052/10336857052.pdf?t=1798872483",
+      "source_sha256": "ddc4c2c2eedf3283a0ba2a2091a70962186a9d7e55536b2d61fd2a8fea5d745a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices N°4 avec correction - Nombres complexes - Bac Sciences expérimentales (2017-2018) - Karmous Abdelhamid",
+      "notions": "Formes exponentielles, modules et arguments, cosinus et sinus exacts, somme et quotient, rectangle et losange.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9855475752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9855475752/9855475752.pdf?t=1798872490",
+      "source_sha256": "7c0030df04c7c755976c71f21fb5054b86b6e85f2f7aa95b626efde548ad172e",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Fonction logarithme - Bac Sciences expérimentales (2016-2017) - Karmous Abdelhamid",
+      "notions": "Logarithme népérien, réciproque, symétrie, asymptote oblique, tangente et intégration par parties.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9859957752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9859957752/9859957752.pdf?t=1798872498",
+      "source_sha256": "392b0494bab6c01a208b734a1becba4580bd8affa86c7ab9ea35727bc7eb78d5",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Fonction logarithme népérien - Bac Sciences expérimentales (2016-2017) - Karmous Abdelhamid",
+      "notions": "Fonctions logarithmiques, variations, tangentes, asymptotes, continuité, intégration par parties, suites intégrales et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9595884652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9595884652/9595884652.pdf?t=1798872515",
+      "source_sha256": "2aded04b1a48dbe53221e19cde8d1f1fb6b98718ecf201bb900fd56fab657b0a",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et erratum - Nombres complexes - Bac Sciences expérimentales (2014-2015) - Bouzouraa Anis",
+      "notions": "Affixes, formes trigonométriques, lieux géométriques, rectangle, arguments, transformation complexe, image d’un cercle.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9604326852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9604326852/9604326852.pdf?t=1798872523",
+      "source_sha256": "fe45121d8e3df1d1a5dc3d1be0bc34ea53fa4b3e949ca176fcb0d111c1433cb3",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction - Espace et dérivabilité - Bac Sciences expérimentales (2014-2015) - Bouzouraa Anis",
+      "notions": "Produit vectoriel, aire, distance et volume, droites et plans, dérivabilité, TVI, symétrie, variations et accroissements finis.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9615868852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9615868852/9615868852.pdf?t=1798872530",
+      "source_sha256": "35fd62c7768801aa3f9bbce2bbcbb5aefaa524e5700a55719e1d7692031bce6d",
+      "correction_partielle": false,
+      "titre": "Série d’exercices avec correction et errata - Étude des fonctions - Bac Sciences expérimentales (2014-2015) - Belhaj Salah",
+      "notions": "Variations, symétrie, accroissements finis, tangentes, point fixe, racines d’un polynôme cubique et calcul d’aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "11064661452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11064661452/11064661452.pdf?t=1798872543",
+      "source_sha256": "c056bba4c50988270be3309c6e71a9017e10febe75e00712ab3e4269c1ee1b54",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Limites et nombres complexes - Bac Sciences (2020-2021) - Ben Taieb Lotfi",
+      "notions": "Limites, continuité, composition, nombres complexes, formes exponentielles, orthocentre, carrés et losanges.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "11064661952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11064661952/11064661952.pdf?t=1798872550",
+      "source_sha256": "57cafbe741ac96d816df509dc1e7d43346177c0b9d857de4027b9d3a25ffbf8f",
+      "correction_partielle": false,
+      "titre": "Série de révision — Complexes et continuité avec correction - Math - Bac Sciences expérimentales (2020–2021) - Ben Taieb Lotfi",
+      "notions": "Formes exponentielles, angles, cercles, alignement, orthogonalité, continuité et théorème des valeurs intermédiaires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "11075220652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11075220652/11075220652.pdf?t=1798872557",
+      "source_sha256": "46a2f28a1c7d7feb8781135d25f4d9403a85b3a186f69413ee280f75124cae0c",
+      "correction_partielle": false,
+      "titre": "Série de révision — Complexes et réciproque avec correction - Math - Bac Sciences et technique (2020–2021) - Ben Taieb Lotfi",
+      "notions": "Équations complexes, arguments, parallélogrammes, orthogonalité, dérivée de la réciproque et point fixe.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
     }
   ]
 }
