@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:33:57.725Z",
-  "total": 2119,
+  "date": "2027-01-02T08:36:21.889Z",
+  "total": 2124,
   "documents": [
     {
       "id": "3388511552",
@@ -21468,6 +21468,56 @@
       "titre": "Bac blanc avec correction partielle - Bac Mathématiques (2011-2012) - Mourad Rakrouki",
       "notions": "Probabilités, géométrie de l’espace, sphères, homothétie, statistiques, exponentielle, intégrales et variations.",
       "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-maths-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11301844852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301844852/11301844852.pdf?t=1798878867",
+      "source_sha256": "31a41deaf01a7aea3238197a19fcff92a8e9a735c98cd9a886e4a2a637968f68",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Limites et dérivabilité - Bac Mathématiques (2020-2021) - Lotfi Amri",
+      "notions": "Limites, continuité, dérivabilité, réciproques, tangentes, variations, suites récurrentes et sommes encadrées.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301844952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301844952/11301844952.pdf?t=1798878874",
+      "source_sha256": "d1e3ebcfd6d46101d618490f9d9d825de3336ba27d7e757e870cb4cceef4f22a",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Isométries - Bac Mathématiques (2020-2021) - Lotfi Amri",
+      "notions": "Déplacements, antidéplacements, rotations, réflexions, symétries glissées, nombres complexes et lieux géométriques.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301845052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845052/11301845052.pdf?t=1798878881",
+      "source_sha256": "9f09408c5b9a375b9afcd6858385118de741647ea47ca89c1bf3ec9b0e9a6efa",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Logarithme népérien - Bac Mathématiques (2020-2021) - Lotfi Amri",
+      "notions": "Logarithme népérien, limites, dérivées, variations, intégrales, suites, sommes de Riemann, produits et fonctions par morceaux.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11301845152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11301845152/11301845152.pdf?t=1798878888",
+      "source_sha256": "031cf879b37e213f259cb91a94e01816077add50c135506faf4571723d9e0a6e",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction et errata - Primitives et intégrales - Bac Mathématiques (2020-2021) - Lotfi Amri",
+      "notions": "Primitives, intégration par parties, réciproques, intégrales, suites, fonctions intégrales et aire d’un demi-cercle.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2021-2025/"
+    },
+    {
+      "id": "11024901652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11024901652/11024901652.pdf?t=1798878913",
+      "source_sha256": "55760d875eb3f12b01b250d48bab5ae703e5bd8c9b9b101025563e0888e9d1e9",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°1 avec correction partielle - Bac Mathématiques (2019-2020) - Mohamed Aoiaiti",
+      "notions": "Similitudes, coniques, géométrie de l’espace, arithmétique, exponentielle, équations différentielles, intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2018-2020/"
     }
   ]
 }
