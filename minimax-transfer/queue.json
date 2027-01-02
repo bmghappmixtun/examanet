@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T09:32:17.753Z",
-  "total": 2236,
+  "date": "2027-01-02T09:39:40.317Z",
+  "total": 2250,
   "documents": [
     {
       "id": "3388511552",
@@ -22638,6 +22638,146 @@
       "titre": "Série de révision n°6 avec correction partielle - Limites, continuité et suites - Bac Sciences expérimentales (2019-2020) - Béchir Fehri",
       "notions": "Limites, continuité, dérivabilité, suites, théorème des valeurs intermédiaires",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2018-2020/"
+    },
+    {
+      "id": "9789358052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9789358052/9789358052.pdf?t=1798882495",
+      "source_sha256": "3299e351eca30651fb4c4cd02b7c3f808318939111958bb42bc0385e122e93e8",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Géométrie de l’espace - Bac Sciences expérimentales (2016-2017) - Mohamed Migha",
+      "notions": "Géométrie de l’espace, plans, orthogonalité, projections, angles et optimisation",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10588942952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588942952/10588942952.pdf?t=1798882508",
+      "source_sha256": "03cca72cde981392948edb13c9c0a696e3d71cf501fe1802f5031c899706615e",
+      "correction_partielle": false,
+      "titre": "Sujet de révision n°4 avec correction et errata - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Probabilités, lois exponentielles, complexes et racines de l’unité, fonctions, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10588942852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588942852/10588942852.pdf?t=1798882521",
+      "source_sha256": "236cec9ebf53e63d883710bb0782c7ba49d48f1f6851d3df7f059138956f6055",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°3 avec correction partielle - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Fonctions exponentielles et logarithmes, réciproques, complexes, géométrie spatiale, suites",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10382290252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10382290252/10382290252.pdf?t=1798882534",
+      "source_sha256": "ea0b2ce9b0bac62142b079abf678f795497684021ef8b5c0a4452683032a743f",
+      "correction_partielle": true,
+      "titre": "Cours et série n°1 avec correction partielle - Produit scalaire et sphère - Bac Sciences expérimentales (2017-2018) - Aymen Oueslati",
+      "notions": "Produit scalaire, plans et droites, sphères, positions relatives, distances et projections",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469590752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469590752/10469590752.pdf?t=1798882543",
+      "source_sha256": "38f290260fd3fd9ae3d25b0e7893e2c7b50a339afbc97bddfb7a6e03a7f597a0",
+      "correction_partielle": false,
+      "titre": "Limites et continuité S1 avec correction - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Limites, continuité, fonctions composées, lecture graphique et théorème des valeurs intermédiaires",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469590152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469590152/10469590152.pdf?t=1798882551",
+      "source_sha256": "5811181dc942dcca410fbbb3c5944dc70142f79b0a31d5037d23bc428f96512f",
+      "correction_partielle": false,
+      "titre": "Complexes, limites et continuité S3 avec correction - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Limites, continuité, nombres complexes, forme exponentielle et géométrie du plan",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10469591752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10469591752/10469591752.pdf?t=1798882561",
+      "source_sha256": "03e4a1b9c673e54f39217f8e7aed95a2ce35dd1598c86bbdb84ba227d3fe78d0",
+      "correction_partielle": false,
+      "titre": "Complexes, limites et continuité S5 avec correction - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Limites, continuité, théorème des valeurs intermédiaires, complexes et géométrie plane",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10588942752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10588942752/10588942752.pdf?t=1798882570",
+      "source_sha256": "fabf65efb27d32f9b3cd3292b69bd185c7e235b64dcf02692f62ce40b3140aab",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°2 avec correction partielle - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
+      "notions": "Nombres complexes, géométrie de l’espace, volume, fonction exponentielle et intégrales",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "10555470852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10555470852/10555470852.pdf?t=1798882616",
+      "source_sha256": "ccf01042fa99ff6eb25b83caefed1c86d75ed5eec34969b5bb2a41ecb2a9254a",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Logarithmes - Bac Sciences expérimentales (2017-2018) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9789359952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9789359952/9789359952.pdf?t=1798882625",
+      "source_sha256": "2aba445f923f8e98f05938a6422e565b6d5e6e5dd3a61d73f6fa1d2277a03a71",
+      "correction_partielle": false,
+      "titre": "Série avec correction - Nombres complexes et géométrie - Bac Mathématiques (2016-2017) - Mohamed Migha",
+      "notions": "Nombres complexes, rotations, translations, triangles équilatéraux et rectangles, lieux géométriques et cercles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "11164506352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164506352/11164506352.pdf?t=1798882711",
+      "source_sha256": "3e78e888c1159322374cffd6882b205cc8f3a5fe149f06b82b4756bdd10ef377",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°1 avec correction - Math - Bac Sciences expérimentales (2016-2017) - Rachid Talbi",
+      "notions": "Lecture graphique, suites récurrentes, fonctions réciproques et complexes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164507052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507052/11164507052.pdf?t=1798882721",
+      "source_sha256": "4bab1fceabc5bbfd7ff1fcc85a637d2e16e9c4552f6a0a800a3178e77376bbd0",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Mohamed Loukil",
+      "notions": "Géométrie de l’espace, suites récurrentes, logarithmes, limites et primitives",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164507152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507152/11164507152.pdf?t=1798882729",
+      "source_sha256": "16a5979705d597cf528f558ad6e2ece3d08eea7cb9a5dfd2d8c6e3271e632de8",
+      "correction_partielle": true,
+      "titre": "Devoir de synthèse n°1 avec correction partielle - Math - Bac Sciences expérimentales (2017-2018) - Khalifa Braiek",
+      "notions": "Dérivabilité, géométrie de l’espace, primitives, fonctions réciproques et suites",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "11164507252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507252/11164507252.pdf?t=1798882737",
+      "source_sha256": "1a077c9602740437a2fc830f693536648a3e6e17c16ff898ccbfab5349743abe",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°1 avec correction - Math - Bac Sciences expérimentales (2017-2018) - Mohamed Salah Ksaier et B. Rhouma",
+      "notions": "Lecture graphique, réciproques, suites, géométrie de l’espace et nombres complexes",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
     }
   ]
 }
