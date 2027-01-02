@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:24:56.459Z",
-  "total": 2104,
+  "date": "2027-01-02T08:27:00.587Z",
+  "total": 2108,
   "documents": [
     {
       "id": "3388511552",
@@ -21318,6 +21318,46 @@
       "titre": "Série d’exercices avec correction partielle - Probabilités et variables aléatoires discrètes - Bac Sciences expérimentales (2017-2018) - Salah Hannachi",
       "notions": "Dénombrement, probabilités conditionnelles, loi binomiale, espérance, fonction de répartition et suites.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "9794021252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9794021252/9794021252.pdf?t=1798878323",
+      "source_sha256": "99e68e78e7308afc5d02de00410facee62a83841d50c7e2a1d8b9dde44ae750e",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Intégration, logarithme, exponentielle - Bac Technique (2015-2016) - Salah Hannachi",
+      "notions": "Primitives, intégration par parties, logarithme, exponentielle, branches infinies, fonctions réciproques, suites, aires et volumes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-technique-2007-2018/"
+    },
+    {
+      "id": "9792459552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9792459552/9792459552.pdf?t=1798878348",
+      "source_sha256": "99ea9bbbcf4f4ea3b1d10232f6cdf02cfa7b5b7b73e8f69aa8de533dd09ebe65",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Géométrie dans l’espace - Bac Mathématiques (2013-2014) - Khalil Khammour",
+      "notions": "Droites et plans de l’espace, distances, sphères, projections orthogonales, barycentres, homothéties, volumes et aires.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "10529381152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10529381152/10529381152.pdf?t=1798878356",
+      "source_sha256": "aa5cb916a7406117ba7beacdaea7fe201712d87df0842c3ad9f9fdc8a0767935",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle - Similitudes planes - Bac Mathématiques (2014-2015) - Youssef Boulila",
+      "notions": "Similitudes directes et indirectes, rotations, homothéties, symétries glissées, compositions, lieux géométriques et constructions.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2013-2015/"
+    },
+    {
+      "id": "10000952852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10000952852/10000952852.pdf?t=1798878381",
+      "source_sha256": "3e1c6aae6ad945cfc5b90cabc2fd6a3395b6e7c73fa13d03d8b5e28b9bbb0879",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°4 avec correction partielle - Bac Mathématiques (2016-2017) - Hannachi Salah",
+      "notions": "Coniques, paraboles, ellipses, hyperboles, arithmétique, congruences, logarithme, exponentielle, suites, intégrales et équations différentielles.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
     }
   ]
 }
