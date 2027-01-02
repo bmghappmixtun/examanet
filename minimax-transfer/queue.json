@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T08:38:21.189Z",
-  "total": 2126,
+  "date": "2027-01-02T08:41:30.339Z",
+  "total": 2132,
   "documents": [
     {
       "id": "3388511552",
@@ -21538,6 +21538,66 @@
       "titre": "Série avec correction partielle - Déplacements et antidéplacements - Bac Mathématiques (2016-2017) - Mohamed Aoiaiti",
       "notions": "Équations complexes, déplacements, antidéplacements, rotations, symétries glissées, orthocentre et lieux géométriques.",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2016-2018/"
+    },
+    {
+      "id": "9674395952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9674395952/9674395952.pdf?t=1798879201",
+      "source_sha256": "48ebdca13ebc7354d4e3de082f83c55d0cd5f9ad905398d4c570c7332795e261",
+      "correction_partielle": false,
+      "titre": "Série corrigée de révision - Lois de probabilités continues, avec errata - Bac Mathématiques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Lois uniforme et exponentielle, durée de vie, conditionnement, densité, espérance et loi binomiale",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9675879052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675879052/9675879052.pdf?t=1798879213",
+      "source_sha256": "9772ace855b4b84397e0d4f1e0b2cb763d5abfd8fec91f6d165be2ed1ec4105b",
+      "correction_partielle": true,
+      "titre": "Série corrigée avec correction partielle et errata - Logarithme népérien - Bac Mathématiques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Logarithme, équations, inéquations, limites, dérivation, primitives, intégrales, suites et intérêts composés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9675896252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9675896252/9675896252.pdf?t=1798879224",
+      "source_sha256": "fb653143fa3e92e1a804c338a2b783d94f39909005a4c2f71f3dceff28fa4dfd",
+      "correction_partielle": true,
+      "titre": "Série de révision avec correction partielle et errata - Probabilités II - Bac Mathématiques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités totales et conditionnelles, loi binomiale, événements indépendants, espérance, arbres pondérés",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9688003552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9688003552/9688003552.pdf?t=1798879233",
+      "source_sha256": "107b5ee762da88ec564ffd5d81bd97eb8361246e084a3f8f402fa3d6dfe04466",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Probabilités III - Bac Mathématiques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Probabilités conditionnelles, Bayes, loi binomiale, dénombrement, espérance, variance et suites récurrentes.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9677542452",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9677542452/9677542452.pdf?t=1798879244",
+      "source_sha256": "2b56bb6f04629c9724deee03875f3b171454cae7891bd0e940936419ceeac68c",
+      "correction_partielle": true,
+      "titre": "Série avec correction partielle et errata - Logarithmes - Bac Mathématiques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Équations, inéquations, systèmes logarithmiques, domaines, dérivation, asymptotes, intégrales, suites et optimisation.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
+    },
+    {
+      "id": "9667040152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9667040152/9667040152.pdf?t=1798879256",
+      "source_sha256": "1524e947fe71bb2f97926cac8219926f47086096405be920a7c7ee4abd1c37e8",
+      "correction_partielle": false,
+      "titre": "Série de révision avec correction - Dérivation - Bac Mathématiques (2015-2016) - Chaouki Bouzouraa",
+      "notions": "Dérivation, produit, quotient, racines, variations, extrema, lecture graphique, tangentes",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-math%C3%A9matiques-2015-2016/"
     }
   ]
 }
