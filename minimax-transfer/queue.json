@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2027-01-02T10:15:00.634Z",
-  "total": 2318,
+  "date": "2027-01-02T10:22:16.432Z",
+  "total": 2330,
   "documents": [
     {
       "id": "3388511552",
@@ -23458,6 +23458,126 @@
       "titre": "Série 18 avec correction partielle - Probabilités - Bac Sciences expérimentales (2012-2013) - Ahmed Afli",
       "notions": "Probabilités conditionnelles, arbres, loi binomiale, espérance, variance, fonction de répartition",
       "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "9616380752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9616380752/9616380752.pdf?t=1798885025",
+      "source_sha256": "30f70bc9ee8ffb92b00148e3741f51288052a897208953c77e72beef982f529b",
+      "correction_partielle": true,
+      "titre": "Série corrigée de révision concours avec errata ciblés - Nombres complexes - Bac Sciences expérimentales (2014-2015) - Amine Touati",
+      "notions": "Affixes, modules, arguments, équations, lieux géométriques ; corrigé enseignant et errata ciblés non exhaustifs.",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2010-2016/"
+    },
+    {
+      "id": "10558715852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10558715852/10558715852.pdf?t=1798885074",
+      "source_sha256": "1c2c53e3a15ba4f7d7b5049e9c52eb71abd1f0ee455b0ece648395b5b4c91a15",
+      "correction_partielle": true,
+      "titre": "Série de révision avec corrigé enseignant et complément partiel - Analyse - Bac Sciences expérimentales (2017-2018) - Aymen Oueslati",
+      "notions": "Logarithmes, intégrales, exponentielles et études de fonctions",
+      "devoirat_page": "https://www.devoirat.net/maths/s%C3%A9ries-maths/4%C3%A8me-ann%C3%A9e-sciences-2016-2018/"
+    },
+    {
+      "id": "11222660952",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11222660952/11222660952.pdf?t=1798885140",
+      "source_sha256": "5905062383e26de2272f9efa3f37f6409f46de023c7e1d859a103d4a0155a7a6",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°1 avec corrigé enseignant et complément ciblé - Bac Sciences exp. (2022-2023) - Samir Madhkour",
+      "notions": "Limites, continuité, complexes, géométrie, suites, angles moitiés et théorème des valeurs intermédiaires.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-contr%C3%B4le-1/"
+    },
+    {
+      "id": "9572543052",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572543052/9572543052.pdf?t=1798885177",
+      "source_sha256": "72664eb155aa5e2c21327bf67c5a011d4d4f21a69a4d0072ccac75a6333f3a23",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°1 avec corrigé enseignant et errata ciblés - Bac Sciences exp. (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Nombres complexes, probabilités conditionnelles, arbre pondéré, géométrie dans l’espace, exponentielle et symétrie.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9572543252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572543252/9572543252.pdf?t=1798885188",
+      "source_sha256": "dda6808429d53ec6fe8ac88a0043d0b8ecaefb9b19183ddbc14b1c07a046a26a",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°3 avec corrigé enseignant et errata ciblés - Bac Sciences exp. (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Probabilités, loi exponentielle, espace, suites, équations différentielles, exponentielle, fonction réciproque et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-2%C3%A8me-trimestre/"
+    },
+    {
+      "id": "11164507352",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/11164507352/11164507352.pdf?t=1798885159",
+      "source_sha256": "93a8185dbd5a1b2da6796865383ec55baecec16ded790508f69fae8d4088f9be",
+      "correction_partielle": false,
+      "titre": "Devoir de synthèse n°1 avec correction - Bac Sciences expérimentales (2017-2018) - Mohamed Bellassoued",
+      "notions": "Dérivées, fonctions réciproques, géométrie de l’espace, sphères et nombres complexes.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-1er-trimestre-synth%C3%A8se-1/"
+    },
+    {
+      "id": "9572557252",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572557252/9572557252.pdf?t=1798885212",
+      "source_sha256": "fb1472cd71f83b462a64a50e6aa93a9431da00da8bd88e28da6a2769285a8059",
+      "correction_partielle": true,
+      "titre": "Devoir de contrôle n°3 avec correction partielle - Bac Sciences expérimentales (2011-2012) - Abderrazek Mhamdi",
+      "notions": "Probabilités conditionnelles, suites définies par intégrales, fonctions exponentielles, variations et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9572557152",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572557152/9572557152.pdf?t=1798885231",
+      "source_sha256": "5c3373183be4e084576a6645787a933a435607a2387318c155258e8b4d4c2b09",
+      "correction_partielle": true,
+      "titre": "Corrigé du devoir de contrôle n°3 avec errata ciblés - Bac Sciences expérimentales (2011-2012) - Abderrazek Mhamdi",
+      "notions": "Probabilités conditionnelles, intégrales, suites, logarithme, exponentielle, variation et aire.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9572559652",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572559652/9572559652.pdf?t=1798885240",
+      "source_sha256": "149cb792773bedb5b27103bb56352e0b313accb45c34b50d373fa24b96dc072f",
+      "correction_partielle": true,
+      "titre": "Corrigé du devoir de synthèse n°3 avec errata ciblés - Bac Sciences expérimentales (2011-2012) - Abderrazek Mhamdi",
+      "notions": "Fonction réciproque, logarithme, loi exponentielle, suites, équation différentielle, intégrales et régression.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9572562552",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572562552/9572562552.pdf?t=1798885248",
+      "source_sha256": "72664eb155aa5e2c21327bf67c5a011d4d4f21a69a4d0072ccac75a6333f3a23",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°1 avec corrigé enseignant et errata ciblés - Bac Sciences exp. (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Complexes, probabilités conditionnelles, géométrie dans l’espace, exponentielle, parité et lecture graphique.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "9572562752",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/9572562752/9572562752.pdf?t=1798885256",
+      "source_sha256": "dda6808429d53ec6fe8ac88a0043d0b8ecaefb9b19183ddbc14b1c07a046a26a",
+      "correction_partielle": true,
+      "titre": "Sujet de révision n°3 avec corrigé enseignant et errata ciblés - Bac Sciences exp. (2009-2010) - Abdelbasset Laataoui",
+      "notions": "Probabilités, loi exponentielle, complexes, espace, suites, équations différentielles et intégrales.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
+    },
+    {
+      "id": "10801121852",
+      "niveau": "Bac",
+      "pdf_url": "https://www.devoirat.net/app/download/10801121852/10801121852.pdf?t=1798885280",
+      "source_sha256": "8994bbe4453b5ab8efa2fcefdeeb0171df2caa6bb5805da961ef889f98902995",
+      "correction_partielle": true,
+      "titre": "Bac blanc avec corrigé enseignant et complément ciblé - Bac Sciences expérimentales (2018-2019) - Béchir Fehri",
+      "notions": "Loi exponentielle, géométrie dans l’espace, régression, loi binomiale, équations différentielles et logarithme.",
+      "devoirat_page": "https://www.devoirat.net/maths/devoirs-maths/4%C3%A8me-ann%C3%A9e-sciences-expert-3%C3%A8me-trimestre/"
     }
   ]
 }
